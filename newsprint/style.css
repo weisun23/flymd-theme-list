@@ -1,12 +1,12 @@
 /* @id newsprint */
 /* @name Newsprint */
 /* @author flymd-theme-plugin */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @description Typora Newsprint 主题 - 报纸版式衬线风 */
 
 .container {
-  --bg: #fdfbf7;
-  --fg: #1a1a1a;
+  --bg: #fdfbf7 !important;
+  --fg: #1a1a1a !important;
   --muted: #5a5a5a;
   --code-bg: #f5f1e8;
   --code-border: #d8d2c0;
@@ -26,11 +26,11 @@
 }
 
 .container .preview {
-  --preview-bg: #fdfbf7;
+  --preview-bg: #fdfbf7 !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #fdfbf7;
+  --wysiwyg-bg: #fdfbf7 !important;
 }
 
 /* 衬线字体：报纸感 */
@@ -42,7 +42,7 @@
 /* 标题：加粗，h1 粗黑刊头线 */
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #1a1a1a;
+  color: #1a1a1a !important;
   font-weight: 700;
   border-bottom: 2px solid #1a1a1a;
   padding-bottom: 0.3em;
@@ -50,29 +50,29 @@
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #1a1a1a;
+  color: #1a1a1a !important;
   font-weight: 700;
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #1a1a1a;
+  color: #1a1a1a !important;
   font-weight: 700;
 }
 
 /* 引用块：黑边浅底斜体 */
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #1a1a1a;
-  background: rgba(0, 0, 0, 0.04);
-  color: #1a1a1a;
+  border-left-color: #1a1a1a !important;
+  background: rgba(0, 0, 0, 0.04) !important;
+  color: #1a1a1a !important;
   font-style: italic;
 }
 
 /* 链接 */
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #1a4d8c;
+  color: #1a4d8c !important;
   text-decoration-color: rgba(26, 77, 140, 0.4);
 }
 
@@ -85,17 +85,17 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #f0ebde;
-  color: #1a1a1a;
+  background: #f0ebde !important;
+  color: #1a1a1a !important;
   border-color: #1a1a1a;
 }
 
 /* 行内代码 */
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #f5f1e8;
+  background: #f5f1e8 !important;
   border: 1px solid #d8d2c0;
-  color: #1a1a1a;
+  color: #1a1a1a !important;
 }
 
 /* 分割线 */

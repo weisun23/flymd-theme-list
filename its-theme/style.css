@@ -1,12 +1,12 @@
 /* @id its-theme */
 /* @name ITS Theme */
 /* @author flymd-theme-plugin */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @description Obsidian ITS Theme（@SlRvb）移植 - 多色调可切换 */
 
 .container {
-  --bg: #fafbfc;
-  --fg: #24292e;
+  --bg: #fafbfc !important;
+  --fg: #24292e !important;
   --muted: #586069;
   --code-bg: #f6f8fa;
   --code-border: #e1e4e8;
@@ -26,41 +26,41 @@
 }
 
 .container .preview {
-  --preview-bg: #fafbfc;
+  --preview-bg: #fafbfc !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #fafbfc;
+  --wysiwyg-bg: #fafbfc !important;
 }
 
 /* 标题：ITS 蓝色基调 */
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #0366d6;
+  color: #0366d6 !important;
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #0366d6;
+  color: #0366d6 !important;
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #0366d6;
+  color: #0366d6 !important;
 }
 
 /* 引用块 */
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #79b8ff;
-  background: rgba(121, 184, 255, 0.08);
-  color: #586069;
+  border-left-color: #79b8ff !important;
+  background: rgba(121, 184, 255, 0.08) !important;
+  color: #586069 !important;
 }
 
 /* 链接 */
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #0366d6;
+  color: #0366d6 !important;
   text-decoration-color: rgba(3, 102, 214, 0.3);
 }
 
@@ -72,16 +72,16 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #f6f8fa;
-  color: #24292e;
+  background: #f6f8fa !important;
+  color: #24292e !important;
 }
 
 /* 行内代码 */
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #f6f8fa;
+  background: #f6f8fa !important;
   border: 1px solid #e1e4e8;
-  color: #24292e;
+  color: #24292e !important;
 }
 
 /* 分割线 */

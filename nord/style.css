@@ -1,12 +1,12 @@
 /* @id nord */
 /* @name Nord */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description Arctic Ice Studio Nord 配色 - 北欧极地暗色 */
 
 .container {
-  --bg: #2e3440;
-  --fg: #d8dee9;
+  --bg: #2e3440 !important;
+  --fg: #d8dee9 !important;
   --muted: #81a1c1;
   --code-bg: #3b4252;
   --code-border: #4c566a;
@@ -27,40 +27,40 @@
 }
 
 .container .preview {
-  --preview-bg: #2e3440;
+  --preview-bg: #2e3440 !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #2e3440;
+  --wysiwyg-bg: #2e3440 !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #88c0d0;
+  color: #88c0d0 !important;
   border-bottom-color: rgba(136, 192, 208, 0.25);
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #88c0d0;
+  color: #88c0d0 !important;
   border-bottom-color: rgba(136, 192, 208, 0.2);
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #88c0d0;
+  color: #88c0d0 !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #5e81ac;
-  background: rgba(94, 129, 172, 0.15);
-  color: #d8dee9;
+  border-left-color: #5e81ac !important;
+  background: rgba(94, 129, 172, 0.15) !important;
+  color: #d8dee9 !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #88c0d0;
+  color: #88c0d0 !important;
   text-decoration-color: rgba(136, 192, 208, 0.35);
 }
 
@@ -71,15 +71,15 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #3b4252;
-  color: #d8dee9;
+  background: #3b4252 !important;
+  color: #d8dee9 !important;
   border-color: #4c566a;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #3b4252;
-  color: #d8dee9;
+  background: #3b4252 !important;
+  color: #d8dee9 !important;
   border: 1px solid #4c566a;
 }
 
@@ -89,8 +89,8 @@
 }
 
 body.dark-mode .container {
-  --bg: #2e3440;
-  --fg: #d8dee9;
+  --bg: #2e3440 !important;
+  --fg: #d8dee9 !important;
   --muted: #81a1c1;
   --code-bg: #3b4252;
   --code-border: #4c566a;
@@ -101,8 +101,8 @@ body.dark-mode .container {
 
 @media (prefers-color-scheme: dark) {
   .container {
-    --bg: #2e3440;
-    --fg: #d8dee9;
+    --bg: #2e3440 !important;
+    --fg: #d8dee9 !important;
     --muted: #81a1c1;
     --code-bg: #3b4252;
     --code-border: #4c566a;

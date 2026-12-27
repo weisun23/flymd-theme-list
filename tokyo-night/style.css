@@ -1,12 +1,12 @@
 /* @id tokyo-night */
 /* @name Tokyo Night */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description Tokyo Night 配色 - 深紫蓝东京夜景 */
 
 .container {
-  --bg: #1a1b26;
-  --fg: #a9b1d6;
+  --bg: #1a1b26 !important;
+  --fg: #a9b1d6 !important;
   --muted: #565f89;
   --code-bg: #16161e;
   --code-border: #2f3549;
@@ -26,40 +26,40 @@
 }
 
 .container .preview {
-  --preview-bg: #1a1b26;
+  --preview-bg: #1a1b26 !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #1a1b26;
+  --wysiwyg-bg: #1a1b26 !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #7aa2f7;
+  color: #7aa2f7 !important;
   border-bottom-color: rgba(122, 162, 247, 0.25);
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #7aa2f7;
+  color: #7aa2f7 !important;
   border-bottom-color: rgba(122, 162, 247, 0.2);
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #7aa2f7;
+  color: #7aa2f7 !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #7aa2f7;
-  background: rgba(122, 162, 247, 0.08);
-  color: #a9b1d6;
+  border-left-color: #7aa2f7 !important;
+  background: rgba(122, 162, 247, 0.08) !important;
+  color: #a9b1d6 !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #bb9af7;
+  color: #bb9af7 !important;
   text-decoration-color: rgba(187, 154, 247, 0.35);
 }
 
@@ -70,15 +70,15 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #24283b;
-  color: #a9b1d6;
+  background: #24283b !important;
+  color: #a9b1d6 !important;
   border-color: #3b4261;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #24283b;
-  color: #bb9af7;
+  background: #24283b !important;
+  color: #bb9af7 !important;
   border: 1px solid #2f3549;
 }
 

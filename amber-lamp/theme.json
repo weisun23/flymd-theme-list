@@ -1,0 +1,8 @@
+{
+  "id": "amber-lamp",
+  "name": "琥珀夜灯",
+  "version": "1.0.0",
+  "author": "flymd-theme-plugin",
+  "description": "暖黑纸面配琥珀标题，适合夜间阅读、小说和读书笔记。",
+  "main": "style.css"
+}

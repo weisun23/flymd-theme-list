@@ -1,0 +1,81 @@
+/* @id mist-tea */
+/* @name 雾山青 */
+/* @version 1.0.0 */
+/* @author flymd-theme-plugin */
+/* @description 薄雾白纸与青绿色批注，适合晨间长文和随笔。 */
+
+.container {
+  --bg: #f4f8f4 !important;
+  --fg: #243e38 !important;
+  --muted: #526e63;
+  --border: #bfd7ca;
+  --accent: #106753;
+  --accent-hover: #85472a;
+  --accent-light: #10675321;
+  --code-bg: #e5f0e9;
+  --code-fg: #243e38;
+  --code-border: #bfd7ca;
+  --c-key: #106753;
+  --c-str: #85472a;
+  --c-num: #235671;
+  --c-fn: #235671;
+  --c-com: #526e63;
+  --table-border: #bfd7ca;
+  --table-header-bg: #e5f0e9;
+  --table-header-fg: #243e38;
+}
+
+.container .preview {
+  --preview-bg: #f4f8f4 !important;
+}
+
+.container.wysiwyg-v2 {
+  --wysiwyg-bg: #f4f8f4 !important;
+}
+
+.container .preview h1,
+.container.wysiwyg-v2 .ProseMirror h1 {
+  color: #106753 !important;
+  font-family: "Songti SC", "Source Han Serif SC", SimSun, serif;
+  border-bottom: 1px solid #9dc5b4;
+  padding-bottom: 0.32em;
+}
+
+.container .preview h2,
+.container.wysiwyg-v2 .ProseMirror h2 {
+  color: #85472a !important;
+  border-bottom: none;
+}
+
+.container :is(.preview, .ProseMirror) :is(h3, h4, h5, h6) {
+  color: var(--fg) !important;
+}
+
+.container :is(.preview, .ProseMirror) a {
+  color: var(--accent) !important;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.container :is(.preview, .ProseMirror) blockquote {
+  background: var(--code-bg) !important;
+  color: var(--fg) !important;
+  border-left: 3px solid var(--accent) !important;
+  border-radius: 0 10px 10px 0;
+}
+
+.container :is(.preview, .ProseMirror) :not(pre) > code {
+  color: #85472a !important;
+  background: var(--code-bg) !important;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.container :is(.preview, .ProseMirror) :is(table, td, th) {
+  border-color: var(--table-border) !important;
+}
+
+.container :is(.preview, .ProseMirror) th {
+  background: var(--table-header-bg) !important;
+  color: var(--table-header-fg) !important;
+}

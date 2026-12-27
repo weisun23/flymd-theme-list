@@ -1,12 +1,12 @@
 /* @id catppuccin-mocha */
 /* @name Catppuccin Mocha */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description Catppuccin Mocha 配色 - 柔和暗紫调 */
 
 .container {
-  --bg: #1e1e2e;
-  --fg: #cdd6f4;
+  --bg: #1e1e2e !important;
+  --fg: #cdd6f4 !important;
   --muted: #a6adc8;
   --code-bg: #181825;
   --code-border: #313244;
@@ -27,46 +27,46 @@
 }
 
 .container .preview {
-  --preview-bg: #1e1e2e;
+  --preview-bg: #1e1e2e !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #1e1e2e;
+  --wysiwyg-bg: #1e1e2e !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #cba6f7;
+  color: #cba6f7 !important;
   border-bottom-color: rgba(203, 166, 247, 0.25);
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #cba6f7;
+  color: #cba6f7 !important;
   border-bottom-color: rgba(203, 166, 247, 0.2);
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #cba6f7;
+  color: #cba6f7 !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #cba6f7;
-  background: rgba(203, 166, 247, 0.1);
-  color: #a6adc8;
+  border-left-color: #cba6f7 !important;
+  background: rgba(203, 166, 247, 0.1) !important;
+  color: #a6adc8 !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #89b4fa;
+  color: #89b4fa !important;
   text-decoration-color: rgba(137, 180, 250, 0.4);
 }
 
 .container .preview a:hover,
 .container.wysiwyg-v2 .ProseMirror a:hover {
-  color: #b4befe;
+  color: #b4befe !important;
 }
 
 .container .preview table,
@@ -76,8 +76,8 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #313244;
-  color: #cdd6f4;
+  background: #313244 !important;
+  color: #cdd6f4 !important;
   border-color: #45475a;
 }
 
@@ -88,8 +88,8 @@
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #181825;
-  color: #f5c2e7;
+  background: #181825 !important;
+  color: #f5c2e7 !important;
   border: 1px solid #313244;
 }
 
@@ -105,5 +105,5 @@
 .container.wysiwyg-v2 .ProseMirror pre code .token.comment,
 .container.wysiwyg-v2 .ProseMirror pre code .hljs-comment {
   font-style: italic;
-  color: #7f849c;
+  color: #7f849c !important;
 }

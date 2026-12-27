@@ -1,7 +1,7 @@
 {
   "id": "sanctum",
   "name": "Sanctum",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "flymd-theme-plugin",
   "description": "Obsidian Sanctum 主题（@jdanielmourao）移植 - 优雅羊皮纸风",
   "main": "style.css"

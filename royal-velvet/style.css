@@ -2,11 +2,11 @@
 /* @name Royal Velvet */
 /* @author flymd-theme-plugin */
 /* @description Obsidian Royal Velvet 移植 - 紫色丝绒奢华暗色 */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 
 .container {
-  --bg: #1a0d2e;
-  --fg: #e9d5ff;
+  --bg: #1a0d2e !important;
+  --fg: #e9d5ff !important;
   --muted: #9d8fc7;
   --code-bg: #10081f;
   --code-border: #3d2c5e;
@@ -26,40 +26,40 @@
 }
 
 .container .preview {
-  --preview-bg: #1a0d2e;
+  --preview-bg: #1a0d2e !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #1a0d2e;
+  --wysiwyg-bg: #1a0d2e !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #d8b4fe;
+  color: #d8b4fe !important;
   border-bottom-color: rgba(216, 180, 254, 0.3);
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #d8b4fe;
+  color: #d8b4fe !important;
   border-bottom-color: rgba(216, 180, 254, 0.22);
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #d8b4fe;
+  color: #d8b4fe !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #c084fc;
-  background: rgba(192, 132, 252, 0.08);
-  color: #e9d5ff;
+  border-left-color: #c084fc !important;
+  background: rgba(192, 132, 252, 0.08) !important;
+  color: #e9d5ff !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #c084fc;
+  color: #c084fc !important;
   text-decoration-color: rgba(192, 132, 252, 0.4);
 }
 
@@ -70,14 +70,14 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #2a1747;
-  color: #d8b4fe;
+  background: #2a1747 !important;
+  color: #d8b4fe !important;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #10081f;
-  color: #f0abfc;
+  background: #10081f !important;
+  color: #f0abfc !important;
   border: 1px solid #3d2c5e;
 }
 

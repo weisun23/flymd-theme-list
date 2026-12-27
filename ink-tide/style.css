@@ -1,0 +1,81 @@
+/* @id ink-tide */
+/* @name 潮汐蓝 */
+/* @version 1.0.0 */
+/* @author flymd-theme-plugin */
+/* @description 墨蓝底、海盐白正文与浅青高亮，适合代码和技术笔记。 */
+
+.container {
+  --bg: #101e2b !important;
+  --fg: #d6e8f0 !important;
+  --muted: #95aec0;
+  --border: #355066;
+  --accent: #6addce;
+  --accent-hover: #ffbe86;
+  --accent-light: #6addce21;
+  --code-bg: #192d40;
+  --code-fg: #d6e8f0;
+  --code-border: #355066;
+  --c-key: #6addce;
+  --c-str: #ffbe86;
+  --c-num: #aac5ff;
+  --c-fn: #aac5ff;
+  --c-com: #95aec0;
+  --table-border: #355066;
+  --table-header-bg: #192d40;
+  --table-header-fg: #d6e8f0;
+}
+
+.container .preview {
+  --preview-bg: #101e2b !important;
+}
+
+.container.wysiwyg-v2 {
+  --wysiwyg-bg: #101e2b !important;
+}
+
+.container .preview h1,
+.container.wysiwyg-v2 .ProseMirror h1 {
+  color: #6addce !important;
+  font-weight: 720;
+  border-bottom: 1px solid #36536b;
+  padding-bottom: 0.28em;
+}
+
+.container .preview h2,
+.container.wysiwyg-v2 .ProseMirror h2 {
+  color: #ffbe86 !important;
+  border-bottom: none;
+}
+
+.container :is(.preview, .ProseMirror) :is(h3, h4, h5, h6) {
+  color: var(--fg) !important;
+}
+
+.container :is(.preview, .ProseMirror) a {
+  color: var(--accent) !important;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.container :is(.preview, .ProseMirror) blockquote {
+  background: var(--code-bg) !important;
+  color: var(--fg) !important;
+  border-left: 2px solid var(--accent) !important;
+  border-radius: 2px;
+}
+
+.container :is(.preview, .ProseMirror) :not(pre) > code {
+  color: #ffbe86 !important;
+  background: var(--code-bg) !important;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.container :is(.preview, .ProseMirror) :is(table, td, th) {
+  border-color: var(--table-border) !important;
+}
+
+.container :is(.preview, .ProseMirror) th {
+  background: var(--table-header-bg) !important;
+  color: var(--table-header-fg) !important;
+}

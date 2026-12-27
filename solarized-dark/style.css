@@ -1,12 +1,12 @@
 /* @id solarized-dark */
 /* @name Solarized Dark */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description Solarized Dark - Ethan Schoonover 经典暗色 */
 
 .container {
-  --bg: #002b36;
-  --fg: #839496;
+  --bg: #002b36 !important;
+  --fg: #839496 !important;
   --muted: #586e75;
   --code-bg: #073642;
   --code-border: #586e75;
@@ -26,40 +26,40 @@
 }
 
 .container .preview {
-  --preview-bg: #002b36;
+  --preview-bg: #002b36 !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #002b36;
+  --wysiwyg-bg: #002b36 !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #b58900;
+  color: #b58900 !important;
   border-bottom-color: rgba(181, 137, 0, 0.3);
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #b58900;
+  color: #b58900 !important;
   border-bottom-color: rgba(181, 137, 0, 0.2);
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #b58900;
+  color: #b58900 !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #859900;
-  background: rgba(133, 153, 0, 0.1);
-  color: #93a1a1;
+  border-left-color: #859900 !important;
+  background: rgba(133, 153, 0, 0.1) !important;
+  color: #93a1a1 !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #268bd2;
+  color: #3794d6 !important;
   text-decoration-color: rgba(38, 139, 210, 0.35);
 }
 
@@ -70,15 +70,15 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #073642;
-  color: #93a1a1;
+  background: #073642 !important;
+  color: #93a1a1 !important;
   border-color: #586e75;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #073642;
-  color: #2aa198;
+  background: #073642 !important;
+  color: #2aa198 !important;
   border: 1px solid #586e75;
 }
 

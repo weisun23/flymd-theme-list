@@ -1,0 +1,8 @@
+{
+  "id": "wisteria",
+  "name": "藤花笺",
+  "version": "1.0.0",
+  "author": "flymd-theme-plugin",
+  "description": "淡藤紫底色、莓果色小标题和柔和圆角，适合手帐与灵感摘录。",
+  "main": "style.css"
+}

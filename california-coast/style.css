@@ -1,12 +1,12 @@
 /* @id california-coast */
 /* @name California Coast */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description Obsidian California Coast 移植 - 加州海岸暖蓝浅色 */
 
 .container {
-  --bg: #f7f3ec;
-  --fg: #3d4451;
+  --bg: #f7f3ec !important;
+  --fg: #3d4451 !important;
   --muted: #8b8b8b;
   --code-bg: #fbf5e8;
   --code-border: #e0d8c5;
@@ -26,40 +26,40 @@
 }
 
 .container .preview {
-  --preview-bg: #f7f3ec;
+  --preview-bg: #f7f3ec !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #f7f3ec;
+  --wysiwyg-bg: #f7f3ec !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #e76f51;
+  color: #d9684c !important;
   border-bottom-color: rgba(231, 111, 81, 0.25);
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #e76f51;
+  color: #d9684c !important;
   border-bottom-color: rgba(231, 111, 81, 0.2);
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #e76f51;
+  color: #d9684c !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #0277bd;
-  background: rgba(2, 119, 189, 0.06);
-  color: #3d4451;
+  border-left-color: #0277bd !important;
+  background: rgba(2, 119, 189, 0.06) !important;
+  color: #3d4451 !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #0277bd;
+  color: #0273b7 !important;
   text-decoration-color: rgba(2, 119, 189, 0.35);
 }
 
@@ -70,15 +70,15 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #f1ebde;
-  color: #3d4451;
+  background: #f1ebde !important;
+  color: #3d4451 !important;
   border-color: #e0d8c5;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #f1ebde;
-  color: #e76f51;
+  background: #f1ebde !important;
+  color: #e76f51 !important;
   border: 1px solid #e0d8c5;
 }
 

@@ -1,12 +1,12 @@
 /* @id dracula */
 /* @name Dracula */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description Dracula 官方配色 - 经典紫黑暗色 */
 
 .container {
-  --bg: #282a36;
-  --fg: #f8f8f2;
+  --bg: #282a36 !important;
+  --fg: #f8f8f2 !important;
   --muted: #6272a4;
   --code-bg: #21222c;
   --code-border: #44475a;
@@ -27,40 +27,40 @@
 }
 
 .container .preview {
-  --preview-bg: #282a36;
+  --preview-bg: #282a36 !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #282a36;
+  --wysiwyg-bg: #282a36 !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #bd93f9;
+  color: #bd93f9 !important;
   border-bottom-color: rgba(189, 147, 249, 0.25);
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #bd93f9;
+  color: #bd93f9 !important;
   border-bottom-color: rgba(189, 147, 249, 0.2);
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #bd93f9;
+  color: #bd93f9 !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #bd93f9;
-  background: rgba(189, 147, 249, 0.1);
-  color: #f8f8f2;
+  border-left-color: #bd93f9 !important;
+  background: rgba(189, 147, 249, 0.1) !important;
+  color: #f8f8f2 !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #ff79c6;
+  color: #ff79c6 !important;
   text-decoration-color: rgba(255, 121, 198, 0.35);
 }
 
@@ -71,15 +71,15 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #44475a;
-  color: #f8f8f2;
+  background: #44475a !important;
+  color: #f8f8f2 !important;
   border-color: #6272a4;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #44475a;
-  color: #f8f8f2;
+  background: #44475a !important;
+  color: #f8f8f2 !important;
   border: 1px solid #6272a4;
 }
 
@@ -89,8 +89,8 @@
 }
 
 body.dark-mode .container {
-  --bg: #282a36;
-  --fg: #f8f8f2;
+  --bg: #282a36 !important;
+  --fg: #f8f8f2 !important;
   --muted: #6272a4;
   --code-bg: #21222c;
   --code-border: #44475a;
@@ -101,8 +101,8 @@ body.dark-mode .container {
 
 @media (prefers-color-scheme: dark) {
   .container {
-    --bg: #282a36;
-    --fg: #f8f8f2;
+    --bg: #282a36 !important;
+    --fg: #f8f8f2 !important;
     --muted: #6272a4;
     --code-bg: #21222c;
     --code-border: #44475a;

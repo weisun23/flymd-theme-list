@@ -1,12 +1,12 @@
 /* @id typora-github */
 /* @name Typora GitHub */
 /* @author flymd-theme-plugin */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @description Typora 自带 GitHub 主题 - 经典文档风 */
 
 .container {
-  --bg: #ffffff;
-  --fg: #24292e;
+  --bg: #ffffff !important;
+  --fg: #24292e !important;
   --muted: #6a737d;
   --code-bg: #f6f8fa;
   --code-border: #dfe2e5;
@@ -26,45 +26,45 @@
 }
 
 .container .preview {
-  --preview-bg: #ffffff;
+  --preview-bg: #ffffff !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #ffffff;
+  --wysiwyg-bg: #ffffff !important;
 }
 
 /* 标题：同正文色，h1/h2 加底部细线 */
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #24292e;
+  color: #24292e !important;
   border-bottom: 1px solid #eaecef;
   padding-bottom: 0.3em;
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #24292e;
+  color: #24292e !important;
   border-bottom: 1px solid #eaecef;
   padding-bottom: 0.3em;
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #24292e;
+  color: #24292e !important;
 }
 
 /* 引用块：无背景，灰边灰字 */
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #dfe2e5;
-  background: transparent;
-  color: #6a737d;
+  border-left-color: #dfe2e5 !important;
+  background: transparent !important;
+  color: #6a737d !important;
 }
 
 /* 链接 */
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #0366d6;
+  color: #0366d6 !important;
   text-decoration-color: rgba(3, 102, 214, 0.3);
 }
 
@@ -76,17 +76,17 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #f6f8fa;
-  color: #24292e;
+  background: #f6f8fa !important;
+  color: #24292e !important;
 }
 
 /* 行内代码：浅灰圆角 */
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: rgba(27, 31, 35, 0.05);
+  background: rgba(27, 31, 35, 0.05) !important;
   border-radius: 6px;
   padding: 0.2em 0.4em;
-  color: #24292e;
+  color: #24292e !important;
 }
 
 /* 分割线 */

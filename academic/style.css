@@ -1,12 +1,12 @@
 /* @id academic */
 /* @name Academic */
 /* @author flymd-theme-plugin */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @description Academic 主题 - 学术论文 LaTeX 风 */
 
 .container {
-  --bg: #ffffff;
-  --fg: #1a1a1a;
+  --bg: #ffffff !important;
+  --fg: #1a1a1a !important;
   --muted: #666666;
   --code-bg: #f5f5f5;
   --code-border: #cccccc;
@@ -26,11 +26,11 @@
 }
 
 .container .preview {
-  --preview-bg: #ffffff;
+  --preview-bg: #ffffff !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #ffffff;
+  --wysiwyg-bg: #ffffff !important;
 }
 
 /* 衬线字体：LaTeX 风 */
@@ -48,7 +48,7 @@
 /* 标题：h1 上下双线（章节标题风） */
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #1a1a1a;
+  color: #1a1a1a !important;
   border-top: 1px solid #1a1a1a;
   border-bottom: 1px solid #1a1a1a;
   padding: 0.3em 0;
@@ -57,22 +57,22 @@
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #1a1a1a;
+  color: #1a1a1a !important;
   text-indent: 0;
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #1a1a1a;
+  color: #1a1a1a !important;
   text-indent: 0;
 }
 
 /* 引用块：缩进灰边 */
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #666666;
-  background: rgba(0, 0, 0, 0.03);
-  color: #1a1a1a;
+  border-left-color: #666666 !important;
+  background: rgba(0, 0, 0, 0.03) !important;
+  color: #1a1a1a !important;
   margin-left: 2em;
   margin-right: 2em;
 }
@@ -80,7 +80,7 @@
 /* 链接：学术红 */
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #990000;
+  color: #990000 !important;
   text-decoration-color: rgba(153, 0, 0, 0.4);
 }
 
@@ -92,17 +92,17 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #f5f5f5;
-  color: #1a1a1a;
+  background: #f5f5f5 !important;
+  color: #1a1a1a !important;
   border-color: #1a1a1a;
 }
 
 /* 行内代码 */
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #f5f5f5;
+  background: #f5f5f5 !important;
   border: 1px solid #cccccc;
-  color: #1a1a1a;
+  color: #1a1a1a !important;
 }
 
 /* 分割线 */

@@ -1,25 +1,22 @@
-# flyMD 主题列表
+# flyMD 主题库
 
-本仓库收录适配 [flyMD](https://github.com/weisun23/flymd) 编辑器（flymd-theme-plugin）的常用主题，覆盖 Obsidian、Typora、VSCode 等社区热门主题的移植版，涵盖浅色与暗色两类风格，便于在阅读、写作与编码笔记之间随心切换。
+这里有 45 套适用于 [flyMD](https://github.com/flyhunterl/flymd) 的主题，包含 24 套浅色、21 套深色。配合 [主题管理器](https://github.com/weisun23/flymd-theme-plugin) 0.2.0 可以按名称和明暗筛选，实时预览，也可以替换背景图或单独调整各区域的配色。
 
-## 安装方法
+## 在 flyMD 里使用
 
-方式一：在 flyMD 中直接安装
+1. 在「扩展」中安装并启用 `weisun23/flymd-theme-plugin`。如果正在测试本地修改，请用「浏览…」选择含 `manifest.json` 和 `main.js` 的插件目录。
+2. 打开「主题 → 浏览主题库…」。联网时会读取在线目录，离线时可点「本地主题库」并选中本仓库的根目录。
+3. 点选主题，在「阅读」「源码」「所见」之间切换。点「安装主题」后，在「已安装」里选择「应用主题」。也可直接点「基于此主题定制」，在小窗点选区域并调色、加图，保存为独立主题。
+4. 批量安装时可先筛选，再点「安装筛选结果」。遇到相同 ID 会单独确认覆盖。安装完成后仍沿用原来的主题。
 
-1. 打开 flyMD，点击顶栏 **主题 → 来自 GitHub...**
-2. 在输入框中填写 `weisun23/flymd-theme-list/<主题目录>`，例如 `weisun23/flymd-theme-list/gruvbox-dark`
-3. 安装完成后，在主题菜单中即可切换
-
-方式二：手动安装
-
-1. 下载本仓库对应子目录（含 `theme.json` 与 `style.css`）
-2. 将整个目录放入 flyMD 的主题目录
-3. 重启 flyMD 后在主题菜单中选择该主题
+也可以从「导入 → GitHub」输入 `weisun23/flymd-theme-list/gruvbox-dark` 安装单个主题。从「导入 → 本地」选择子目录可安装单个主题，选择整个仓库目录可批量导入。请用插件导入以更新已安装索引。
 
 ## 浅色主题
 
 | 目录 | 名称 | 来源 | 描述 |
 | --- | --- | --- | --- |
+| [mist-tea](./mist-tea) | 雾山青 | 原创 | 薄雾白纸与青绿色批注，适合晨间长文和随笔。 |
+| [wisteria](./wisteria) | 藤花笺 | 原创 | 淡藤紫底色、莓果色小标题和柔和圆角，适合手帐与灵感摘录。 |
 | [peach-oolong](./peach-oolong) | 蜜桃乌龙 | 原创 | 暖色调浅色，适合长时间阅读 |
 | [minimal](./minimal) | Minimal | Obsidian | @kepano 极简黑白灰 |
 | [things](./things) | Things | Obsidian | @colineckert 温暖橙色调 |
@@ -47,6 +44,8 @@
 
 | 目录 | 名称 | 来源 | 描述 |
 | --- | --- | --- | --- |
+| [ink-tide](./ink-tide) | 潮汐蓝 | 原创 | 墨蓝底、海盐白正文与浅青高亮，适合代码和技术笔记。 |
+| [amber-lamp](./amber-lamp) | 琥珀夜灯 | 原创 | 暖黑纸面配琥珀标题，适合夜间阅读、小说和读书笔记。 |
 | [anuppuccin](./anuppuccin) | AnuPpuccin | Obsidian | @AnubisNekhet Catppuccin 衍生彩色层级 |
 | [border](./border) | Border | Obsidian | @Akifyss 高对比度边框风 |
 | [royal-velvet](./royal-velvet) | Royal Velvet | Obsidian | 紫色丝绒奢华暗色 |
@@ -73,8 +72,8 @@
 
 ```
 <theme-id>/
-├── theme.json   # 主题元数据：id / name / author / description / version / entry
-└── style.css    # 主题样式，作用域限定在 .container 内的预览与编辑视图
+├── theme.json   # 主题元数据：id / name / author / description / version / main
+└── style.css    # 源码、阅读、所见视图的配色与样式
 ```
 
 - `theme.json` 字段说明：
@@ -84,7 +83,20 @@
   - `author`：主题作者
   - `description`：简短描述
   - `main`：样式入口文件（通常为 `style.css`）
-- `style.css` 通过覆盖 `.container` 上的 CSS 变量以及 `.container .preview` 与 `.container.wysiwyg-v2 .ProseMirror` 两套选择器，保证预览与所见即所得编辑视图的视觉一致。
+- `style.css` 使用 `.container`、`.preview` 与 `.ProseMirror` 的样式。请在两个明暗模式下都检查文字、链接、代码块和表格。
+
+## 维护主题目录
+
+每个主题目录都可以独立安装。`catalog.json` 仅用于快速展示名称、作者、描述、版本和四种色样。插件选中某个主题时，才会读取该主题的完整样式。色样依次是背景、文字、强调色与代码底色。
+
+修改主题后，在本仓库根目录使用 Node.js 20 或更新版本运行以下命令，更新并检查索引。
+
+```sh
+node scripts/catalog.mjs
+node scripts/catalog.mjs --check
+```
+
+请保持 `theme.json`、目录名和 CSS 头部元数据一致，版本变化也应同步。保留 `--bg`、`--fg`、`--accent`、`--code-bg`、`--preview-bg`、`--wysiwyg-bg` 的六位十六进制色值。配套插件会根据库内主题的色样协调工具栏、文件侧栏和标签栏。
 
 ## 致谢
 

@@ -1,12 +1,12 @@
 /* @id lapis */
 /* @name Lapis */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description Typora Lapis 主题移植 - 蓝灰简约学术风 */
 
 .container {
-  --bg: #ffffff;
-  --fg: #34495e;
+  --bg: #ffffff !important;
+  --fg: #34495e !important;
   --code-bg: #f4f6f7;
   --code-border: #dde2e5;
   --code-fg: #34495e;
@@ -24,40 +24,40 @@
 }
 
 .container .preview {
-  --preview-bg: #ffffff;
+  --preview-bg: #ffffff !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #ffffff;
+  --wysiwyg-bg: #ffffff !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #2c3e50;
+  color: #2c3e50 !important;
   border-bottom: 2px solid #bdc3c7;
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #2c3e50;
+  color: #2c3e50 !important;
   border-bottom: 1px solid #bdc3c7;
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #2c3e50;
+  color: #2c3e50 !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left: 4px solid #3498db;
-  background: #f4f6f7;
-  color: #7f8c8d;
+  border-left: 4px solid #3498db !important;
+  background: #f4f6f7 !important;
+  color: #7f8c8d !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #3498db;
+  color: #2a7bb1 !important;
   text-decoration-color: #3498db;
 }
 
@@ -68,14 +68,14 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #ecf0f1;
-  color: #2c3e50;
+  background: #ecf0f1 !important;
+  color: #2c3e50 !important;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #f4f6f7;
-  color: #c0392b;
+  background: #f4f6f7 !important;
+  color: #c0392b !important;
   border-radius: 3px;
   padding: 2px 6px;
 }

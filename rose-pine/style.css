@@ -1,12 +1,12 @@
 /* @id rose-pine */
 /* @name Rosé Pine */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description Rosé Pine 配色 - 柔和粉紫调暗色 */
 
 .container {
-  --bg: #191724;
-  --fg: #e0def4;
+  --bg: #191724 !important;
+  --fg: #e0def4 !important;
   --muted: #908caa;
   --code-bg: #1f1d2e;
   --code-border: #26233a;
@@ -26,40 +26,40 @@
 }
 
 .container .preview {
-  --preview-bg: #191724;
+  --preview-bg: #191724 !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #191724;
+  --wysiwyg-bg: #191724 !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #eb6f92;
+  color: #eb6f92 !important;
   border-bottom-color: rgba(235, 111, 146, 0.25);
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #eb6f92;
+  color: #eb6f92 !important;
   border-bottom-color: rgba(235, 111, 146, 0.2);
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #eb6f92;
+  color: #eb6f92 !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #eb6f92;
-  background: rgba(235, 111, 146, 0.08);
-  color: #e0def4;
+  border-left-color: #eb6f92 !important;
+  background: rgba(235, 111, 146, 0.08) !important;
+  color: #e0def4 !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #ebbcba;
+  color: #ebbcba !important;
   text-decoration-color: rgba(235, 188, 186, 0.35);
 }
 
@@ -70,15 +70,15 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #26233a;
-  color: #e0def4;
+  background: #26233a !important;
+  color: #e0def4 !important;
   border-color: #403d52;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #26233a;
-  color: #ebbcba;
+  background: #26233a !important;
+  color: #ebbcba !important;
   border: 1px solid #403d52;
 }
 

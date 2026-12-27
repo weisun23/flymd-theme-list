@@ -1,0 +1,82 @@
+/* @id wisteria */
+/* @name 藤花笺 */
+/* @version 1.0.0 */
+/* @author flymd-theme-plugin */
+/* @description 淡藤紫底色、莓果色小标题和柔和圆角，适合手帐与灵感摘录。 */
+
+.container {
+  --bg: #fbf8ff !important;
+  --fg: #392f49 !important;
+  --muted: #6f6080;
+  --border: #dfcfed;
+  --accent: #6c4696;
+  --accent-hover: #914362;
+  --accent-light: #6c469621;
+  --code-bg: #f1eafb;
+  --code-fg: #392f49;
+  --code-border: #dfcfed;
+  --c-key: #6c4696;
+  --c-str: #914362;
+  --c-num: #3f627b;
+  --c-fn: #3f627b;
+  --c-com: #6f6080;
+  --table-border: #dfcfed;
+  --table-header-bg: #f1eafb;
+  --table-header-fg: #392f49;
+}
+
+.container .preview {
+  --preview-bg: #fbf8ff !important;
+}
+
+.container.wysiwyg-v2 {
+  --wysiwyg-bg: #fbf8ff !important;
+}
+
+.container .preview h1,
+.container.wysiwyg-v2 .ProseMirror h1 {
+  color: #6c4696 !important;
+  letter-spacing: 0.07em;
+  border-bottom: 2px dotted #c6a8e1;
+  padding-bottom: 0.35em;
+}
+
+.container .preview h2,
+.container.wysiwyg-v2 .ProseMirror h2 {
+  color: #914362 !important;
+  border-bottom: none;
+}
+
+.container :is(.preview, .ProseMirror) :is(h3, h4, h5, h6) {
+  color: var(--fg) !important;
+}
+
+.container :is(.preview, .ProseMirror) a {
+  color: var(--accent) !important;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.container :is(.preview, .ProseMirror) blockquote {
+  background: var(--code-bg) !important;
+  color: var(--fg) !important;
+  border: 1px solid var(--border) !important;
+  border-left: 4px solid var(--accent) !important;
+  border-radius: 12px;
+}
+
+.container :is(.preview, .ProseMirror) :not(pre) > code {
+  color: #914362 !important;
+  background: var(--code-bg) !important;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.container :is(.preview, .ProseMirror) :is(table, td, th) {
+  border-color: var(--table-border) !important;
+}
+
+.container :is(.preview, .ProseMirror) th {
+  background: var(--table-header-bg) !important;
+  color: var(--table-header-fg) !important;
+}

@@ -1,12 +1,12 @@
 /* @id whitey */
 /* @name Whitey */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description Typora Whitey 主题移植 - 纯白极简书写风 */
 
 .container {
-  --bg: #ffffff;
-  --fg: #333333;
+  --bg: #ffffff !important;
+  --fg: #333333 !important;
   --muted: #777777;
 
   --code-bg: #fafafa;
@@ -31,11 +31,11 @@
 }
 
 .container .preview {
-  --preview-bg: #ffffff;
+  --preview-bg: #ffffff !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #ffffff;
+  --wysiwyg-bg: #ffffff !important;
 }
 
 .container .preview-body,
@@ -45,41 +45,41 @@
 
 .container .preview-body h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #222222;
+  color: #222222 !important;
   font-weight: 700;
   border-bottom: none;
 }
 
 .container .preview-body h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #222222;
+  color: #222222 !important;
   font-weight: 700;
   border-bottom: none;
 }
 
 .container .preview-body h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #222222;
+  color: #222222 !important;
   font-weight: 700;
 }
 
 .container .preview-body blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left: 4px solid #dddddd;
-  background: transparent;
-  color: #666666;
+  border-left: 4px solid #dddddd !important;
+  background: transparent !important;
+  color: #666666 !important;
   padding: 0.4em 1em;
 }
 
 .container .preview-body a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #1e90ff;
+  color: #1976d1 !important;
   text-decoration: none;
 }
 
 .container .preview-body a:hover,
 .container.wysiwyg-v2 .ProseMirror a:hover {
-  color: #1873cc;
+  color: #1873cc !important;
   text-decoration: underline;
 }
 
@@ -99,15 +99,15 @@
 
 .container .preview-body table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #fafafa;
-  color: #222222;
+  background: #fafafa !important;
+  color: #222222 !important;
   font-weight: 700;
 }
 
 .container .preview-body :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #f5f5f5;
-  color: #c7254e;
+  background: #f5f5f5 !important;
+  color: #c7254e !important;
   padding: 2px 4px;
   border-radius: 3px;
   font-size: 0.9em;

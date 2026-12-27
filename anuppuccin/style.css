@@ -2,11 +2,11 @@
 /* @name AnuPpuccin */
 /* @author flymd-theme-plugin */
 /* @description Obsidian AnuPpuccin 主题（@AnubisNekhet）移植 - Catppuccin 衍生彩色 */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 
 .container {
-  --bg: #1e1e2e;
-  --fg: #cdd6f4;
+  --bg: #1e1e2e !important;
+  --fg: #cdd6f4 !important;
   --muted: #bac2de;
   --code-bg: #181825;
   --code-border: #313244;
@@ -26,40 +26,40 @@
 }
 
 .container .preview {
-  --preview-bg: #1e1e2e;
+  --preview-bg: #1e1e2e !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #1e1e2e;
+  --wysiwyg-bg: #1e1e2e !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #cba6f7;
+  color: #cba6f7 !important;
   border-bottom-color: rgba(203, 166, 247, 0.3);
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #89dceb;
+  color: #89dceb !important;
   border-bottom-color: rgba(137, 220, 235, 0.22);
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #a6e3a1;
+  color: #a6e3a1 !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #f9e2af;
-  background: rgba(249, 226, 175, 0.08);
-  color: #cdd6f4;
+  border-left-color: #f9e2af !important;
+  background: rgba(249, 226, 175, 0.08) !important;
+  color: #cdd6f4 !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #f5c2e7;
+  color: #f5c2e7 !important;
   text-decoration-color: rgba(245, 194, 231, 0.4);
 }
 
@@ -70,14 +70,14 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #313244;
-  color: #cba6f7;
+  background: #313244 !important;
+  color: #cba6f7 !important;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #181825;
-  color: #fab387;
+  background: #181825 !important;
+  color: #fab387 !important;
   border: 1px solid #313244;
 }
 

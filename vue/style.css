@@ -1,12 +1,12 @@
 /* @id vue */
 /* @name Vue */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description Typora Vue 主题移植 - Vue.js 官方文档风格 */
 
 .container {
-  --bg: #ffffff;
-  --fg: #2c3e50;
+  --bg: #ffffff !important;
+  --fg: #2c3e50 !important;
   --muted: #476582;
 
   --code-bg: #f6f8fa;
@@ -31,50 +31,50 @@
 }
 
 .container .preview {
-  --preview-bg: #ffffff;
+  --preview-bg: #ffffff !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #ffffff;
+  --wysiwyg-bg: #ffffff !important;
 }
 
 .container .preview-body h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #2c3e50;
+  color: #2c3e50 !important;
   border-bottom: 1px solid #eaecef;
   padding-bottom: 0.3em;
 }
 
 .container .preview-body h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #2c3e50;
+  color: #2c3e50 !important;
   border-bottom: 1px solid #eaecef;
   padding-bottom: 0.3em;
 }
 
 .container .preview-body h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #2c3e50;
+  color: #2c3e50 !important;
 }
 
 .container .preview-body blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left: 4px solid #42b983;
-  background: rgba(66,185,131,0.08);
-  color: #476582;
+  border-left: 4px solid #42b983 !important;
+  background: rgba(66,185,131,0.08) !important;
+  color: #476582 !important;
   padding: 0.6em 1em;
   border-radius: 0 4px 4px 0;
 }
 
 .container .preview-body a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #41b883;
+  color: #2f845e !important;
   text-decoration: none;
 }
 
 .container .preview-body a:hover,
 .container.wysiwyg-v2 .ProseMirror a:hover {
-  color: #3eaf7c;
+  color: #2f855e !important;
   text-decoration: underline;
 }
 
@@ -94,15 +94,15 @@
 
 .container .preview-body table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #f6f8fa;
-  color: #2c3e50;
+  background: #f6f8fa !important;
+  color: #2c3e50 !important;
   font-weight: 600;
 }
 
 .container .preview-body :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: rgba(27,31,35,0.05);
-  color: #476582;
+  background: rgba(27,31,35,0.05) !important;
+  color: #476582 !important;
   padding: 2px 4px;
   border-radius: 3px;
   font-size: 0.9em;

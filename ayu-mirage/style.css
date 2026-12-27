@@ -1,12 +1,12 @@
 /* @id ayu-mirage */
 /* @name Ayu Mirage */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description Ayu Mirage 配色 - 介于明暗之间 */
 
 .container {
-  --bg: #1f2430;
-  --fg: #cbccc6;
+  --bg: #1f2430 !important;
+  --fg: #cbccc6 !important;
   --muted: #707a8c;
   --code-bg: #191e2a;
   --code-border: #33415e;
@@ -26,40 +26,40 @@
 }
 
 .container .preview {
-  --preview-bg: #1f2430;
+  --preview-bg: #1f2430 !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #1f2430;
+  --wysiwyg-bg: #1f2430 !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #ffcc66;
+  color: #ffcc66 !important;
   border-bottom-color: rgba(255, 204, 102, 0.25);
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #ffcc66;
+  color: #ffcc66 !important;
   border-bottom-color: rgba(255, 204, 102, 0.2);
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #ffcc66;
+  color: #ffcc66 !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #ffa759;
-  background: rgba(255, 167, 89, 0.08);
-  color: #cbccc6;
+  border-left-color: #ffa759 !important;
+  background: rgba(255, 167, 89, 0.08) !important;
+  color: #cbccc6 !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #ffa759;
+  color: #ffa759 !important;
   text-decoration-color: rgba(255, 167, 89, 0.35);
 }
 
@@ -70,15 +70,15 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #232834;
-  color: #cbccc6;
+  background: #232834 !important;
+  color: #cbccc6 !important;
   border-color: #33415e;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #232834;
-  color: #ffcc66;
+  background: #232834 !important;
+  color: #ffcc66 !important;
   border: 1px solid #33415e;
 }
 

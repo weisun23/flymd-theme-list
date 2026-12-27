@@ -1,12 +1,12 @@
 /* @id pixyll */
 /* @name Pixyll */
 /* @author flymd-theme-plugin */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @description Typora Pixyll 主题 - 轻盈白衬线极简 */
 
 .container {
-  --bg: #ffffff;
-  --fg: #3a4145;
+  --bg: #ffffff !important;
+  --fg: #3a4145 !important;
   --muted: #9eabb3;
   --code-bg: #f5f7f9;
   --code-border: #dfe1e2;
@@ -26,11 +26,11 @@
 }
 
 .container .preview {
-  --preview-bg: #ffffff;
+  --preview-bg: #ffffff !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #ffffff;
+  --wysiwyg-bg: #ffffff !important;
 }
 
 /* 衬线字体：轻盈极简 */
@@ -42,34 +42,34 @@
 /* 标题：加粗大字号 */
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #191919;
+  color: #191919 !important;
   font-weight: 700;
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #191919;
+  color: #191919 !important;
   font-weight: 700;
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #191919;
+  color: #191919 !important;
   font-weight: 700;
 }
 
 /* 引用块：青蓝边淡背景 */
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #3eb0ef;
-  background: rgba(62, 176, 239, 0.04);
-  color: #3a4145;
+  border-left-color: #3eb0ef !important;
+  background: rgba(62, 176, 239, 0.04) !important;
+  color: #3a4145 !important;
 }
 
 /* 链接 */
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #3eb0ef;
+  color: #2c7daa !important;
   text-decoration-color: rgba(62, 176, 239, 0.4);
 }
 
@@ -81,16 +81,16 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #f5f7f9;
-  color: #191919;
+  background: #f5f7f9 !important;
+  color: #191919 !important;
 }
 
 /* 行内代码 */
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #f5f7f9;
+  background: #f5f7f9 !important;
   border: 1px solid #dfe1e2;
-  color: #3a4145;
+  color: #3a4145 !important;
 }
 
 /* 分割线 */

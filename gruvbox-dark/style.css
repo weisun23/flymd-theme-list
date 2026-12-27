@@ -1,13 +1,21 @@
 /* @id gruvbox-dark */
 /* @name Gruvbox Dark */
 /* @author flymd-theme-plugin */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @description Gruvbox Dark Hard - 复古暖色调暗色主题 */
 
 .container {
-  --bg: #1d2021;
-  --fg: #ebdbb2;
+  --bg: #1d2021 !important;
+  --fg: #ebdbb2 !important;
   --fg-muted: #a89984;
+  --muted: #a89984;
+  --accent: #fe8019;
+  --accent-hover: #fabd2f;
+  --accent-light: #fe80191f;
+  --border: #504945;
+  --table-border: #504945;
+  --table-header-bg: #282828;
+  --table-header-fg: #fabd2f;
   --code-bg: #282828;
   --code-border: #3c3836;
   --code-fg: #ebdbb2;
@@ -19,47 +27,47 @@
 }
 
 .container .preview {
-  --preview-bg: #1d2021;
+  --preview-bg: #1d2021 !important;
   background: #1d2021;
-  color: #ebdbb2;
+  color: #ebdbb2 !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #1d2021;
+  --wysiwyg-bg: #1d2021 !important;
 }
 
 .container.wysiwyg-v2 .ProseMirror {
   background: #1d2021;
-  color: #ebdbb2;
+  color: #ebdbb2 !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #fabd2f;
+  color: #fabd2f !important;
   border-bottom-color: rgba(60, 56, 54, 1);
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #fabd2f;
+  color: #fabd2f !important;
   border-bottom-color: rgba(60, 56, 54, 1);
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #fe8019;
+  color: #fe8019 !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left: 4px solid #b8bb26;
-  background: rgba(184, 187, 38, 0.1);
-  color: #a89984;
+  border-left: 4px solid #b8bb26 !important;
+  background: rgba(184, 187, 38, 0.1) !important;
+  color: #a89984 !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #fe8019;
+  color: #fe8019 !important;
   text-decoration-color: rgba(254, 128, 25, 0.3);
 }
 
@@ -70,8 +78,8 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #3c3836;
-  color: #fabd2f;
+  background: #3c3836 !important;
+  color: #fabd2f !important;
   border-color: #504945;
 }
 
@@ -82,9 +90,9 @@
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #282828;
+  background: #282828 !important;
   border: 1px solid #3c3836;
-  color: #fe8019;
+  color: #fe8019 !important;
   border-radius: 3px;
   padding: 0.15em 0.4em;
 }

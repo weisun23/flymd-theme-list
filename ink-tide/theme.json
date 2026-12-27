@@ -1,0 +1,8 @@
+{
+  "id": "ink-tide",
+  "name": "潮汐蓝",
+  "version": "1.0.0",
+  "author": "flymd-theme-plugin",
+  "description": "墨蓝底、海盐白正文与浅青高亮，适合代码和技术笔记。",
+  "main": "style.css"
+}

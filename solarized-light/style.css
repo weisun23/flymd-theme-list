@@ -1,12 +1,12 @@
 /* @id solarized-light */
 /* @name Solarized Light */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description 经典 Ethan Schoonover Solarized 浅色配色 - 米黄护眼 */
 
 .container {
-  --bg: #fdf6e3;
-  --fg: #586e75;
+  --bg: #fdf6e3 !important;
+  --fg: #586e75 !important;
   --code-bg: #eee8d5;
   --code-border: #93a1a1;
   --code-fg: #586e75;
@@ -24,40 +24,40 @@
 }
 
 .container .preview {
-  --preview-bg: #fdf6e3;
+  --preview-bg: #fdf6e3 !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #fdf6e3;
+  --wysiwyg-bg: #fdf6e3 !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #b58900;
+  color: #b18600 !important;
   border-bottom: 2px solid #93a1a1;
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #b58900;
+  color: #b18600 !important;
   border-bottom: 1px solid #93a1a1;
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #b58900;
+  color: #b18600 !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left: 4px solid #859900;
-  background: #eee8d5;
-  color: #586e75;
+  border-left: 4px solid #859900 !important;
+  background: #eee8d5 !important;
+  color: #586e75 !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #268bd2;
+  color: #2076b3 !important;
   text-decoration-color: #268bd2;
 }
 
@@ -68,14 +68,14 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #eee8d5;
-  color: #586e75;
+  background: #eee8d5 !important;
+  color: #586e75 !important;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #eee8d5;
-  color: #d33682;
+  background: #eee8d5 !important;
+  color: #d33682 !important;
   border-radius: 3px;
   padding: 2px 6px;
 }

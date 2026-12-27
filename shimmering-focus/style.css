@@ -1,12 +1,12 @@
 /* @id shimmering-focus */
 /* @name Shimmering Focus */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description Obsidian Shimmering Focus 主题（@chrisgrieser）移植 - 极简专注白 */
 
 .container {
-  --bg: #fafafa;
-  --fg: #1c1c1c;
+  --bg: #fafafa !important;
+  --fg: #1c1c1c !important;
   --muted: #6e6e6e;
   --code-bg: #f0f0f0;
   --code-border: #e0e0e0;
@@ -26,49 +26,49 @@
 }
 
 .container .preview {
-  --preview-bg: #fafafa;
+  --preview-bg: #fafafa !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #fafafa;
+  --wysiwyg-bg: #fafafa !important;
 }
 
 /* 标题：纯黑，h1 极简无下划线，h2 细分割线 */
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #000000;
+  color: #000000 !important;
   border-bottom: none;
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #000000;
+  color: #000000 !important;
   border-bottom: 1px solid #dcdcdc;
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #000000;
+  color: #000000 !important;
 }
 
 /* 引用块：纯净无背景 */
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #dcdcdc;
-  background: transparent;
-  color: #4a4a4a;
+  border-left-color: #dcdcdc !important;
+  background: transparent !important;
+  color: #4a4a4a !important;
 }
 
 /* 链接：书签蓝 */
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #0066cc;
+  color: #0066cc !important;
   text-decoration-color: rgba(0, 102, 204, 0.35);
 }
 
 .container .preview a:hover,
 .container.wysiwyg-v2 .ProseMirror a:hover {
-  color: #004c99;
+  color: #004c99 !important;
 }
 
 /* 表格 */
@@ -79,8 +79,8 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #f0f0f0;
-  color: #1c1c1c;
+  background: #f0f0f0 !important;
+  color: #1c1c1c !important;
   border-color: #dcdcdc;
 }
 
@@ -92,8 +92,8 @@
 /* 行内代码：等宽 */
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #f0f0f0;
-  color: #1c1c1c;
+  background: #f0f0f0 !important;
+  color: #1c1c1c !important;
   border: 1px solid #e0e0e0;
   font-family: "JetBrains Mono", "Fira Code", Menlo, Consolas, monospace;
 }
@@ -111,5 +111,5 @@
 .container.wysiwyg-v2 .ProseMirror pre code .token.comment,
 .container.wysiwyg-v2 .ProseMirror pre code .hljs-comment {
   font-style: italic;
-  color: #888888;
+  color: #888888 !important;
 }

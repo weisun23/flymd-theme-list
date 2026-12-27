@@ -1,7 +1,7 @@
 {
   "id": "solarized-dark",
   "name": "Solarized Dark",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "flymd-theme-plugin",
   "description": "Solarized Dark - Ethan Schoonover 经典暗色",
   "main": "style.css"

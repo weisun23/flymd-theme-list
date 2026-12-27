@@ -1,0 +1,542 @@
+{
+  "academic": {
+    "name": "Academic",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Academic 主题 - 学术论文 LaTeX 风",
+    "palette": [
+      "#ffffff",
+      "#1a1a1a",
+      "#990000",
+      "#f5f5f5"
+    ]
+  },
+  "amber-lamp": {
+    "name": "琥珀夜灯",
+    "author": "flymd-theme-plugin",
+    "version": "1.0.0",
+    "description": "暖黑纸面配琥珀标题，适合夜间阅读、小说和读书笔记。",
+    "palette": [
+      "#231f1c",
+      "#f0e1ce",
+      "#f4bd76",
+      "#332c26"
+    ]
+  },
+  "anuppuccin": {
+    "name": "AnuPpuccin",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Obsidian AnuPpuccin 主题（@AnubisNekhet）移植 - Catppuccin 衍生彩色",
+    "palette": [
+      "#1e1e2e",
+      "#cdd6f4",
+      "#f5c2e7",
+      "#181825"
+    ]
+  },
+  "atom-one-dark": {
+    "name": "Atom One Dark",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Atom/VSCode One Dark Pro 配色",
+    "palette": [
+      "#282c34",
+      "#abb2bf",
+      "#61afef",
+      "#21252b"
+    ]
+  },
+  "ayu-dark": {
+    "name": "Ayu Dark",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Ayu Dark 配色 - 深色暖橙强调",
+    "palette": [
+      "#0b0e14",
+      "#bfbdb6",
+      "#ff8f40",
+      "#0d1017"
+    ]
+  },
+  "ayu-light": {
+    "name": "Ayu Light",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Ayu Light 配色 - 暖橙浅色",
+    "palette": [
+      "#fafafa",
+      "#5c6166",
+      "#ff9940",
+      "#fcfcfc"
+    ]
+  },
+  "ayu-mirage": {
+    "name": "Ayu Mirage",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Ayu Mirage 配色 - 介于明暗之间",
+    "palette": [
+      "#1f2430",
+      "#cbccc6",
+      "#ffa759",
+      "#191e2a"
+    ]
+  },
+  "blue-topaz": {
+    "name": "Blue Topaz",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Obsidian Blue Topaz 主题（@PKM-er）移植 - 蓝水晶配色",
+    "palette": [
+      "#f5f6f8",
+      "#202124",
+      "#1e88e5",
+      "#eceff1"
+    ]
+  },
+  "border": {
+    "name": "Border",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Obsidian Border 主题（@Akifyss）移植 - 高对比度边框风",
+    "palette": [
+      "#0d0d0d",
+      "#e8e8e8",
+      "#ff6b6b",
+      "#0d0d0d"
+    ]
+  },
+  "california-coast": {
+    "name": "California Coast",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Obsidian California Coast 移植 - 加州海岸暖蓝浅色",
+    "palette": [
+      "#f7f3ec",
+      "#3d4451",
+      "#0277bd",
+      "#fbf5e8"
+    ]
+  },
+  "catppuccin-mocha": {
+    "name": "Catppuccin Mocha",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Catppuccin Mocha 配色 - 柔和暗紫调",
+    "palette": [
+      "#1e1e2e",
+      "#cdd6f4",
+      "#89b4fa",
+      "#181825"
+    ]
+  },
+  "cupertino": {
+    "name": "Cupertino",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Cupertino 主题 - macOS Big Sur 风格",
+    "palette": [
+      "#f5f5f7",
+      "#1d1d1f",
+      "#0071e3",
+      "#f0f0f3"
+    ]
+  },
+  "cybertron-flow": {
+    "name": "Cybertron Flow",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Obsidian Cybertron Flow 移植 - 赛博霓虹暗色",
+    "palette": [
+      "#0a0e27",
+      "#e0e7ff",
+      "#ff007f",
+      "#0d1340"
+    ]
+  },
+  "dracula": {
+    "name": "Dracula",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Dracula 官方配色 - 经典紫黑暗色",
+    "palette": [
+      "#282a36",
+      "#f8f8f2",
+      "#ff79c6",
+      "#21222c"
+    ]
+  },
+  "drake": {
+    "name": "Drake",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Typora Drake 主题移植 - 深绿暗色阅读风",
+    "palette": [
+      "#1e2127",
+      "#abb2bf",
+      "#61afef",
+      "#282c34"
+    ]
+  },
+  "everforest-dark": {
+    "name": "Everforest Dark",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Everforest Dark 配色 - 森林绿护眼暗色",
+    "palette": [
+      "#2d353b",
+      "#d3c6aa",
+      "#7fbbb3",
+      "#272e33"
+    ]
+  },
+  "github-dark": {
+    "name": "GitHub Dark",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "GitHub 官方文档暗色风格",
+    "palette": [
+      "#0d1117",
+      "#c9d1d9",
+      "#58a6ff",
+      "#161b22"
+    ]
+  },
+  "github-light": {
+    "name": "GitHub Light",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "GitHub 官方文档浅色风格",
+    "palette": [
+      "#ffffff",
+      "#1f2328",
+      "#0969da",
+      "#f6f8fa"
+    ]
+  },
+  "gruvbox-dark": {
+    "name": "Gruvbox Dark",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Gruvbox Dark Hard - 复古暖色调暗色主题",
+    "palette": [
+      "#1d2021",
+      "#ebdbb2",
+      "#fe8019",
+      "#282828"
+    ]
+  },
+  "han": {
+    "name": "Han",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Typora Han 主题移植 - 中式古典书法风",
+    "palette": [
+      "#fdfaf2",
+      "#2b1d0e",
+      "#a52a2a",
+      "#f2ebd9"
+    ]
+  },
+  "ink-tide": {
+    "name": "潮汐蓝",
+    "author": "flymd-theme-plugin",
+    "version": "1.0.0",
+    "description": "墨蓝底、海盐白正文与浅青高亮，适合代码和技术笔记。",
+    "palette": [
+      "#101e2b",
+      "#d6e8f0",
+      "#6addce",
+      "#192d40"
+    ]
+  },
+  "its-theme": {
+    "name": "ITS Theme",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Obsidian ITS Theme（@SlRvb）移植 - 多色调可切换",
+    "palette": [
+      "#fafbfc",
+      "#24292e",
+      "#0366d6",
+      "#f6f8fa"
+    ]
+  },
+  "kanagawa": {
+    "name": "Kanagawa",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Kanagawa 配色 - 日式浮世绘暗色",
+    "palette": [
+      "#1f1f28",
+      "#dcd7ba",
+      "#c0a36e",
+      "#16161d"
+    ]
+  },
+  "lapis": {
+    "name": "Lapis",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Typora Lapis 主题移植 - 蓝灰简约学术风",
+    "palette": [
+      "#ffffff",
+      "#34495e",
+      "#3498db",
+      "#f4f6f7"
+    ]
+  },
+  "lyt-mode": {
+    "name": "LYT Mode",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Obsidian LYT Mode（@nickmilo）移植 - Linking Your Thinking 笔记法专用",
+    "palette": [
+      "#f8f6f1",
+      "#3a3a3a",
+      "#705dcf",
+      "#efece4"
+    ]
+  },
+  "minimal": {
+    "name": "Minimal",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Obsidian Minimal 主题（@kepano）移植 - 极简黑白灰",
+    "palette": [
+      "#ffffff",
+      "#202020",
+      "#705dcf",
+      "#f6f6f6"
+    ]
+  },
+  "mist-tea": {
+    "name": "雾山青",
+    "author": "flymd-theme-plugin",
+    "version": "1.0.0",
+    "description": "薄雾白纸与青绿色批注，适合晨间长文和随笔。",
+    "palette": [
+      "#f4f8f4",
+      "#243e38",
+      "#106753",
+      "#e5f0e9"
+    ]
+  },
+  "monokai-pro": {
+    "name": "Monokai Pro",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Monokai Pro 配色 - 经典暗色编辑器配色",
+    "palette": [
+      "#2d2a2e",
+      "#fcfcfa",
+      "#ff6188",
+      "#221f22"
+    ]
+  },
+  "newsprint": {
+    "name": "Newsprint",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Typora Newsprint 主题 - 报纸版式衬线风",
+    "palette": [
+      "#fdfbf7",
+      "#1a1a1a",
+      "#1a4d8c",
+      "#f5f1e8"
+    ]
+  },
+  "nord": {
+    "name": "Nord",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Arctic Ice Studio Nord 配色 - 北欧极地暗色",
+    "palette": [
+      "#2e3440",
+      "#d8dee9",
+      "#88c0d0",
+      "#3b4252"
+    ]
+  },
+  "peach-oolong": {
+    "name": "蜜桃乌龙",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "暖色调浅色主题，适合长时间阅读",
+    "palette": [
+      "#fff7f0",
+      "#4a2c2a",
+      "#c2410c",
+      "#ffe8d6"
+    ]
+  },
+  "pixyll": {
+    "name": "Pixyll",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Typora Pixyll 主题 - 轻盈白衬线极简",
+    "palette": [
+      "#ffffff",
+      "#3a4145",
+      "#3eb0ef",
+      "#f5f7f9"
+    ]
+  },
+  "primary": {
+    "name": "Primary",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Obsidian Primary 主题（@CeciliaMay）移植 - 纯净亮色",
+    "palette": [
+      "#fff8f0",
+      "#404040",
+      "#d9a679",
+      "#fdf3e7"
+    ]
+  },
+  "rose-pine": {
+    "name": "Rosé Pine",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Rosé Pine 配色 - 柔和粉紫调暗色",
+    "palette": [
+      "#191724",
+      "#e0def4",
+      "#ebbcba",
+      "#1f1d2e"
+    ]
+  },
+  "royal-velvet": {
+    "name": "Royal Velvet",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Obsidian Royal Velvet 移植 - 紫色丝绒奢华暗色",
+    "palette": [
+      "#1a0d2e",
+      "#e9d5ff",
+      "#c084fc",
+      "#10081f"
+    ]
+  },
+  "sanctum": {
+    "name": "Sanctum",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Obsidian Sanctum 主题（@jdanielmourao）移植 - 优雅羊皮纸风",
+    "palette": [
+      "#f5efe6",
+      "#3e2f1c",
+      "#8d6e63",
+      "#ede4d3"
+    ]
+  },
+  "shimmering-focus": {
+    "name": "Shimmering Focus",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Obsidian Shimmering Focus 主题（@chrisgrieser）移植 - 极简专注白",
+    "palette": [
+      "#fafafa",
+      "#1c1c1c",
+      "#0066cc",
+      "#f0f0f0"
+    ]
+  },
+  "solarized-dark": {
+    "name": "Solarized Dark",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Solarized Dark - Ethan Schoonover 经典暗色",
+    "palette": [
+      "#002b36",
+      "#839496",
+      "#268bd2",
+      "#073642"
+    ]
+  },
+  "solarized-light": {
+    "name": "Solarized Light",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "经典 Ethan Schoonover Solarized 浅色配色 - 米黄护眼",
+    "palette": [
+      "#fdf6e3",
+      "#586e75",
+      "#268bd2",
+      "#eee8d5"
+    ]
+  },
+  "things": {
+    "name": "Things",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Obsidian Things 主题（@colineckert）移植 - 温暖橙色调",
+    "palette": [
+      "#fbfbf9",
+      "#3d3d3d",
+      "#1599f4",
+      "#f5f1ec"
+    ]
+  },
+  "tokyo-night": {
+    "name": "Tokyo Night",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Tokyo Night 配色 - 深紫蓝东京夜景",
+    "palette": [
+      "#1a1b26",
+      "#a9b1d6",
+      "#bb9af7",
+      "#16161e"
+    ]
+  },
+  "typora-github": {
+    "name": "Typora GitHub",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Typora 自带 GitHub 主题 - 经典文档风",
+    "palette": [
+      "#ffffff",
+      "#24292e",
+      "#0366d6",
+      "#f6f8fa"
+    ]
+  },
+  "vue": {
+    "name": "Vue",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Typora Vue 主题移植 - Vue.js 官方文档风格",
+    "palette": [
+      "#ffffff",
+      "#2c3e50",
+      "#41b883",
+      "#f6f8fa"
+    ]
+  },
+  "whitey": {
+    "name": "Whitey",
+    "author": "flymd-theme-plugin",
+    "version": "1.1.0",
+    "description": "Typora Whitey 主题移植 - 纯白极简书写风",
+    "palette": [
+      "#ffffff",
+      "#333333",
+      "#1e90ff",
+      "#fafafa"
+    ]
+  },
+  "wisteria": {
+    "name": "藤花笺",
+    "author": "flymd-theme-plugin",
+    "version": "1.0.0",
+    "description": "淡藤紫底色、莓果色小标题和柔和圆角，适合手帐与灵感摘录。",
+    "palette": [
+      "#fbf8ff",
+      "#392f49",
+      "#6c4696",
+      "#f1eafb"
+    ]
+  }
+}

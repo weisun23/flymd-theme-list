@@ -1,0 +1,8 @@
+{
+  "id": "mist-tea",
+  "name": "雾山青",
+  "version": "1.0.0",
+  "author": "flymd-theme-plugin",
+  "description": "薄雾白纸与青绿色批注，适合晨间长文和随笔。",
+  "main": "style.css"
+}

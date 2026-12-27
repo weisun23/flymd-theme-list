@@ -2,11 +2,11 @@
 /* @name Primary */
 /* @author flymd-theme-plugin */
 /* @description Obsidian Primary 主题（@CeciliaMay）移植 - 纯净亮色 */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 
 .container {
-  --bg: #fff8f0;
-  --fg: #404040;
+  --bg: #fff8f0 !important;
+  --fg: #404040 !important;
   --muted: #7f7f7f;
   --code-bg: #fdf3e7;
   --code-border: #e8d4b8;
@@ -26,39 +26,39 @@
 }
 
 .container .preview {
-  --preview-bg: #fff8f0;
+  --preview-bg: #fff8f0 !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #fff8f0;
+  --wysiwyg-bg: #fff8f0 !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #5e3023;
+  color: #5e3023 !important;
   border-bottom: 2px solid #d9a679;
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #5e3023;
+  color: #5e3023 !important;
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #5e3023;
+  color: #5e3023 !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #d9a679;
-  background: rgba(217, 166, 121, 0.08);
-  color: #5a4a3a;
+  border-left-color: #d9a679 !important;
+  background: rgba(217, 166, 121, 0.08) !important;
+  color: #5a4a3a !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #d9a679;
+  color: #8d6c4f !important;
   text-decoration-color: rgba(217, 166, 121, 0.4);
 }
 
@@ -69,14 +69,14 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #fdf3e7;
-  color: #5e3023;
+  background: #fdf3e7 !important;
+  color: #5e3023 !important;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #fdf3e7;
-  color: #d9534f;
+  background: #fdf3e7 !important;
+  color: #d9534f !important;
   border: 1px solid #e8d4b8;
 }
 

@@ -1,7 +1,7 @@
 {
   "id": "github-light",
   "name": "GitHub Light",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "flymd-theme-plugin",
   "description": "GitHub 官方文档浅色风格",
   "main": "style.css"

@@ -1,12 +1,12 @@
 /* @id ayu-light */
 /* @name Ayu Light */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @author flymd-theme-plugin */
 /* @description Ayu Light 配色 - 暖橙浅色 */
 
 .container {
-  --bg: #fafafa;
-  --fg: #5c6166;
+  --bg: #fafafa !important;
+  --fg: #5c6166 !important;
   --muted: #828c99;
   --code-bg: #fcfcfc;
   --code-border: #e6e1cf;
@@ -26,40 +26,40 @@
 }
 
 .container .preview {
-  --preview-bg: #fafafa;
+  --preview-bg: #fafafa !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #fafafa;
+  --wysiwyg-bg: #fafafa !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #3a4a5e;
+  color: #3a4a5e !important;
   border-bottom-color: rgba(58, 74, 94, 0.2);
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #3a4a5e;
+  color: #3a4a5e !important;
   border-bottom-color: rgba(58, 74, 94, 0.15);
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #3a4a5e;
+  color: #3a4a5e !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #ff9940;
-  background: rgba(255, 153, 64, 0.08);
-  color: #5c6166;
+  border-left-color: #ff9940 !important;
+  background: rgba(255, 153, 64, 0.08) !important;
+  color: #5c6166 !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #ff9940;
+  color: #a6632a !important;
   text-decoration-color: rgba(255, 153, 64, 0.3);
 }
 
@@ -70,15 +70,15 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #f0eee4;
-  color: #3a4a5e;
+  background: #f0eee4 !important;
+  color: #3a4a5e !important;
   border-color: #e6e1cf;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #f0eee4;
-  color: #fa8d3e;
+  background: #f0eee4 !important;
+  color: #fa8d3e !important;
   border: 1px solid #e6e1cf;
 }
 

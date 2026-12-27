@@ -1,12 +1,12 @@
 /* @id minimal */
 /* @name Minimal */
 /* @author flymd-theme-plugin */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 /* @description Obsidian Minimal 主题（@kepano）移植 - 极简黑白灰 */
 
 .container {
-  --bg: #ffffff;
-  --fg: #202020;
+  --bg: #ffffff !important;
+  --fg: #202020 !important;
   --code-bg: #f6f6f6;
   --code-border: #e0e0e0;
   --code-fg: #202020;
@@ -24,51 +24,51 @@
 }
 
 .container .preview {
-  --preview-bg: #ffffff;
+  --preview-bg: #ffffff !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #ffffff;
+  --wysiwyg-bg: #ffffff !important;
 }
 
 /* 标题：纯黑加粗 */
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #000000;
+  color: #000000 !important;
   font-weight: 700;
   border-bottom-color: #e0e0e0;
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #000000;
+  color: #000000 !important;
   font-weight: 700;
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #000000;
+  color: #000000 !important;
   font-weight: 700;
 }
 
 /* 次要文字 */
 .container .preview p,
 .container.wysiwyg-v2 .ProseMirror p {
-  color: #202020;
+  color: #202020 !important;
 }
 
 /* 引用块：淡灰色边 */
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #e0e0e0;
-  background: #fafafa;
-  color: #666666;
+  border-left-color: #e0e0e0 !important;
+  background: #fafafa !important;
+  color: #666666 !important;
 }
 
 /* 链接：紫罗兰 */
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #705dcf;
+  color: #705dcf !important;
   text-decoration-color: rgba(112, 93, 207, 0.3);
 }
 
@@ -80,14 +80,14 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #f6f6f6;
-  color: #202020;
+  background: #f6f6f6 !important;
+  color: #202020 !important;
 }
 
 /* 行内代码 */
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #f6f6f6;
+  background: #f6f6f6 !important;
   border: 1px solid #e0e0e0;
-  color: #202020;
+  color: #202020 !important;
 }

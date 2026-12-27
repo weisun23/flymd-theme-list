@@ -1,0 +1,81 @@
+/* @id amber-lamp */
+/* @name 琥珀夜灯 */
+/* @version 1.0.0 */
+/* @author flymd-theme-plugin */
+/* @description 暖黑纸面配琥珀标题，适合夜间阅读、小说和读书笔记。 */
+
+.container {
+  --bg: #231f1c !important;
+  --fg: #f0e1ce !important;
+  --muted: #beac98;
+  --border: #544538;
+  --accent: #f4bd76;
+  --accent-hover: #f4a590;
+  --accent-light: #f4bd7621;
+  --code-bg: #332c26;
+  --code-fg: #f0e1ce;
+  --code-border: #544538;
+  --c-key: #f4bd76;
+  --c-str: #f4a590;
+  --c-num: #a3d5c4;
+  --c-fn: #a3d5c4;
+  --c-com: #beac98;
+  --table-border: #544538;
+  --table-header-bg: #332c26;
+  --table-header-fg: #f0e1ce;
+}
+
+.container .preview {
+  --preview-bg: #231f1c !important;
+}
+
+.container.wysiwyg-v2 {
+  --wysiwyg-bg: #231f1c !important;
+}
+
+.container .preview h1,
+.container.wysiwyg-v2 .ProseMirror h1 {
+  color: #f4bd76 !important;
+  font-family: Georgia, "Songti SC", SimSun, serif;
+  border-bottom: 3px double #816448;
+  padding-bottom: 0.3em;
+}
+
+.container .preview h2,
+.container.wysiwyg-v2 .ProseMirror h2 {
+  color: #f4a590 !important;
+  border-bottom: none;
+}
+
+.container :is(.preview, .ProseMirror) :is(h3, h4, h5, h6) {
+  color: var(--fg) !important;
+}
+
+.container :is(.preview, .ProseMirror) a {
+  color: var(--accent) !important;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.container :is(.preview, .ProseMirror) blockquote {
+  background: var(--code-bg) !important;
+  color: var(--fg) !important;
+  border-left: 3px solid var(--accent) !important;
+  border-radius: 0 4px 4px 0;
+}
+
+.container :is(.preview, .ProseMirror) :not(pre) > code {
+  color: #f4a590 !important;
+  background: var(--code-bg) !important;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.container :is(.preview, .ProseMirror) :is(table, td, th) {
+  border-color: var(--table-border) !important;
+}
+
+.container :is(.preview, .ProseMirror) th {
+  background: var(--table-header-bg) !important;
+  color: var(--table-header-fg) !important;
+}

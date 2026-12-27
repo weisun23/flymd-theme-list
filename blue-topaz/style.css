@@ -2,11 +2,11 @@
 /* @name Blue Topaz */
 /* @author flymd-theme-plugin */
 /* @description Obsidian Blue Topaz 主题（@PKM-er）移植 - 蓝水晶配色 */
-/* @version 1.0.0 */
+/* @version 1.1.0 */
 
 .container {
-  --bg: #f5f6f8;
-  --fg: #202124;
+  --bg: #f5f6f8 !important;
+  --fg: #202124 !important;
   --muted: #5f6368;
   --code-bg: #eceff1;
   --code-border: #cfd8dc;
@@ -26,40 +26,40 @@
 }
 
 .container .preview {
-  --preview-bg: #ffffff;
+  --preview-bg: #ffffff !important;
 }
 
 .container.wysiwyg-v2 {
-  --wysiwyg-bg: #ffffff;
+  --wysiwyg-bg: #ffffff !important;
 }
 
 .container .preview h1,
 .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #1976d2;
+  color: #1976d2 !important;
   border-bottom-color: rgba(25, 118, 210, 0.25);
 }
 
 .container .preview h2,
 .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #1976d2;
+  color: #1976d2 !important;
   border-bottom-color: rgba(25, 118, 210, 0.18);
 }
 
 .container .preview h3,
 .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #1e88e5;
+  color: #1e88e5 !important;
 }
 
 .container .preview blockquote,
 .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #42a5f5;
-  background: rgba(66, 165, 245, 0.08);
-  color: #37474f;
+  border-left-color: #42a5f5 !important;
+  background: rgba(66, 165, 245, 0.08) !important;
+  color: #37474f !important;
 }
 
 .container .preview a,
 .container.wysiwyg-v2 .ProseMirror a {
-  color: #1e88e5;
+  color: #1b79cc !important;
   text-decoration-color: rgba(30, 136, 229, 0.35);
 }
 
@@ -70,14 +70,14 @@
 
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
-  background: #eceff1;
-  color: #1976d2;
+  background: #eceff1 !important;
+  color: #1976d2 !important;
 }
 
 .container .preview :not(pre) > code,
 .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #eceff1;
-  color: #d81b60;
+  background: #eceff1 !important;
+  color: #d81b60 !important;
   border: 1px solid #cfd8dc;
 }
 
@@ -88,9 +88,10 @@
 
 /* 暗色：系统偏好 */
 @media (prefers-color-scheme: dark) {
-  .container {
-    --bg: #1a1f2e;
-    --fg: #cfd8dc;
+  body:not(.light-mode) #app,
+  body:not(.light-mode) .container {
+    --bg: #1a1f2e !important;
+    --fg: #cfd8dc !important;
     --muted: #78909c;
     --code-bg: #212733;
     --code-border: #2c3444;
@@ -109,72 +110,73 @@
     --border: #37474f;
   }
 
-  .container .preview {
-    --preview-bg: #1a1f2e;
+  body:not(.light-mode) .container .preview {
+    --preview-bg: #1a1f2e !important;
   }
 
-  .container.wysiwyg-v2 {
-    --wysiwyg-bg: #1a1f2e;
+  body:not(.light-mode) .container.wysiwyg-v2 {
+    --wysiwyg-bg: #1a1f2e !important;
   }
 
-  .container .preview h1,
-  .container.wysiwyg-v2 .ProseMirror h1 {
-    color: #64b5f6;
+  body:not(.light-mode) .container .preview h1,
+  body:not(.light-mode) .container.wysiwyg-v2 .ProseMirror h1 {
+    color: #64b5f6 !important;
     border-bottom-color: rgba(100, 181, 246, 0.3);
   }
 
-  .container .preview h2,
-  .container.wysiwyg-v2 .ProseMirror h2 {
-    color: #64b5f6;
+  body:not(.light-mode) .container .preview h2,
+  body:not(.light-mode) .container.wysiwyg-v2 .ProseMirror h2 {
+    color: #64b5f6 !important;
     border-bottom-color: rgba(100, 181, 246, 0.2);
   }
 
-  .container .preview h3,
-  .container.wysiwyg-v2 .ProseMirror h3 {
-    color: #90caf9;
+  body:not(.light-mode) .container .preview h3,
+  body:not(.light-mode) .container.wysiwyg-v2 .ProseMirror h3 {
+    color: #90caf9 !important;
   }
 
-  .container .preview blockquote,
-  .container.wysiwyg-v2 .ProseMirror blockquote {
-    border-left-color: #64b5f6;
-    background: rgba(100, 181, 246, 0.1);
-    color: #b0bec5;
+  body:not(.light-mode) .container .preview blockquote,
+  body:not(.light-mode) .container.wysiwyg-v2 .ProseMirror blockquote {
+    border-left-color: #64b5f6 !important;
+    background: rgba(100, 181, 246, 0.1) !important;
+    color: #b0bec5 !important;
   }
 
-  .container .preview a,
-  .container.wysiwyg-v2 .ProseMirror a {
-    color: #64b5f6;
+  body:not(.light-mode) .container .preview a,
+  body:not(.light-mode) .container.wysiwyg-v2 .ProseMirror a {
+    color: #64b5f6 !important;
     text-decoration-color: rgba(100, 181, 246, 0.4);
   }
 
-  .container .preview table,
-  .container.wysiwyg-v2 .ProseMirror table {
+  body:not(.light-mode) .container .preview table,
+  body:not(.light-mode) .container.wysiwyg-v2 .ProseMirror table {
     border-color: #37474f;
   }
 
-  .container .preview table th,
-  .container.wysiwyg-v2 .ProseMirror table th {
-    background: #263238;
-    color: #64b5f6;
+  body:not(.light-mode) .container .preview table th,
+  body:not(.light-mode) .container.wysiwyg-v2 .ProseMirror table th {
+    background: #263238 !important;
+    color: #64b5f6 !important;
   }
 
-  .container .preview :not(pre) > code,
-  .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-    background: #212733;
-    color: #f06292;
+  body:not(.light-mode) .container .preview :not(pre) > code,
+  body:not(.light-mode) .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
+    background: #212733 !important;
+    color: #f06292 !important;
     border: 1px solid #2c3444;
   }
 
-  .container .preview hr,
-  .container.wysiwyg-v2 .ProseMirror hr {
+  body:not(.light-mode) .container .preview hr,
+  body:not(.light-mode) .container.wysiwyg-v2 .ProseMirror hr {
     border-top-color: #37474f;
   }
 }
 
 /* 暗色：手动切换兜底 */
+body.dark-mode #app,
 body.dark-mode .container {
-  --bg: #1a1f2e;
-  --fg: #cfd8dc;
+  --bg: #1a1f2e !important;
+  --fg: #cfd8dc !important;
   --muted: #78909c;
   --code-bg: #212733;
   --code-border: #2c3444;
@@ -194,40 +196,40 @@ body.dark-mode .container {
 }
 
 body.dark-mode .container .preview {
-  --preview-bg: #1a1f2e;
+  --preview-bg: #1a1f2e !important;
 }
 
 body.dark-mode .container.wysiwyg-v2 {
-  --wysiwyg-bg: #1a1f2e;
+  --wysiwyg-bg: #1a1f2e !important;
 }
 
 body.dark-mode .container .preview h1,
 body.dark-mode .container.wysiwyg-v2 .ProseMirror h1 {
-  color: #64b5f6;
+  color: #64b5f6 !important;
   border-bottom-color: rgba(100, 181, 246, 0.3);
 }
 
 body.dark-mode .container .preview h2,
 body.dark-mode .container.wysiwyg-v2 .ProseMirror h2 {
-  color: #64b5f6;
+  color: #64b5f6 !important;
   border-bottom-color: rgba(100, 181, 246, 0.2);
 }
 
 body.dark-mode .container .preview h3,
 body.dark-mode .container.wysiwyg-v2 .ProseMirror h3 {
-  color: #90caf9;
+  color: #90caf9 !important;
 }
 
 body.dark-mode .container .preview blockquote,
 body.dark-mode .container.wysiwyg-v2 .ProseMirror blockquote {
-  border-left-color: #64b5f6;
-  background: rgba(100, 181, 246, 0.1);
-  color: #b0bec5;
+  border-left-color: #64b5f6 !important;
+  background: rgba(100, 181, 246, 0.1) !important;
+  color: #b0bec5 !important;
 }
 
 body.dark-mode .container .preview a,
 body.dark-mode .container.wysiwyg-v2 .ProseMirror a {
-  color: #64b5f6;
+  color: #64b5f6 !important;
   text-decoration-color: rgba(100, 181, 246, 0.4);
 }
 
@@ -238,14 +240,14 @@ body.dark-mode .container.wysiwyg-v2 .ProseMirror table {
 
 body.dark-mode .container .preview table th,
 body.dark-mode .container.wysiwyg-v2 .ProseMirror table th {
-  background: #263238;
-  color: #64b5f6;
+  background: #263238 !important;
+  color: #64b5f6 !important;
 }
 
 body.dark-mode .container .preview :not(pre) > code,
 body.dark-mode .container.wysiwyg-v2 .ProseMirror :not(pre) > code {
-  background: #212733;
-  color: #f06292;
+  background: #212733 !important;
+  color: #f06292 !important;
   border: 1px solid #2c3444;
 }
 
