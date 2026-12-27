@@ -1,0 +1,9 @@
+{
+  "id": "festival-16-teacher",
+  "name": "教师节 · 桃李书香",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "向日葵、钢笔和课本，松绿行线留给批注和课堂笔记。",
+  "main": "style.css"
+}

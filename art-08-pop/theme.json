@@ -1,0 +1,9 @@
+{
+  "id": "art-08-pop",
+  "name": "波普 · 漫画放映厅",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "高饱和红蓝、粗描边与半调网点，像翻开印刷漫画。",
+  "main": "style.css"
+}

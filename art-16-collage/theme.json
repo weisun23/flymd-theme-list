@@ -1,0 +1,9 @@
+{
+  "id": "art-16-collage",
+  "name": "拼贴 · 旧信件",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "牛皮纸、邮戳和撕边胶带，像翻开塞满明信片的旧箱子。",
+  "main": "style.css"
+}

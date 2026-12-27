@@ -1,0 +1,9 @@
+{
+  "id": "game-11-teyvat",
+  "name": "原神 · 提瓦特旅途",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "经典游戏",
+  "description": "星形晶石、风车与云上城，金色星轨指向下一段旅程。",
+  "main": "style.css"
+}

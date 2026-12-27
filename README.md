@@ -1,17 +1,54 @@
 # flyMD 主题库
 
-这里有 45 套适用于 [flyMD](https://github.com/flyhunterl/flymd) 的主题，包含 24 套浅色、21 套深色。配合 [主题管理器](https://github.com/weisun23/flymd-theme-plugin) 0.2.0 可以按名称和明暗筛选，实时预览，也可以替换背景图或单独调整各区域的配色。
+[浏览完整目录](docs/themes.md) · [安装主题管理器](https://github.com/weisun23/flymd-theme-plugin) · [示例笔记](docs/examples)
+
+共 **200 套主题、12 个分类**，含 127 套浅色基调和 73 套深色基调。部分浅色主题也能跟随 flyMD 的夜间模式切换。建议先浏览再按需安装。
+
+## 新春特辑
+
+下图来自 Windows 版 flyMD 1.4.5 的真实窗口。点开主题名称可以查看样式，点截图可以看大图。
+
+| [春节 · 万家灯火](special-01-spring) | [央视春晚 · 今宵共此时](special-02-gala) |
+| --- | --- |
+| ![醒狮、灯笼和烟火古镇](docs/previews/spring.png) | ![帷幕、金话筒和舞台](docs/previews/gala.png) |
+| [喜羊羊与灰太狼 · 青青草原](special-03-grassland) | [三阳开泰 · 丁未迎春](special-04-three-rams) |
+| ![喜羊羊、灰太狼和羊村](docs/previews/grassland.png) | ![白瓷小羊与新年鼓](docs/previews/rams.png) |
+
+夜间效果可查看 [灯火夜色](docs/previews/spring-night.png)、[春晚蓝金夜场](docs/previews/gala-night.png)、[月下狼堡](docs/previews/castle.png) 和 [青玉羊年](docs/previews/rams-night.png)。
 
 ## 在 flyMD 里使用
 
-1. 在「扩展」中安装并启用 `weisun23/flymd-theme-plugin`。如果正在测试本地修改，请用「浏览…」选择含 `manifest.json` 和 `main.js` 的插件目录。
-2. 打开「主题 → 浏览主题库…」。联网时会读取在线目录，离线时可点「本地主题库」并选中本仓库的根目录。
-3. 点选主题，在「阅读」「源码」「所见」之间切换。点「安装主题」后，在「已安装」里选择「应用主题」。也可直接点「基于此主题定制」，在小窗点选区域并调色、加图，保存为独立主题。
-4. 批量安装时可先筛选，再点「安装筛选结果」。遇到相同 ID 会单独确认覆盖。安装完成后仍沿用原来的主题。
+1. 在「扩展」中输入 `weisun23/flymd-theme-plugin`，安装并启用 **0.3.0 或更新版本**。已有旧版本时，更新后请重新启动 flyMD。
+2. 打开「插件 → 主题 → 浏览主题库…」。按分类、明暗基调和关键词筛选，点击名称预览。选中后可以安装，也可直接基于主题定制。
+3. 离线使用时，在「导入 → 本地」选择含 `catalog.json` 的完整仓库根目录，点击「设为默认本地主题库」。以后打开会优先读取本地目录，可用「在线主题库」临时切换来源。
+4. 安装不改变当前外观。需要切换时，打开「已安装」并点击「应用主题」。筛选后可以只安装匹配到的主题，批量操作可中途停止。
 
-也可以从「导入 → GitHub」输入 `weisun23/flymd-theme-list/gruvbox-dark` 安装单个主题。从「导入 → 本地」选择子目录可安装单个主题，选择整个仓库目录可批量导入。请用插件导入以更新已安装索引。
+直接安装某一套时，可在「导入 → GitHub」填写 `weisun23/flymd-theme-list/special-01-spring`。插画与样式在同一个目录，手动下载时请保留整个主题目录。浏览时按需加载插画，安装后可离线使用。
 
-## 浅色主题
+打开 [新春大吉](docs/examples/新春大吉.md) 或 [青青草原](docs/examples/青青草原.md) 查看欢迎卡片。也可以在自己的笔记里写一级标题，下一段直接写引用块。文件树有独立的装饰区，缩小窗口时会收起部分插画，正文不受影响。源码、阅读与所见视图各用自己的内容布局。
+
+## 分类速览
+
+| 分类 | 数量 | 示例 |
+| --- | ---: | --- |
+| [新春特辑](docs/themes.md#新春特辑) | 4 | 春节、央视春晚、喜羊羊与灰太狼 |
+| [十二生肖](docs/themes.md#十二生肖) | 12 | 子鼠、丑牛、寅虎 |
+| [二十四节气](docs/themes.md#二十四节气) | 24 | 立春、雨水、惊蛰 |
+| [节日庆典](docs/themes.md#节日庆典) | 18 | 腊八、小年、除夕 |
+| [国漫经典](docs/themes.md#国漫经典) | 12 | 大闹天宫、哪吒、葫芦兄弟 |
+| [日漫物语](docs/themes.md#日漫物语) | 12 | 龙猫、千与千寻、天空之城 |
+| [环球动画](docs/themes.md#环球动画) | 12 | 猫和老鼠、海绵宝宝、史努比 |
+| [经典游戏](docs/themes.md#经典游戏) | 13 | 超级马力欧、塞尔达传说、宝可梦 |
+| [电影光影](docs/themes.md#电影光影) | 12 | 星际穿越、哈利波特、星球大战 |
+| [绘画风格](docs/themes.md#绘画风格) | 18 | 水墨、青绿山水、浮世绘 |
+| [材质质感](docs/themes.md#材质质感) | 18 | 青花瓷、汝窑、景泰蓝 |
+| [经典配色](docs/themes.md#经典配色) | 45 | Academic、琥珀夜灯、AnuPpuccin |
+
+作品相关的主题均为非官方同好设计。插画为本项目生成或绘制，名称用于说明灵感来源，不代表相关动画、游戏、电影或广播电视机构。主题不含游戏程序、影片片段或音频。
+
+## 经典配色来源
+
+### 浅色主题
 
 | 目录 | 名称 | 来源 | 描述 |
 | --- | --- | --- | --- |
@@ -40,7 +77,7 @@
 | [solarized-light](./solarized-light) | Solarized Light | 跨编辑器 | Ethan Schoonover 米黄护眼 |
 | [ayu-light](./ayu-light) | Ayu Light | 跨编辑器 | Ayu 暖橙浅色 |
 
-## 暗色主题
+### 暗色主题
 
 | 目录 | 名称 | 来源 | 描述 |
 | --- | --- | --- | --- |
@@ -68,26 +105,28 @@
 
 ## 主题包结构
 
-每个主题目录均包含以下两个核心文件：
+每个目录至少包含清单和样式，插画主题另带 PNG 图集。
 
 ```
 <theme-id>/
-├── theme.json   # 主题元数据：id / name / author / description / version / main
-└── style.css    # 源码、阅读、所见视图的配色与样式
+├── theme.json   # 主题元数据：id / name / author / description / version / category / main
+├── style.css    # 源码、阅读、所见视图的配色与样式
+└── *.png        # 可选的透明图集，放在 CSS 同目录
 ```
 
-- `theme.json` 字段说明：
+- `theme.json` 的常用字段
   - `id`：主题唯一标识，需与目录名一致
   - `name`：在主题菜单中显示的名称
   - `version`：版本号
   - `author`：主题作者
   - `description`：简短描述
-  - `main`：样式入口文件（通常为 `style.css`）
+  - `main` 指向样式入口，通常是 `style.css`。
+  - `category` 用于在管理器里按系列查找。老版本清单没有分类时，索引会归入经典配色。
 - `style.css` 使用 `.container`、`.preview` 与 `.ProseMirror` 的样式。请在两个明暗模式下都检查文字、链接、代码块和表格。
 
 ## 维护主题目录
 
-每个主题目录都可以独立安装。`catalog.json` 仅用于快速展示名称、作者、描述、版本和四种色样。插件选中某个主题时，才会读取该主题的完整样式。色样依次是背景、文字、强调色与代码底色。
+每个主题目录都可以独立安装。`catalog.json` 仅用于快速展示名称、作者、描述、分类、版本和四种色样。插件选中某个主题时，才会读取该主题的完整样式。色样依次是背景、文字、强调色与代码底色。
 
 修改主题后，在本仓库根目录使用 Node.js 20 或更新版本运行以下命令，更新并检查索引。
 
@@ -100,7 +139,7 @@ node scripts/catalog.mjs --check
 
 ## 致谢
 
-本仓库的多数主题为社区流行配色的 flyMD 适配版，灵感与配色来自以下优秀开源项目：
+经典配色系列的灵感来自以下项目。
 
 **Obsidian 主题**
 

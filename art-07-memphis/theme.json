@@ -1,0 +1,9 @@
+{
+  "id": "art-07-memphis",
+  "name": "孟菲斯 · 撞色派对",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "黑色波浪和跳动的彩点，写在粉蓝与鹅黄的拼贴纸上。",
+  "main": "style.css"
+}

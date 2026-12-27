@@ -1,0 +1,540 @@
+/* @id island-journal */
+/* @name 动森 · 岛屿手帐 */
+/* @version 1.0.0 */
+/* @category 经典游戏 */
+/* @author sunwei */
+/* @description 白天是奶油色的岛屿营地，夜晚点亮松树灯串。一级标题下的首个引用块会变成欢迎卡片。 */
+
+/* 仅装饰桌面界面，打印和导出沿用飞速 Markdown 的文档排版。 */
+@media screen {
+  #app {
+    --bg: #fdf6e5;
+    --fg: #362e20;
+    --accent: #507134;
+    --code-bg: #f6e9cb;
+    --preview-bg: #fdf6e5;
+    --wysiwyg-bg: #fdf6e5;
+    --muted: #746642;
+    --border: #ebdbaf;
+    --code-border: #e8d4a3;
+    --code-fg: #433b27;
+    --c-key: #8c4b27;
+    --c-fn: #517a32;
+    --c-num: #9c471f;
+    --c-com: #756c50;
+    --c-str: #336952;
+    --accent-hover: #385c29;
+    --accent-light: #e7eac8;
+    --table-border: #decc9f;
+    --table-header-bg: #f3e5bd;
+    --table-header-fg: #50452c;
+    --chrome-bg: #fcf0d3;
+    --chrome-panel-bg: #f9f0d8;
+    --isle-rim: #b2bc7c;
+    --isle-divider: #e6d6ae;
+    --isle-glow: #fffaf0;
+    --isle-green: #596632;
+    --isle-bar: #d7e3bd;
+    --isle-card: #fae5bb;
+    --isle-shade: #f4d89f;
+    --isle-stroke: #efd398;
+    --isle-selection: #d4e4b2;
+    --isle-icon: #81713f;
+    --isle-title: #312d1c;
+    --isle-cloth: #ffffff4d;
+    --isle-shadow: #a57e3a1a;
+    --isle-icons: url("./icons.png");
+    --isle-cover: radial-gradient(ellipse at 14% 8%, var(--isle-glow), transparent 62%);
+    --isle-leaf: 2.6% 6.5%;
+    --isle-icon-size: 667% 333.5%;
+    --isle-night: none;
+    --isle-figures: 1;
+    --isle-light: 1;
+    --isle-frame: 0 0 0 2px var(--isle-rim) inset, 0 0 0 4px var(--isle-cloth) inset;
+    --hover-bg: color-mix(in srgb, var(--accent) 10%, transparent);
+    --active-bg: var(--accent-light);
+    --border-strong: var(--isle-rim);
+    color: var(--fg);
+    background: var(--bg);
+    color-scheme: light;
+  }
+
+  /* FlyMD 在手动和跟随系统的夜间模式下都会给 body 加 dark-mode。 */
+  body.dark-mode #app {
+    --bg: #28271e;
+    --fg: #fff1cd;
+    --accent: #d4e389;
+    --code-bg: #3c3526;
+    --preview-bg: #28271e;
+    --wysiwyg-bg: #28271e;
+    --muted: #cbb994;
+    --border: #544a32;
+    --code-border: #665237;
+    --code-fg: #f9e6bd;
+    --c-key: #f2af72;
+    --c-fn: #bad67c;
+    --c-num: #ffcd81;
+    --c-com: #cebc92;
+    --c-str: #8dd5ad;
+    --accent-hover: #f3d186;
+    --accent-light: #474732;
+    --table-border: #645639;
+    --table-header-bg: #473d2c;
+    --table-header-fg: #f9e9bf;
+    --chrome-bg: #27251a;
+    --chrome-panel-bg: #302e22;
+    --isle-rim: #786235;
+    --isle-divider: #594b30;
+    --isle-glow: #302e21;
+    --isle-green: #d9dc9e;
+    --isle-bar: #41452b;
+    --isle-card: #45351d;
+    --isle-shade: #382917;
+    --isle-stroke: #605031;
+    --isle-selection: #585638;
+    --isle-icon: #edd595;
+    --isle-title: #fff2c9;
+    --isle-cloth: #bc893009;
+    --isle-shadow: #17150e80;
+    --isle-night: block;
+    --isle-figures: .88;
+    --isle-light: .85;
+    color-scheme: dark;
+  }
+
+  /* 覆盖宿主按模式写入的行内颜色，保留字体、阅读宽度与编辑器布局偏好。 */
+  #app .container {
+    --bg: inherit !important;
+    --fg: inherit !important;
+    --muted: inherit !important;
+    --preview-bg: inherit !important;
+    --wysiwyg-bg: inherit !important;
+    --accent: inherit !important;
+    --accent-light: inherit !important;
+    --border: inherit !important;
+    --code-bg: inherit !important;
+    --code-fg: inherit !important;
+    --code-border: inherit !important;
+    --table-border: inherit !important;
+    --table-header-bg: inherit !important;
+    --table-header-fg: inherit !important;
+    color: var(--fg) !important;
+    background-color: var(--bg) !important;
+  }
+
+  /* 纸张边框没有命中区，不妨碍窗口拖动、缩放和编辑。 */
+  #app::after {
+    content: "";
+    position: fixed;
+    z-index: 105;
+    inset: 0;
+    border-radius: 12px;
+    box-shadow: var(--isle-frame);
+    pointer-events: none;
+  }
+  #app .tabbar-row, #app .ribbon, #app .titlebar, #app .menubar {
+    color: var(--isle-green) !important;
+    border-color: var(--isle-divider) !important;
+    background: linear-gradient(105deg, var(--isle-cloth), transparent 80%), var(--chrome-bg) !important;
+  }
+  #app .tabbar-row { box-shadow: inset 0 -1px 0 var(--isle-divider); }
+  #app .tabbar-row .tabbar { background: transparent !important; }
+  #app .tabbar-tab, #app .tabbar-row :is(.filename,.tabbar-new-btn,.window-btn) {
+    color: var(--isle-icon) !important;
+  }
+  #app .tabbar-tab { border-radius: 8px; }
+  #app .tabbar-tab.active {
+    color: var(--isle-green) !important;
+    background: var(--accent-light) !important;
+    box-shadow: none;
+    font-weight: 650;
+  }
+  #app .tabbar-row .window-close:hover { background: #ad5235 !important; color: white !important; }
+  #app :is(.tabbar-new-btn,.ribbon-btn,.lib-action-btn):hover {
+    background-color: var(--hover-bg) !important;
+  }
+  #app .ribbon { border-right: 1px solid var(--isle-divider) !important; }
+  #app .ribbon-btn { color: var(--isle-green) !important; border-radius: 8px; }
+  #app .ribbon-btn:not(.active):not(:hover), #app .tabbar-row :is(.window-btn,.tabbar-new-btn):not(:hover) {
+    background: transparent !important;
+    border-color: transparent !important;
+  }
+  #app .ribbon-btn.active { background-color: var(--accent-light) !important; }
+  #app :is(.statusbar,.status-zoom,.wysiwyg-status) {
+    border: 1px solid var(--isle-divider) !important;
+    background: var(--chrome-bg) !important;
+    color: var(--isle-green) !important;
+    border-radius: 9px;
+  }
+
+  /* 复用原按钮与悬浮提示，图标来自同一张透明图集。 */
+  #app .ribbon #btn-filetree { --icon: 40.7% 6.5%; }
+  #app .ribbon #btn-open { --icon: 22% 96%; }
+  #app .ribbon #btn-mode { --icon: 96.5% 6.5%; }
+  #app .ribbon #btn-plugins { --icon: 96.5% 50%; }
+  #app .ribbon #btn-update { --icon: 22% 50%; }
+  #app .ribbon #btn-about { --icon: 22% 6.5%; }
+  #app .ribbon #btn-theme { --icon: var(--isle-leaf); }
+  #app .ribbon #btn-extensions { --icon: 2.5% 50%; }
+  #app .ribbon #btn-lang { --icon: 3% 96%; }
+  #app .ribbon :is(#btn-filetree,#btn-open,#btn-mode,#btn-plugins,#btn-update,#btn-about,#btn-theme,#btn-extensions,#btn-lang)::before {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    pointer-events: none;
+    background: var(--isle-icons) var(--icon) / var(--isle-icon-size) no-repeat;
+  }
+  #app .ribbon :is(#btn-filetree,#btn-open,#btn-mode,#btn-plugins,#btn-update,#btn-about,#btn-theme,#btn-extensions,#btn-lang) > svg {
+    visibility: hidden;
+  }
+  #app .tabbar-tab.active:has(.tabbar-tab-name[title$=".md" i]) .tabbar-tab-icon, #app .lib-vault-icon {
+    width: 1.48em;
+    height: 1.48em;
+    flex: none;
+    background: var(--isle-icons) var(--isle-leaf) / var(--isle-icon-size) no-repeat;
+  }
+  #app :is(.tabbar-tab.active:has(.tabbar-tab-name[title$=".md" i]) .tabbar-tab-icon, .lib-vault-icon) svg { visibility: hidden; }
+
+  /* 侧栏的草地由独立区域承载，文件变多时列表可以单独滚动。 */
+  #app .library:not(.hidden) { display: flex; flex-direction: column; }
+  #app :is(.library, .lib-outline.outline-floating) {
+    color: var(--fg) !important;
+    border-color: var(--isle-divider) !important;
+    background: linear-gradient(110deg, var(--isle-cloth), transparent 76%), var(--chrome-panel-bg) !important;
+    scrollbar-color: var(--isle-rim) transparent;
+    scrollbar-width: thin;
+  }
+  #app .library :is(.lib-header,.lib-header *,.lib-tree,.lib-outline,.lib-node,.lib-name,.lib-ico),
+  #app .lib-outline :is(.ol-item,.ol-tg) {
+    color: var(--fg) !important;
+    border-color: var(--isle-divider) !important;
+    background-color: transparent !important;
+  }
+  #app .library .lib-header {
+    flex: none;
+    padding: 9px 11px;
+    background: linear-gradient(112deg, var(--isle-bar), var(--chrome-panel-bg)) !important;
+    border-block-end: 1px solid var(--isle-divider);
+  }
+  #app .library .lib-vault-name { font-weight: 680; color: var(--isle-green) !important; }
+  #app .library .lib-vault-list:empty { display: none; }
+  #app .library .lib-header .lib-vault-icon {
+    background: var(--isle-icons) var(--isle-leaf) / var(--isle-icon-size) no-repeat !important;
+    opacity: 1;
+  }
+  #app .library .lib-node .lib-tg { color: var(--isle-green) !important; opacity: .72; }
+  #app .library .lib-node .lib-tg path { fill: currentColor; }
+  #app .library .lib-children { border-color: var(--isle-divider) !important; }
+  #app .library .lib-actions { gap: 4px; }
+  #app .library :is(.lib-action-btn,.lib-icon-btn) { color: var(--isle-green) !important; }
+  #app .library :is(.lib-action-btn.active,.lib-action-btn:hover) { background-color: var(--isle-selection) !important; }
+  #app .library :is(.lib-tree,.lib-outline):not(.outline-floating) {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--isle-rim) transparent;
+    padding-block: 10px;
+  }
+  #app .library .lib-node, #app .lib-outline .ol-item { min-height: 29px; border-radius: 7px; }
+  #app .library .lib-node:hover, #app .lib-outline .ol-item:hover { background: var(--hover-bg) !important; }
+  #app .library .lib-node.selected, #app .lib-outline .ol-item.active { background: var(--accent-light) !important; }
+  #app .library .lib-node.selected .lib-name { color: var(--isle-green) !important; font-weight: 680; }
+  #app .library .lib-node.selected .lib-name::after {
+    content: "";
+    display: inline-block;
+    width: 1.3em;
+    height: 1.3em;
+    vertical-align: -.24em;
+    margin-left: .22em;
+    background: var(--isle-icons) var(--isle-leaf) / var(--isle-icon-size) no-repeat;
+  }
+  #app .library .lib-ico-markdown, #app .library .lib-ico-folder { color: var(--isle-green) !important; }
+  /* 大图直接声明一次。长 data URL 用作自定义属性时，桌面 WebView 会丢弃图像。 */
+  #app .library::after,
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:where([data-area="quote"]))::before,
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:where([data-area="quote"]))::after,
+  #app .container :is(.preview-body,.ProseMirror) > :is(ul,ol):last-child:has(> li input[type="checkbox"], > li[data-item-type="task"])::after {
+    background-image: url("./island.png");
+    background-repeat: no-repeat;
+  }
+  #app .library::after {
+    content: "";
+    display: block;
+    pointer-events: none;
+    flex: none;
+    width: 100%;
+    aspect-ratio: 2.9;
+    margin-top: auto;
+    background-size: 200% 386.67%;
+    background-position: left 84.6%;
+    filter: brightness(var(--isle-light));
+  }
+
+  /* 三种模式使用相同纸色。滚动容器用于按实际栏宽缩放卡片。 */
+  #app .container :is(.preview, #md-wysiwyg-root) {
+    container: island / inline-size;
+    color: var(--fg) !important;
+    background: var(--isle-cover), var(--preview-bg) !important;
+    scrollbar-width: thin;
+    scrollbar-color: var(--isle-rim) transparent;
+  }
+  #app .container.wysiwyg-v2 #md-wysiwyg-root { background-color: var(--wysiwyg-bg) !important; }
+  #app .container .editor {
+    background: var(--isle-cover), var(--bg) !important;
+    color: var(--fg) !important;
+    caret-color: var(--accent);
+    scrollbar-color: var(--isle-rim) transparent;
+  }
+  #app .container .editor-gutter {
+    background-color: var(--chrome-panel-bg) !important;
+    color: var(--muted) !important;
+    box-shadow: inset -1px 0 0 var(--isle-divider);
+  }
+  #app .container .editor-line-number.active { color: var(--accent) !important; }
+  #app .container :is(.preview-body,.ProseMirror) {
+    color: var(--fg) !important;
+    background-color: transparent !important;
+    line-height: var(--layout-line-height,1.78);
+    caret-color: var(--accent);
+    padding-top: clamp(12px, 2.9cqi, 34px);
+  }
+  #app .container :is(.preview-body,.ProseMirror) :is(p,li,span):not([class]) { color: inherit !important; }
+  #app .container :is(.preview-body,.ProseMirror) :is(h1,h2,h3,h4,h5,h6) {
+    font-family: var(--font-body, "Segoe UI", "Microsoft YaHei UI", "PingFang SC", sans-serif);
+    font-weight: 720;
+    line-height: 1.4;
+    letter-spacing: .003em;
+    color: var(--isle-title) !important;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1 {
+    margin: 1.15em 0 .57em;
+    padding: 0;
+    border: none;
+    font-size: 1.94em;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1:first-child { margin-top: 0; }
+  body.dark-mode #app :is(.tabbar-tab-icon,.lib-vault-icon), body.dark-mode #app h1::after {
+    filter: brightness(1.24);
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1::after {
+    content: "";
+    display: inline-block;
+    width: 1.1em;
+    height: 1.1em;
+    margin-left: .31em;
+    vertical-align: -.18em;
+    background: var(--isle-icons) var(--isle-leaf) / var(--isle-icon-size) no-repeat;
+    pointer-events: none;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h2 {
+    font-size: 1.26em;
+    margin: 1.12em 0 .56em;
+    padding-bottom: .38em;
+    border-bottom: 1px solid var(--isle-divider);
+  }
+  #app .container :is(.preview-body,.ProseMirror) h3 { font-size: 1.08em; color: var(--isle-green) !important; }
+  #app .container :is(.preview-body,.ProseMirror) a {
+    color: var(--accent) !important;
+    text-decoration: underline;
+    text-underline-offset: .23em;
+    text-decoration-thickness: 1px;
+  }
+  #app .container :is(.preview-body,.ProseMirror) a:hover { color: var(--accent-hover) !important; }
+  #app .container :is(.preview-body,.ProseMirror) ::selection { color: var(--fg); background: var(--isle-selection); }
+  #app .container :is(.preview-body,.ProseMirror) blockquote {
+    padding: .8em 1.1em;
+    border-radius: 0 10px 10px 0;
+    border-left: 3px solid var(--isle-rim);
+    color: var(--fg) !important;
+    background: var(--code-bg) !important;
+    font-style: normal;
+    box-shadow: none;
+  }
+
+  /* 欢迎卡片只修饰紧跟一级标题的引用，正文仍是原始 Markdown。 */
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:where([data-area="quote"])) {
+    --card-h: clamp(114px, 21cqi, 164px);
+    box-sizing: border-box;
+    position: relative;
+    min-height: var(--card-h);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: .92em clamp(154px, 32cqi, 242px) .92em clamp(78px, 15.8cqi, 126px);
+    margin: 0 0 1.1em;
+    border: 1px solid var(--isle-stroke) !important;
+    border-radius: 12px;
+    background: linear-gradient(112deg,var(--isle-card) 20%,var(--isle-shade)) !important;
+    box-shadow: inset 0 1px 0 var(--isle-cloth),0 1px 3px var(--isle-shadow);
+    overflow-wrap: anywhere;
+  }
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:where([data-area="quote"])) > p {
+    font-family: inherit;
+    font-style: normal;
+    line-height: 1.82;
+    margin: 0;
+    text-align: start;
+    text-indent: 0;
+  }
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:where([data-area="quote"]))::before,
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:where([data-area="quote"]))::after {
+    content: "";
+    position: absolute;
+    display: block;
+    pointer-events: none;
+    user-select: none;
+    filter: brightness(var(--isle-figures));
+  }
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:where([data-area="quote"]))::before {
+    height: calc(var(--card-h) * .75);
+    aspect-ratio: .64;
+    top: 50%;
+    left: 3.1%;
+    transform: translateY(-50%);
+    background-size: 468.75% 200%;
+    background-position: 19.35% 0;
+  }
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:where([data-area="quote"]))::after {
+    height: calc(var(--card-h) * .99);
+    aspect-ratio: 1.5;
+    right: .5%;
+    bottom: 0;
+    background-size: 200% 200%;
+    background-position: right top;
+  }
+
+  /* 树灯只占用任务列表右侧留白，正文很窄时不挤占文字宽度。 */
+  #app .container :is(.preview-body,.ProseMirror) :is(ul,ol):has(> li input[type="checkbox"]) {
+    padding-left: .08em;
+    list-style: none;
+    margin-block: .75em 1em;
+  }
+  /* 所见视图用列表节点记录勾选状态，阅读视图则有真实的 checkbox。 */
+  #app .container .ProseMirror ul:has(> li[data-item-type="task"]) { padding-left: 1.55em; }
+  #app .container .ProseMirror li[data-item-type="task"]:not(:has(input))::marker {
+    content: "☐  ";
+    font-family: "Segoe UI Symbol", sans-serif;
+    color: var(--isle-icon) !important;
+  }
+  #app .container .ProseMirror li[data-item-type="task"][data-checked="true"]:not(:has(input))::marker {
+    content: "☑  ";
+    color: var(--accent) !important;
+  }
+  #app .container .ProseMirror li[data-item-type="task"][data-checked="true"] > p {
+    text-decoration: line-through;
+    opacity: .7;
+  }
+  #app .container :is(.preview-body,.ProseMirror) li:has(> input[type="checkbox"]),
+  #app .container :is(.preview-body,.ProseMirror) li.task-list-item {
+    list-style: none;
+    margin-block: .44em;
+    line-height: 1.85;
+    color: var(--fg) !important;
+  }
+  #app .container :is(.preview-body,.ProseMirror) input[type="checkbox"] {
+    accent-color: var(--accent);
+    appearance: none;
+    display: inline-grid;
+    box-sizing: border-box;
+    place-content: center;
+    width: 1.12em;
+    height: 1.12em;
+    border: 1.6px solid var(--isle-icon) !important;
+    border-radius: 3px;
+    background: transparent !important;
+    cursor: pointer;
+    vertical-align: -.13em;
+    margin-right: .65em;
+  }
+  #app .container :is(.preview-body,.ProseMirror) input[type="checkbox"]:checked {
+    background: var(--accent) !important;
+    border-color: var(--accent) !important;
+  }
+  #app .container :is(.preview-body,.ProseMirror) input[type="checkbox"]:checked::before {
+    content: "";
+    width: .48em;
+    height: .27em;
+    border: solid var(--bg);
+    border-width: 0 0 2px 2px;
+    transform: translateY(-1px) rotate(-45deg);
+  }
+  #app .container :is(.preview-body,.ProseMirror) input[type="checkbox"]:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  #app .container :is(.preview-body,.ProseMirror) > :is(ul,ol):last-child:has(> li input[type="checkbox"], > li[data-item-type="task"])::after {
+    content: "";
+    display: var(--isle-night);
+    position: absolute;
+    pointer-events: none;
+    width: min(42cqi, 335px);
+    aspect-ratio: 1.5;
+    right: -4.2%;
+    bottom: -.5em;
+    background-position: right bottom;
+    background-size: 200% 200%;
+  }
+  body.dark-mode #app .container :is(.preview-body,.ProseMirror) > :is(ul,ol):last-child:has(> li input[type="checkbox"], > li[data-item-type="task"]) {
+    position: relative;
+    padding-right: min(37cqi,290px);
+    min-height: min(25cqi,205px);
+    box-sizing: border-box;
+  }
+  body.dark-mode #app .container .preview-body:has(> h1 + blockquote) > ul.task-list:last-child:has(input[type="checkbox"]) {
+    min-height: clamp(164px, calc(100vh - 426px), 310px);
+  }
+  #app .container :is(.preview-body,.ProseMirror) :is(ul,ol) > li::marker { color: var(--accent); }
+  #app .container :is(.preview-body,.ProseMirror) hr { border: none; border-top: 1px dashed var(--isle-rim); }
+  #app .container :is(.preview-body,.ProseMirror) :is(th,td,table) {
+    color: var(--fg) !important;
+    border-color: var(--table-border) !important;
+  }
+  #app .container :is(.preview-body,.ProseMirror) :is(td,tr) { background: transparent !important; }
+  #app .container :is(.preview-body,.ProseMirror) th {
+    background: var(--table-header-bg) !important;
+    color: var(--table-header-fg) !important;
+  }
+  #app .container :is(.preview-body,.ProseMirror) :not(pre) > code {
+    border: 1px solid var(--code-border);
+    border-radius: 5px;
+    background: var(--code-bg) !important;
+    color: var(--accent-hover) !important;
+  }
+  #app .container :is(.preview-body,.ProseMirror) :is(.codebox,pre) {
+    background-color: var(--code-bg) !important;
+    color: var(--code-fg) !important;
+    border-color: var(--code-border) !important;
+    border-radius: 10px;
+  }
+  #app .container :is(.preview-body,.ProseMirror) pre code {
+    background: transparent !important;
+    color: var(--code-fg) !important;
+  }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-keyword { color: var(--c-key) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-string { color: var(--c-str) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-number { color: var(--c-num) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-comment { color: var(--c-com) !important; }
+
+  @container island (max-width: 490px) {
+    #app .container :is(.preview-body,.ProseMirror) h1 { font-size: 1.64em; }
+    #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:where([data-area="quote"])) {
+      --card-h: 106px;
+      padding-right: 1.1em;
+      padding-left: 76px;
+    }
+    #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:where([data-area="quote"]))::after { display: none; }
+    body.dark-mode #app .container :is(.preview-body,.ProseMirror) > :is(ul,ol):last-child:has(> li input[type="checkbox"], > li[data-item-type="task"]) {
+      padding-right: 0;
+      min-height: 0 !important;
+    }
+    #app .container :is(.preview-body,.ProseMirror) > :is(ul,ol):last-child:has(> li input[type="checkbox"], > li[data-item-type="task"])::after { display: none; }
+  }
+  @container island (max-width: 268px) {
+    #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:where([data-area="quote"])) { padding-left: 1em; min-height: auto; }
+    #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:where([data-area="quote"]))::before { display: none; }
+  }
+  @media (max-height: 490px) {
+    #app .library::after { display: none; }
+  }
+}

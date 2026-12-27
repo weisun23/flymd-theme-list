@@ -1,12 +1,12 @@
 /* @id solarized-dark */
 /* @name Solarized Dark */
-/* @version 1.1.0 */
+/* @version 1.1.1 */
 /* @author flymd-theme-plugin */
 /* @description Solarized Dark - Ethan Schoonover 经典暗色 */
 
 .container {
   --bg: #002b36 !important;
-  --fg: #839496 !important;
+  --fg: #93a1a1 !important;
   --muted: #586e75;
   --code-bg: #073642;
   --code-border: #586e75;

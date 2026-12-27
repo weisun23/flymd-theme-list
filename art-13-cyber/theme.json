@@ -1,0 +1,9 @@
+{
+  "id": "art-13-cyber",
+  "name": "赛博朋克 · 雨巷",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "青蓝电路、品红切角和雨夜灯牌，让代码段落一眼可辨。",
+  "main": "style.css"
+}

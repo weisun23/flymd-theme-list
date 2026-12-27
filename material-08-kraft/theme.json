@@ -1,0 +1,9 @@
+{
+  "id": "material-08-kraft",
+  "name": "牛皮纸 · 邮政档案",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "旧信袋颜色的牛皮纸，压边和邮政斜纹标记重要段落。",
+  "main": "style.css"
+}

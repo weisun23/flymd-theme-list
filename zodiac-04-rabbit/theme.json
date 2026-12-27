@@ -1,0 +1,9 @@
+{
+  "id": "zodiac-04-rabbit",
+  "name": "卯兔 · 月白桂花",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "十二生肖",
+  "description": "玉兔守着月饼，樱粉釉面和桂花金点亮页边。",
+  "main": "style.css"
+}

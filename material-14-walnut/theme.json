@@ -1,0 +1,9 @@
+{
+  "id": "material-14-walnut",
+  "name": "胡桃木 · 书房",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "深胡桃的年轮和长木纹，像暖灯下的旧书桌。",
+  "main": "style.css"
+}

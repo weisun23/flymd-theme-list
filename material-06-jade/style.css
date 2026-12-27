@@ -1,0 +1,267 @@
+/* @id material-06-jade */
+/* @name 翡翠 · 一池碧水 */
+/* @author sunwei */
+/* @version 1.0.0 */
+/* @category 材质质感 */
+/* @description 透光浅绿和游丝状石纹，像一枚在水中转动的玉佩。 */
+
+/* 屏幕主题，打印与文件内容沿用编辑器。 */
+@media screen {
+  #app {
+    --bg: #e1f5e8;
+    --fg: #183e31;
+    --muted: #506b60;
+    --accent: #086444;
+    --accent-hover: #666f3d;
+    --accent-light: #bedece;
+    --preview-bg: #e1f5e8;
+    --wysiwyg-bg: #e1f5e8;
+    --code-bg: #d3e8db;
+    --code-fg: #183e31;
+    --code-border: #b7cfc2;
+    --c-key: #086444;
+    --c-num: #5e6639;
+    --c-str: #246e59;
+    --c-fn: #355a94;
+    --c-com: #4d675d;
+    --border: #b7cfc2;
+    --border-strong: #95afa2;
+    --table-border: #b7cfc2;
+    --table-header-bg: #cbe7d8;
+    --table-header-fg: #183e31;
+    --chrome-panel-bg: #d5eddf;
+    --chrome-bg: #cbe7d8;
+    --panel-bg: #d5eddf;
+    --hover-bg: #bcddcc;
+    --active-bg: #bedece;
+    --table-row-hover: #d5eddf;
+    --scene-main: #086444;
+    --scene-detail: #96a556;
+    --scene-rule: #99c5b2;
+    --scene-title: #0e553c;
+    --scene-card: #d7ebd5;
+    --scene-note: #183e31;
+    --scene-rim: #79af99;
+    --scene-wash: #dbefdc;
+    --scene-light: #ffffff60;
+    color-scheme: light;
+    --scene-round: 8px;
+    --scene-font: "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;
+    --scene-fringe: linear-gradient(120deg, var(--scene-light), transparent 65%);
+    --scene-paper: linear-gradient(130deg, var(--scene-wash), transparent 52%);
+    --scene-band: linear-gradient(97deg, var(--scene-card), var(--chrome-panel-bg));
+    background-color: var(--bg);
+    color: var(--fg);
+  }
+  body.dark-mode #app {
+    --bg: #0d1f1f;
+    --fg: #f3faf3;
+    --muted: #a5b0ab;
+    --accent: #8fbeaa;
+    --accent-hover: #c0c99a;
+    --accent-light: #28403c;
+    --preview-bg: #0d1f1f;
+    --wysiwyg-bg: #0d1f1f;
+    --code-bg: #1e2f2f;
+    --code-fg: #f3faf3;
+    --code-border: #425150;
+    --c-key: #8fbeaa;
+    --c-num: #c0c99a;
+    --c-str: #90d59c;
+    --c-fn: #9cc6ff;
+    --c-com: #a5b0ab;
+    --border: #425150;
+    --border-strong: #647270;
+    --table-border: #425150;
+    --table-header-bg: #1f3532;
+    --table-header-fg: #f3faf3;
+    --chrome-panel-bg: #162928;
+    --chrome-bg: #1f3532;
+    --panel-bg: #162928;
+    --hover-bg: #253b38;
+    --active-bg: #28403c;
+    --table-row-hover: #162928;
+    --scene-main: #8fbeaa;
+    --scene-detail: #c0c99a;
+    --scene-rule: #38534d;
+    --scene-title: #b7d6c7;
+    --scene-card: #1f302b;
+    --scene-note: #f3faf3;
+    --scene-rim: #4b6b62;
+    --scene-wash: #1b2d29;
+    --scene-light: #ffffff0c;
+    color-scheme: dark;
+  }
+  #app .container {
+    --bg: inherit !important;
+    --fg: inherit !important;
+    --muted: inherit !important;
+    --accent: inherit !important;
+    --border: inherit !important;
+    --preview-bg: inherit !important;
+    --wysiwyg-bg: inherit !important;
+    --code-bg: inherit !important;
+    --code-fg: inherit !important;
+    --code-border: inherit !important;
+    --table-border: inherit !important;
+    --table-header-bg: inherit !important;
+    --table-header-fg: inherit !important;
+    color: var(--fg) !important;
+    background-color: var(--bg) !important;
+  }
+  #app .ribbon, #app .tabbar-row, #app .menubar {
+    color: var(--fg) !important;
+    background: var(--scene-fringe),var(--chrome-bg) !important;
+    border-color: var(--scene-rule) !important;
+  }
+  #app :is(.ribbon-btn,.tabbar-tab,.tabbar-new-btn,.window-btn,.filename) {
+    color: var(--fg) !important;
+    background-color: transparent !important;
+  }
+  #app .tabbar-tab.active, #app .ribbon-btn.active {
+    background: var(--active-bg) !important;
+    color: var(--fg) !important;
+    border-radius: min(var(--scene-round),8px);
+    box-shadow: inset 0 -2px var(--scene-main);
+  }
+  #app .ribbon-btn:hover, #app .tabbar-tab:hover { background-color: var(--hover-bg) !important; }
+  #app .window-btn.window-close:hover { background:#b72f33 !important; color:white !important; }
+  #app .library, #app .lib-outline.outline-floating {
+    color: var(--fg) !important;
+    background: var(--scene-fringe),var(--chrome-panel-bg) !important;
+    border-color: var(--scene-rule) !important;
+    scrollbar-width: thin;
+  }
+  #app .library .lib-header { background: var(--chrome-bg) !important; color: var(--fg) !important; }
+  #app .library :is(.lib-node,.lib-name,.lib-ico,.lib-tg,.lib-tree,.lib-header *,.lib-outline,.ol-item) {
+    color: var(--fg) !important;
+    background-color: transparent !important;
+    border-color: var(--border) !important;
+  }
+  #app .lib-node .lib-tg path { fill: currentColor; }
+  #app .library .lib-node.selected, #app .lib-outline .ol-item.active {
+    color: var(--fg) !important;
+    background: var(--accent-light) !important;
+    box-shadow: inset 3px 0 var(--scene-main);
+    border-radius: min(var(--scene-round),8px);
+  }
+  #app .library .lib-node:not(.selected):hover, #app .library .lib-icon-btn:hover { background:var(--hover-bg) !important; }
+  #app :is(.statusbar,.status-zoom,.wysiwyg-status) {
+    color: var(--fg) !important;
+    background: var(--chrome-panel-bg) !important;
+    border-color: var(--border) !important;
+  }
+  #app .container :is(.preview,#md-wysiwyg-root) { container: note / inline-size; }
+  #app .container :is(.preview,#md-wysiwyg-root,.editor) {
+    color: var(--fg) !important;
+    background-image: var(--scene-paper) !important;
+    background-color: var(--bg) !important;
+    scrollbar-color: var(--scene-rim) transparent;
+    caret-color: var(--accent);
+  }
+  #app .container .preview { background-color: var(--preview-bg) !important; }
+  #app .container.wysiwyg-v2 #md-wysiwyg-root { background-color: var(--wysiwyg-bg) !important; }
+  #app .container .editor-gutter {background:var(--chrome-panel-bg) !important; color:var(--muted) !important;}
+  #app .container .editor-line-number.active { color:var(--accent) !important; font-weight:bold; }
+  #app .container :is(.preview-body,.ProseMirror) {
+    background: transparent !important;
+    color: var(--fg) !important;
+    line-height: var(--layout-line-height,1.78);
+    padding-top: clamp(12px,2.6cqi,28px);
+  }
+  #app .container :is(.preview-body,.ProseMirror) :is(p,li,span):not([class]) {color: inherit !important;}
+  #app .container :is(.preview-body,.ProseMirror) :is(h1,h2,h3,h4,h5,h6) {
+    font-family: var(--scene-font);
+    line-height:1.45;
+    color:var(--scene-title) !important;
+    font-weight:700;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1 {
+    font-size: 1.92em;
+    margin:1.2em 0 .6em;
+    border-bottom:0;
+    padding:0;
+    letter-spacing:.02em;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1:first-child { margin-top:0; }
+  #app .container :is(.preview-body,.ProseMirror) h2 {
+    font-size:1.35em;
+    margin:1.15em 0 .55em;
+    padding:0 0 .25em;
+    border-bottom:1px solid var(--scene-rule);
+  }
+  #app .container :is(.preview-body,.ProseMirror) h3 { font-size:1.13em; color:var(--accent) !important; }
+  #app .container :is(.preview-body,.ProseMirror) a { color: var(--accent) !important; text-underline-offset:.22em; text-decoration: underline; }
+  #app .container :is(.preview-body,.ProseMirror) strong { color:inherit !important; }
+  #app .container :is(.preview-body,.ProseMirror) blockquote {
+    margin:1em 0;
+    padding:.85em 1.15em;
+    color:var(--scene-note) !important;
+    background:var(--scene-band) !important;
+    border:1px solid var(--scene-rule);
+    border-left:3px solid var(--scene-main) !important;
+    border-radius:var(--scene-round);
+    font-style:normal;
+    box-shadow:none;
+  }
+  #app .container :is(.preview-body,.ProseMirror) blockquote > p { margin:.2em 0; text-indent:0; line-height:1.78; text-align:start; }
+  #app .container :is(.preview-body,.ProseMirror) :is(.codebox,pre) {
+    color:var(--code-fg) !important;
+    background-color:var(--code-bg) !important;
+    border-color:var(--code-border) !important;
+    border-radius:min(12px,var(--scene-round));
+  }
+  #app .container :is(.preview-body,.ProseMirror) pre code { color:var(--code-fg) !important; background-color:transparent !important; }
+  #app .container :is(.preview-body,.ProseMirror) :not(pre) > code {
+    color:var(--c-key) !important;
+    background:var(--code-bg) !important;
+    border:1px solid var(--code-border);
+    border-radius:5px;
+    padding:.08em .33em;
+  }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-keyword { color: var(--c-key) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-string { color: var(--c-str) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-comment { color: var(--c-com) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-number { color: var(--c-num) !important; }
+  #app .container :is(.preview-body,.ProseMirror) :is(table,th,td) { border-color:var(--table-border) !important; color:var(--fg) !important; }
+  #app .container :is(.preview-body,.ProseMirror) :is(tr,td) { background-color:transparent !important; }
+  #app .container :is(.preview-body,.ProseMirror) th { background:var(--table-header-bg) !important; color:var(--table-header-fg) !important; }
+  #app .container :is(.preview-body,.ProseMirror) li::marker { color: var(--accent); }
+  #app .container :is(.preview-body,.ProseMirror) li.task-list-item { margin:.42em 0; list-style:none; }
+  #app .container :is(.preview-body,.ProseMirror) input[type="checkbox"] { accent-color:var(--accent); margin-right:.6em; cursor:pointer; }
+  #app .container :is(.preview-body,.ProseMirror) li[data-item-type="task"]:not(:has(input))::marker { content:"☐  "; color: var(--accent); }
+  #app .container :is(.preview-body,.ProseMirror) li[data-checked="true"]:not(:has(input))::marker { content:"☑  "; }
+  #app .container :is(.preview-body,.ProseMirror) hr { height:0; border:none; border-top:1px solid var(--scene-rule); }
+  #app .container :is(.preview-body,.ProseMirror) ::selection { color:var(--fg); background:var(--active-bg); }
+
+  #app {
+    --fabric:radial-gradient(ellipse at 10% 47%,#369e7833,transparent 52%),linear-gradient(126deg,#69b6782e 15%,#f9fff931 38%,#22905d22 43%,transparent 48%);
+    --scene-fringe:var(--fabric);
+    --scene-paper:linear-gradient(to right,transparent 0,var(--bg) 13%,var(--bg) 87%,transparent 100%),var(--fabric);
+    --scene-band:linear-gradient(90deg,var(--scene-card) 11%,var(--scene-card) 67%,transparent),var(--fabric);
+    --scene-round:14px;
+  }
+  #app .tabbar-row { box-shadow:inset 0 -2px 0 var(--scene-rim), inset 0 3px 0 var(--scene-light); }
+  #app .ribbon { box-shadow:inset -1px 0 var(--scene-rim); }
+  #app .library {
+    background:linear-gradient(var(--chrome-panel-bg) 0%,transparent 160%),var(--fabric),var(--chrome-panel-bg) !important;
+    outline:1px solid var(--scene-rim);
+    outline-offset:-6px;
+  }
+  #app .library .lib-header {background:var(--fabric),var(--chrome-bg) !important;}
+  #app .container :is(.preview-body,.ProseMirror) h1 {
+    font-family:Georgia,"STZhongsong","Songti SC",SimSun,serif;
+    letter-spacing:.06em;
+    border-bottom:4px double var(--scene-rim);
+    padding:.3em 0 .48em;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1::before { content:""; display:inline-block; width:.62em; height:.62em; margin:0 .58em .07em .1em;
+    background:radial-gradient(circle at 30% 28%,white,var(--scene-detail) 30%,var(--scene-main));
+    border-radius:50%; transform:rotate(45deg);
+    box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--scene-rim); }
+  #app .container :is(.preview-body,.ProseMirror) blockquote {border:1px solid var(--scene-rim); background-color:var(--chrome-panel-bg) !important;
+    outline:1px solid var(--scene-rim);outline-offset:-5px;padding:1.1em 1.4em;
+    box-shadow:inset 0 6px 12px var(--scene-light);}
+  #app .container :is(.preview-body,.ProseMirror) h2 {border-bottom-style:solid;}
+  #app .container :is(.preview-body,.ProseMirror) th { background:var(--fabric),var(--table-header-bg) !important; }
+}

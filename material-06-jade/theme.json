@@ -1,0 +1,9 @@
+{
+  "id": "material-06-jade",
+  "name": "翡翠 · 一池碧水",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "透光浅绿和游丝状石纹，像一枚在水中转动的玉佩。",
+  "main": "style.css"
+}

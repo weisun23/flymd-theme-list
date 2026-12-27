@@ -1,0 +1,9 @@
+{
+  "id": "donghua-06-bears",
+  "name": "熊出没 · 松林木屋",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "国漫经典",
+  "description": "熊大躲在松树边，暖木色和苔绿记录森林里的日常。",
+  "main": "style.css"
+}

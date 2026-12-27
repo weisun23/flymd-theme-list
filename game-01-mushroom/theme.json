@@ -1,0 +1,9 @@
+{
+  "id": "game-01-mushroom",
+  "name": "超级马力欧 · 蘑菇王国",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "经典游戏",
+  "description": "红蘑菇、金币和绿水管，蓝天边缘露出一行砖块。也可以搜超级玛丽。",
+  "main": "style.css"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "festival-12-lights",
+  "name": "新春灯会 · 玉兔巡游",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "小兔灯滚过石板路，油纸伞下人声热闹。暖杏纸面写一篇逛灯会的游记。",
+  "main": "style.css"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "anime-05-doraemon",
+  "name": "哆啦A梦 · 任意门",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "日漫物语",
+  "description": "竹蜻蜓和铃铛，蓝白口袋里藏一扇粉色的任意门。",
+  "main": "style.css"
+}

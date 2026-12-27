@@ -2,7 +2,7 @@
 /* @name Blue Topaz */
 /* @author flymd-theme-plugin */
 /* @description Obsidian Blue Topaz 主题（@PKM-er）移植 - 蓝水晶配色 */
-/* @version 1.1.0 */
+/* @version 1.1.1 */
 
 .container {
   --bg: #f5f6f8 !important;
@@ -21,7 +21,7 @@
   --accent-light: rgba(30, 136, 229, 0.12);
   --table-border: #cfd8dc;
   --table-header-bg: #eceff1;
-  --table-header-fg: #1976d2;
+  --table-header-fg: #1467b7;
   --border: #cfd8dc;
 }
 
@@ -71,7 +71,7 @@
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
   background: #eceff1 !important;
-  color: #1976d2 !important;
+  color: #1467b7 !important;
 }
 
 .container .preview :not(pre) > code,

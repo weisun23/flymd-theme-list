@@ -1,0 +1,9 @@
+{
+  "id": "toon-05-toy-story",
+  "name": "玩具总动员 · 牛仔星章",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "环球动画",
+  "description": "胡迪的牛仔帽、格子巾和警星，带你回到玩具房。",
+  "main": "style.css"
+}

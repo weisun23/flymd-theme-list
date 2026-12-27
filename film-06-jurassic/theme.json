@@ -1,0 +1,9 @@
+{
+  "id": "film-06-jurassic",
+  "name": "侏罗纪公园 · 琥珀档案",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "电影光影",
+  "description": "棕榈叶、恐龙化石与琥珀，像翻开一份远古野外档案。",
+  "main": "style.css"
+}

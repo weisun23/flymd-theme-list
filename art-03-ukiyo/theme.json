@@ -1,0 +1,9 @@
+{
+  "id": "art-03-ukiyo",
+  "name": "浮世绘 · 海上青岚",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "靛蓝浪花、朱红落日和远处的雪峰，像一张木版画。",
+  "main": "style.css"
+}

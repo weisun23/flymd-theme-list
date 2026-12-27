@@ -1,0 +1,9 @@
+{
+  "id": "material-13-leather",
+  "name": "皮革 · 旅行札记",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "焦糖皮革的颗粒和马鞍针脚，为旅行手帐扣上一条皮带。",
+  "main": "style.css"
+}

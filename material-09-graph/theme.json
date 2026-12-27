@@ -1,0 +1,9 @@
+{
+  "id": "material-09-graph",
+  "name": "方格纸 · 理科笔记",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "均匀的浅蓝细格配红色页边线，适合公式与项目草稿。",
+  "main": "style.css"
+}

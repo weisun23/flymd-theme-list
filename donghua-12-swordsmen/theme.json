@@ -1,0 +1,9 @@
+{
+  "id": "donghua-12-swordsmen",
+  "name": "虹猫蓝兔七侠传 · 长虹剑",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "国漫经典",
+  "description": "虹猫的蓝围巾和橙红剑穗，在温润米纸上写一段江湖。",
+  "main": "style.css"
+}

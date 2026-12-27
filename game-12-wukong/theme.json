@@ -1,0 +1,9 @@
+{
+  "id": "game-12-wukong",
+  "name": "黑神话：悟空 · 花果山",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "经典游戏",
+  "description": "铁棒、金箍与苍松，水墨山色配一笔赤金。",
+  "main": "style.css"
+}

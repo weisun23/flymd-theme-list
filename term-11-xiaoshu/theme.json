@@ -1,0 +1,9 @@
+{
+  "id": "term-11-xiaoshu",
+  "name": "小暑 · 西瓜蒲扇",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "一片冰西瓜，一把圆蒲扇。瓜瓤红和藤叶绿带来暑气里的清凉。",
+  "main": "style.css"
+}

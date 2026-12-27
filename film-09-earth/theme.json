@@ -1,0 +1,9 @@
+{
+  "id": "film-09-earth",
+  "name": "流浪地球 · 行星发动机",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "电影光影",
+  "description": "冰原上的蓝色光柱和红色救援车，用冷暖对比写一份航行日志。",
+  "main": "style.css"
+}

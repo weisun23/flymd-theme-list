@@ -1,0 +1,9 @@
+{
+  "id": "term-06-guyu",
+  "name": "谷雨 · 一篓新茶",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "牡丹初开，竹篓里是刚采的茶芽。纸页留一点暖白。",
+  "main": "style.css"
+}

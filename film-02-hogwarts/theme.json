@@ -1,0 +1,9 @@
+{
+  "id": "film-02-hogwarts",
+  "name": "哈利波特 · 霍格沃茨来信",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "电影光影",
+  "description": "魔法城堡、红色蒸汽列车与羊皮纸，请收好这封入学来信。",
+  "main": "style.css"
+}

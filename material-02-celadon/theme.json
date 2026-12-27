@@ -1,0 +1,9 @@
+{
+  "id": "material-02-celadon",
+  "name": "汝窑 · 雨过天青",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "青瓷开片与温润的釉光，适合阅读和整理摘录。",
+  "main": "style.css"
+}

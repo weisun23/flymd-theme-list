@@ -1,0 +1,9 @@
+{
+  "id": "donghua-05-shuke",
+  "name": "舒克和贝塔 · 起飞",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "国漫经典",
+  "description": "红黄直升机掠过蓝天，航线与仪表刻度陪你搭一座小小机场。",
+  "main": "style.css"
+}

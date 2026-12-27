@@ -1,0 +1,9 @@
+{
+  "id": "material-01-porcelain",
+  "name": "青花瓷 · 缠枝莲",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "青花釉下的缠枝莲纹，清润白瓷与深钴蓝。",
+  "main": "style.css"
+}

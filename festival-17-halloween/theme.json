@@ -1,0 +1,9 @@
+{
+  "id": "festival-17-halloween",
+  "name": "万圣节 · 南瓜小夜灯",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "万圣夜里紫帽南瓜和蝙蝠飞过橘色标题，适合写一篇小怪谈。",
+  "main": "style.css"
+}

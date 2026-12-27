@@ -1,0 +1,9 @@
+{
+  "id": "term-21-daxue",
+  "name": "大雪 · 山亭听雪",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "雪压松枝，山亭隐在夜蓝色的山间，留一盏雪灯读书。",
+  "main": "style.css"
+}

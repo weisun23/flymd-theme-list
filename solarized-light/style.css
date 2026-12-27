@@ -1,15 +1,15 @@
 /* @id solarized-light */
 /* @name Solarized Light */
-/* @version 1.1.0 */
+/* @version 1.1.1 */
 /* @author flymd-theme-plugin */
 /* @description 经典 Ethan Schoonover Solarized 浅色配色 - 米黄护眼 */
 
 .container {
   --bg: #fdf6e3 !important;
-  --fg: #586e75 !important;
+  --fg: #50656c !important;
   --code-bg: #eee8d5;
   --code-border: #93a1a1;
-  --code-fg: #586e75;
+  --code-fg: #50656c;
   --c-key: #859900;
   --c-str: #2aa198;
   --c-num: #d33682;
@@ -20,7 +20,7 @@
   --accent-light: #e8f1f9;
   --table-border: #93a1a1;
   --table-header-bg: #eee8d5;
-  --table-header-fg: #586e75;
+  --table-header-fg: #50656c;
 }
 
 .container .preview {
@@ -52,7 +52,7 @@
 .container.wysiwyg-v2 .ProseMirror blockquote {
   border-left: 4px solid #859900 !important;
   background: #eee8d5 !important;
-  color: #586e75 !important;
+  color: #50656c !important;
 }
 
 .container .preview a,
@@ -69,7 +69,7 @@
 .container .preview table th,
 .container.wysiwyg-v2 .ProseMirror table th {
   background: #eee8d5 !important;
-  color: #586e75 !important;
+  color: #50656c !important;
 }
 
 .container .preview :not(pre) > code,

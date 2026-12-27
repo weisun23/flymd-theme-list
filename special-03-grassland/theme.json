@@ -1,0 +1,9 @@
+{
+  "id": "special-03-grassland",
+  "name": "喜羊羊与灰太狼 · 青青草原",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "新春特辑",
+  "description": "小羊的铃铛响了，河边的羊村醒了。关灯后去看月下狼堡，和灰太狼打个招呼。",
+  "main": "style.css"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "game-06-maze",
+  "name": "吃豆人 · 迷宫街机",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "经典游戏",
+  "description": "Pac-Man 街机里的蓝色迷宫和一串小豆子，回到放学后的游戏厅。",
+  "main": "style.css"
+}

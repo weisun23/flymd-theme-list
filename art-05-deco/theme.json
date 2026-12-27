@@ -1,0 +1,9 @@
+{
+  "id": "art-05-deco",
+  "name": "装饰艺术 · 午夜剧院",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "扇形金线一层层展开，墨蓝色装饰艺术剧院即将开场。",
+  "main": "style.css"
+}

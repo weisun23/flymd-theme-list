@@ -1,0 +1,9 @@
+{
+  "id": "term-07-lixia",
+  "name": "立夏 · 绿满窗前",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "蓝窗半掩，瓜藤顺着窗棂爬上来，翠绿与湖蓝交相映照。",
+  "main": "style.css"
+}

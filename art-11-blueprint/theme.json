@@ -1,0 +1,9 @@
+{
+  "id": "art-11-blueprint",
+  "name": "蓝晒 · 建筑手稿",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "白色细网、工程标尺与蓝图线稿，用于绘图笔记。",
+  "main": "style.css"
+}

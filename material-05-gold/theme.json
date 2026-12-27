@@ -1,0 +1,9 @@
+{
+  "id": "material-05-gold",
+  "name": "烫金 · 墨黑请柬",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "黑卡纸、双重金框和局部烫印，像展开一张音乐会请柬。",
+  "main": "style.css"
+}

@@ -1,0 +1,297 @@
+/* @id festival-09-chongyang */
+/* @name 重阳 · 登高赏菊 */
+/* @author sunwei */
+/* @version 1.0.0 */
+/* @category 节日庆典 */
+/* @description 黄菊、茱萸和白瓷酒壶，秋阳映在页边，记一次登高。 */
+
+/* 屏幕主题，打印与文件内容沿用编辑器。 */
+@media screen {
+  #app {
+    --bg: #fcf4dd;
+    --fg: #433622;
+    --muted: #706755;
+    --accent: #856116;
+    --accent-hover: #ad5128;
+    --accent-light: #e9dcbd;
+    --preview-bg: #fcf4dd;
+    --wysiwyg-bg: #fcf4dd;
+    --code-bg: #efe7d0;
+    --code-fg: #433622;
+    --code-border: #d5ccb6;
+    --c-key: #835f16;
+    --c-num: #a04b26;
+    --c-str: #24705b;
+    --c-fn: #355a94;
+    --c-com: #6c6452;
+    --border: #d5ccb6;
+    --border-strong: #b6ac96;
+    --table-border: #d5ccb6;
+    --table-header-bg: #f0e5c9;
+    --table-header-fg: #433622;
+    --chrome-panel-bg: #f5ecd2;
+    --chrome-bg: #f0e5c9;
+    --panel-bg: #f5ecd2;
+    --hover-bg: #e8dbbb;
+    --active-bg: #e9dcbd;
+    --table-row-hover: #f5ecd2;
+    --scene-main: #856116;
+    --scene-detail: #b75529;
+    --scene-rule: #d5c39b;
+    --scene-title: #6b501b;
+    --scene-card: #f3dfc6;
+    --scene-note: #433622;
+    --scene-rim: #c3ad7d;
+    --scene-wash: #f6e7cf;
+    --scene-light: #ffffff60;
+    color-scheme: light;
+    --scene-round: 13px;
+    --scene-font: "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;
+    --scene-fringe: linear-gradient(120deg, var(--scene-light), transparent 65%);
+    --scene-paper: linear-gradient(130deg, var(--scene-wash), transparent 52%);
+    --scene-band: linear-gradient(97deg, var(--scene-card), var(--chrome-panel-bg));
+    background-color: var(--bg);
+    color: var(--fg);
+  }
+  body.dark-mode #app {
+    --bg: #231f17;
+    --fg: #fef9ee;
+    --muted: #b4afa5;
+    --accent: #cfbc91;
+    --accent-hover: #d4997f;
+    --accent-light: #474031;
+    --preview-bg: #231f17;
+    --wysiwyg-bg: #231f17;
+    --code-bg: #332f27;
+    --code-fg: #fef9ee;
+    --code-border: #555148;
+    --c-key: #cfbc91;
+    --c-num: #d4997f;
+    --c-str: #90d59c;
+    --c-fn: #9cc6ff;
+    --c-com: #b4afa5;
+    --border: #555148;
+    --border-strong: #767269;
+    --table-border: #555148;
+    --table-header-bg: #3b3528;
+    --table-header-fg: #fef9ee;
+    --chrome-panel-bg: #2e291f;
+    --chrome-bg: #3b3528;
+    --panel-bg: #2e291f;
+    --hover-bg: #413b2d;
+    --active-bg: #474031;
+    --table-row-hover: #2e291f;
+    --scene-main: #cfbc91;
+    --scene-detail: #d4997f;
+    --scene-rule: #5c533f;
+    --scene-title: #e2d4b6;
+    --scene-card: #352b21;
+    --scene-note: #fef9ee;
+    --scene-rim: #766a52;
+    --scene-wash: #31291f;
+    --scene-light: #ffffff0c;
+    color-scheme: dark;
+  }
+  #app .container {
+    --bg: inherit !important;
+    --fg: inherit !important;
+    --muted: inherit !important;
+    --accent: inherit !important;
+    --border: inherit !important;
+    --preview-bg: inherit !important;
+    --wysiwyg-bg: inherit !important;
+    --code-bg: inherit !important;
+    --code-fg: inherit !important;
+    --code-border: inherit !important;
+    --table-border: inherit !important;
+    --table-header-bg: inherit !important;
+    --table-header-fg: inherit !important;
+    color: var(--fg) !important;
+    background-color: var(--bg) !important;
+  }
+  #app .ribbon, #app .tabbar-row, #app .menubar {
+    color: var(--fg) !important;
+    background: var(--scene-fringe),var(--chrome-bg) !important;
+    border-color: var(--scene-rule) !important;
+  }
+  #app :is(.ribbon-btn,.tabbar-tab,.tabbar-new-btn,.window-btn,.filename) {
+    color: var(--fg) !important;
+    background-color: transparent !important;
+  }
+  #app .tabbar-tab.active, #app .ribbon-btn.active {
+    background: var(--active-bg) !important;
+    color: var(--fg) !important;
+    border-radius: min(var(--scene-round),8px);
+    box-shadow: inset 0 -2px var(--scene-main);
+  }
+  #app .ribbon-btn:hover, #app .tabbar-tab:hover { background-color: var(--hover-bg) !important; }
+  #app .window-btn.window-close:hover { background:#b72f33 !important; color:white !important; }
+  #app .library, #app .lib-outline.outline-floating {
+    color: var(--fg) !important;
+    background: var(--scene-fringe),var(--chrome-panel-bg) !important;
+    border-color: var(--scene-rule) !important;
+    scrollbar-width: thin;
+  }
+  #app .library .lib-header { background: var(--chrome-bg) !important; color: var(--fg) !important; }
+  #app .library :is(.lib-node,.lib-name,.lib-ico,.lib-tg,.lib-tree,.lib-header *,.lib-outline,.ol-item) {
+    color: var(--fg) !important;
+    background-color: transparent !important;
+    border-color: var(--border) !important;
+  }
+  #app .lib-node .lib-tg path { fill: currentColor; }
+  #app .library .lib-node.selected, #app .lib-outline .ol-item.active {
+    color: var(--fg) !important;
+    background: var(--accent-light) !important;
+    box-shadow: inset 3px 0 var(--scene-main);
+    border-radius: min(var(--scene-round),8px);
+  }
+  #app .library .lib-node:not(.selected):hover, #app .library .lib-icon-btn:hover { background:var(--hover-bg) !important; }
+  #app :is(.statusbar,.status-zoom,.wysiwyg-status) {
+    color: var(--fg) !important;
+    background: var(--chrome-panel-bg) !important;
+    border-color: var(--border) !important;
+  }
+  #app .container :is(.preview,#md-wysiwyg-root) { container: note / inline-size; }
+  #app .container :is(.preview,#md-wysiwyg-root,.editor) {
+    color: var(--fg) !important;
+    background-image: var(--scene-paper) !important;
+    background-color: var(--bg) !important;
+    scrollbar-color: var(--scene-rim) transparent;
+    caret-color: var(--accent);
+  }
+  #app .container .preview { background-color: var(--preview-bg) !important; }
+  #app .container.wysiwyg-v2 #md-wysiwyg-root { background-color: var(--wysiwyg-bg) !important; }
+  #app .container .editor-gutter {background:var(--chrome-panel-bg) !important; color:var(--muted) !important;}
+  #app .container .editor-line-number.active { color:var(--accent) !important; font-weight:bold; }
+  #app .container :is(.preview-body,.ProseMirror) {
+    background: transparent !important;
+    color: var(--fg) !important;
+    line-height: var(--layout-line-height,1.78);
+    padding-top: clamp(12px,2.6cqi,28px);
+  }
+  #app .container :is(.preview-body,.ProseMirror) :is(p,li,span):not([class]) {color: inherit !important;}
+  #app .container :is(.preview-body,.ProseMirror) :is(h1,h2,h3,h4,h5,h6) {
+    font-family: var(--scene-font);
+    line-height:1.45;
+    color:var(--scene-title) !important;
+    font-weight:700;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1 {
+    font-size: 1.92em;
+    margin:1.2em 0 .6em;
+    border-bottom:0;
+    padding:0;
+    letter-spacing:.02em;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1:first-child { margin-top:0; }
+  #app .container :is(.preview-body,.ProseMirror) h2 {
+    font-size:1.35em;
+    margin:1.15em 0 .55em;
+    padding:0 0 .25em;
+    border-bottom:1px solid var(--scene-rule);
+  }
+  #app .container :is(.preview-body,.ProseMirror) h3 { font-size:1.13em; color:var(--accent) !important; }
+  #app .container :is(.preview-body,.ProseMirror) a { color: var(--accent) !important; text-underline-offset:.22em; text-decoration: underline; }
+  #app .container :is(.preview-body,.ProseMirror) strong { color:inherit !important; }
+  #app .container :is(.preview-body,.ProseMirror) blockquote {
+    margin:1em 0;
+    padding:.85em 1.15em;
+    color:var(--scene-note) !important;
+    background:var(--scene-band) !important;
+    border:1px solid var(--scene-rule);
+    border-left:3px solid var(--scene-main) !important;
+    border-radius:var(--scene-round);
+    font-style:normal;
+    box-shadow:none;
+  }
+  #app .container :is(.preview-body,.ProseMirror) blockquote > p { margin:.2em 0; text-indent:0; line-height:1.78; text-align:start; }
+  #app .container :is(.preview-body,.ProseMirror) :is(.codebox,pre) {
+    color:var(--code-fg) !important;
+    background-color:var(--code-bg) !important;
+    border-color:var(--code-border) !important;
+    border-radius:min(12px,var(--scene-round));
+  }
+  #app .container :is(.preview-body,.ProseMirror) pre code { color:var(--code-fg) !important; background-color:transparent !important; }
+  #app .container :is(.preview-body,.ProseMirror) :not(pre) > code {
+    color:var(--c-key) !important;
+    background:var(--code-bg) !important;
+    border:1px solid var(--code-border);
+    border-radius:5px;
+    padding:.08em .33em;
+  }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-keyword { color: var(--c-key) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-string { color: var(--c-str) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-comment { color: var(--c-com) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-number { color: var(--c-num) !important; }
+  #app .container :is(.preview-body,.ProseMirror) :is(table,th,td) { border-color:var(--table-border) !important; color:var(--fg) !important; }
+  #app .container :is(.preview-body,.ProseMirror) :is(tr,td) { background-color:transparent !important; }
+  #app .container :is(.preview-body,.ProseMirror) th { background:var(--table-header-bg) !important; color:var(--table-header-fg) !important; }
+  #app .container :is(.preview-body,.ProseMirror) li::marker { color: var(--accent); }
+  #app .container :is(.preview-body,.ProseMirror) li.task-list-item { margin:.42em 0; list-style:none; }
+  #app .container :is(.preview-body,.ProseMirror) input[type="checkbox"] { accent-color:var(--accent); margin-right:.6em; cursor:pointer; }
+  #app .container :is(.preview-body,.ProseMirror) li[data-item-type="task"]:not(:has(input))::marker { content:"☐  "; color: var(--accent); }
+  #app .container :is(.preview-body,.ProseMirror) li[data-checked="true"]:not(:has(input))::marker { content:"☑  "; }
+  #app .container :is(.preview-body,.ProseMirror) hr { height:0; border:none; border-top:1px solid var(--scene-rule); }
+  #app .container :is(.preview-body,.ProseMirror) ::selection { color:var(--fg); background:var(--active-bg); }
+
+  /* 插画只占据欢迎引用、独立文首标题或文件树的留白。 */
+  #app .library:not(.hidden) { display:flex; flex-direction:column; }
+  #app .library .lib-header { flex:none; }
+  #app .library :is(.lib-tree,.lib-outline):not(.outline-floating) { min-height:0; flex:1 1 auto; overflow:auto; }
+  #app .library::after, #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"]))::after, #app .container :is(.preview-body,.ProseMirror) > h1:first-child:not(:has(+ blockquote)):not([data-area])::after {
+    content:"";
+    display:block;
+    pointer-events:none;
+    user-select:none;
+    aspect-ratio:1;
+    background-image:url("./fest-cn.png");
+    background-repeat:no-repeat;
+    background-size: 410% 307.5%;
+    background-position: 0.4032% 99.3976%;
+  }
+  #app .library::after {
+    flex:none;
+    width:min(56%,128px);
+    margin:12px auto 16px;
+    filter:drop-shadow(0 4px 3px #21180616);
+  }
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"])), #app .container :is(.preview-body,.ProseMirror) > h1:first-child:not(:has(+ blockquote)):not([data-area]) { position:relative; box-sizing:border-box; overflow-wrap:anywhere; }
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"])) {
+    min-height:clamp(114px,20cqi,168px);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:1em clamp(126px,23cqi,194px) 1em 1.35em;
+  }
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"]))::after {
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    right:3.2%;
+    width:clamp(87px,17cqi,142px);
+  }
+  #app .container :is(.preview-body,.ProseMirror) > h1:first-child:not(:has(+ blockquote)):not([data-area]) { padding-right:2.85em; min-height:2em; padding-top:.22em; }
+  #app .container :is(.preview-body,.ProseMirror) > h1:first-child:not(:has(+ blockquote)):not([data-area])::after { position:absolute; right:.15em; top:0; width:2.05em; }
+  @container note (max-width:370px) {
+    #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"])) { min-height:0; padding:1em; }
+    #app .container :is(.preview-body,.ProseMirror) > h1:first-child:not(:has(+ blockquote)):not([data-area]) { padding-right:0; font-size:1.54em; min-height:auto; }
+    #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"]))::after, #app .container :is(.preview-body,.ProseMirror) > h1:first-child:not(:has(+ blockquote)):not([data-area])::after { display:none; }
+  }
+  @media (max-height:500px) { #app .library:not([data-area])::after { display:none; } }
+  @media (max-height:340px) { #app .library::after { display:none; } }
+  @media (max-height:500px) { #app .library[data-area]::after { width:45%; margin:3px auto 8px; } }
+
+  #app { --scene-fringe:repeating-linear-gradient(130deg,#b755290f 0 1px,transparent 1px 11px);
+    --scene-paper:radial-gradient(ellipse at 14% -20%,#b7552920,transparent 55%),linear-gradient(124deg,#8561160a,transparent 60%);
+  }
+  #app .container :is(.preview-body,.ProseMirror) h2::before {content:""; display:inline-block; width:.52em;height:.52em;margin:0 .56em .1em .12em;
+    background:var(--scene-detail);transform:rotate(45deg);border-radius:2px;}
+
+  #app .tabbar-row {border-bottom:2px solid var(--scene-main) !important;}
+  #app .container :is(.preview-body,.ProseMirror) h1 {letter-spacing:.045em;}
+  #app .container :is(.preview-body,.ProseMirror) h2::before {background:var(--scene-main);box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--scene-detail);}
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"])) {background:linear-gradient(114deg,var(--scene-card),var(--chrome-panel-bg) 68%,#b755293a) !important;
+    border-radius:26px 4px;
+    outline:1px solid var(--scene-rim);outline-offset:-6px;}
+  #app .container :is(.preview-body,.ProseMirror) hr {border-top:3px double var(--scene-rim);}
+}

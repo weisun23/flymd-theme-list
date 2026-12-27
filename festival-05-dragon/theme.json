@@ -1,0 +1,9 @@
+{
+  "id": "festival-05-dragon",
+  "name": "二月二 · 龙抬头",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "青龙衔珠，穿过杏黄色祥云。抬头见春，也见新计划。",
+  "main": "style.css"
+}

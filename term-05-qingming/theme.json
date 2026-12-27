@@ -1,0 +1,9 @@
+{
+  "id": "term-05-qingming",
+  "name": "清明 · 江南小桥",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "柳丝拂过白墙黑瓦，风筝在桥那头。青灰色的江南游记。",
+  "main": "style.css"
+}

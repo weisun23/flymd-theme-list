@@ -1,0 +1,9 @@
+{
+  "id": "art-17-watercolor",
+  "name": "水彩 · 紫藤小径",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "淡紫花瓣与薄荷色水渍层叠，半透明颜料晕开一页手帐。",
+  "main": "style.css"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "game-03-ball",
+  "name": "宝可梦 · 出发吧",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "经典游戏",
+  "description": "红白精灵球旁一道金色闪电，带上图鉴去找皮卡丘。",
+  "main": "style.css"
+}

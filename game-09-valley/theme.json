@@ -1,0 +1,9 @@
+{
+  "id": "game-09-valley",
+  "name": "星露谷物语 · 牧场清晨",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "经典游戏",
+  "description": "红谷仓、胡萝卜和小水壶，像素农场的四季种植日记。",
+  "main": "style.css"
+}

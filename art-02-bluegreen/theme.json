@@ -1,0 +1,9 @@
+{
+  "id": "art-02-bluegreen",
+  "name": "青绿山水 · 千里江山",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "青金山峰叠在石绿水面，借宋画长卷的颜色安排标题与批注。",
+  "main": "style.css"
+}

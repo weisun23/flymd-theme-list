@@ -1,0 +1,9 @@
+{
+  "id": "game-05-blocks",
+  "name": "俄罗斯方块 · 彩色堆叠",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "经典游戏",
+  "description": "Tetris 霓虹积木、深蓝网格和几何题签，适合拆分复杂任务。",
+  "main": "style.css"
+}

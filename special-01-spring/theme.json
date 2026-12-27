@@ -1,0 +1,9 @@
+{
+  "id": "special-01-spring",
+  "name": "春节 · 万家灯火",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "新春特辑",
+  "description": "醒狮拜年，梅枝上挂着大红灯笼。红金窗花、福字和烟火古镇陪你写春联与新年心愿。",
+  "main": "style.css"
+}

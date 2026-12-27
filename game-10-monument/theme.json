@@ -1,0 +1,9 @@
+{
+  "id": "game-10-monument",
+  "name": "纪念碑谷 · 悖论阶梯",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "经典游戏",
+  "description": "粉色塔楼与薄荷绿阶梯，等距几何把一页纸折成小世界。",
+  "main": "style.css"
+}

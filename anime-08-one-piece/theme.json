@@ -1,0 +1,9 @@
+{
+  "id": "anime-08-one-piece",
+  "name": "海贼王 · 草帽航线",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "日漫物语",
+  "description": "草帽路飞踏上航线，海图褐与远洋蓝陪你写航海日志。",
+  "main": "style.css"
+}

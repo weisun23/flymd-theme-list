@@ -1,9 +1,2025 @@
 {
+  "special-01-spring": {
+    "name": "春节 · 万家灯火",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "醒狮拜年，梅枝上挂着大红灯笼。红金窗花、福字和烟火古镇陪你写春联与新年心愿。",
+    "category": "新春特辑",
+    "palette": [
+      "#fff3d7",
+      "#491a12",
+      "#b6141d",
+      "#f2e4c9"
+    ]
+  },
+  "special-02-gala": {
+    "name": "央视春晚 · 今宵共此时",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "红绸启幕，金话筒与仙鹤月门照亮年夜舞台。春晚美术灵感创作，非官方主题。",
+    "category": "新春特辑",
+    "palette": [
+      "#211123",
+      "#fff0cf",
+      "#ffd16f",
+      "#322230"
+    ]
+  },
+  "special-03-grassland": {
+    "name": "喜羊羊与灰太狼 · 青青草原",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "小羊的铃铛响了，河边的羊村醒了。关灯后去看月下狼堡，和灰太狼打个招呼。",
+    "category": "新春特辑",
+    "palette": [
+      "#f6fbe9",
+      "#1b463c",
+      "#16745a",
+      "#e7eedd"
+    ]
+  },
+  "special-04-three-rams": {
+    "name": "三阳开泰 · 丁未迎春",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "2027 羊年，白瓷小羊抱红包，敲响新年鼓。青绿山峦、金色羊角和玉佩迎接羊年。",
+    "category": "新春特辑",
+    "palette": [
+      "#fff7e4",
+      "#4a3325",
+      "#9b2f23",
+      "#f2e9d7"
+    ]
+  },
+  "zodiac-01-rat": {
+    "name": "子鼠 · 金钱报喜",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "银灰小鼠捧着一枚金钱，蓝绢底和铜钱纹适合记账。",
+    "category": "十二生肖",
+    "palette": [
+      "#f0f4fa",
+      "#293952",
+      "#485996",
+      "#e2e7ee"
+    ]
+  },
+  "zodiac-02-ox": {
+    "name": "丑牛 · 田畴初醒",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "瓷牛身披青花，赭石田垄衬着米纸，慢慢耕耘每日计划。",
+    "category": "十二生肖",
+    "palette": [
+      "#faf2e1",
+      "#423127",
+      "#825120",
+      "#ede4d4"
+    ]
+  },
+  "zodiac-03-tiger": {
+    "name": "寅虎 · 长风入林",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "虎头金纹与深炭墨迹，橙色题签醒目而有力。",
+    "category": "十二生肖",
+    "palette": [
+      "#231f1c",
+      "#f7e7c9",
+      "#f5aa4a",
+      "#332e29"
+    ]
+  },
+  "zodiac-04-rabbit": {
+    "name": "卯兔 · 月白桂花",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "玉兔守着月饼，樱粉釉面和桂花金点亮页边。",
+    "category": "十二生肖",
+    "palette": [
+      "#fff5f4",
+      "#512f40",
+      "#9d4169",
+      "#f3e7e7"
+    ]
+  },
+  "zodiac-05-dragon": {
+    "name": "辰龙 · 碧海腾云",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "青龙盘旋，松石底上描金云纹蜿蜒，适合晚间写作。",
+    "category": "十二生肖",
+    "palette": [
+      "#102f33",
+      "#e0f5e8",
+      "#70dbbd",
+      "#203e41"
+    ]
+  },
+  "zodiac-06-snake": {
+    "name": "巳蛇 · 灵蛇衔春",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "小青蛇蜷成如意，竹影与莹润碧玉铺满书案。",
+    "category": "十二生肖",
+    "palette": [
+      "#eef8ea",
+      "#223e30",
+      "#267453",
+      "#e0ebdd"
+    ]
+  },
+  "zodiac-07-horse": {
+    "name": "午马 · 赤兔追霞",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "枣红骏马踏过朝霞，金鬃与斜线勾勒起跑的劲头。",
+    "category": "十二生肖",
+    "palette": [
+      "#fff0de",
+      "#4d291f",
+      "#a53825",
+      "#f3e2d1"
+    ]
+  },
+  "zodiac-08-goat": {
+    "name": "未羊 · 如意小满",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "羊年小瓷羊，奶白卷毛上开满牡丹，羊脂色纸张温润安静。",
+    "category": "十二生肖",
+    "palette": [
+      "#fff9e8",
+      "#493a29",
+      "#986121",
+      "#f2ecdb"
+    ]
+  },
+  "zodiac-09-monkey": {
+    "name": "申猴 · 桃园献瑞",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "小猴抱桃，蜜桃色与琥珀色像一盘鲜果，适合收集灵感。",
+    "category": "十二生肖",
+    "palette": [
+      "#fff4e7",
+      "#4c3021",
+      "#a84c33",
+      "#f2e6d9"
+    ]
+  },
+  "zodiac-10-rooster": {
+    "name": "酉鸡 · 晨光报晓",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "翠羽金尾雄鸡立在孔雀蓝的晨曦里，朱红点出每日要事。",
+    "category": "十二生肖",
+    "palette": [
+      "#10343e",
+      "#f6f1d8",
+      "#f0bd59",
+      "#21424a"
+    ]
+  },
+  "zodiac-11-dog": {
+    "name": "戌狗 · 柴门暖阳",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "柴犬的金铃铛与暖木色门牌，适合记录家里的小事。",
+    "category": "十二生肖",
+    "palette": [
+      "#fff4e4",
+      "#433223",
+      "#865119",
+      "#f2e6d6"
+    ]
+  },
+  "zodiac-12-pig": {
+    "name": "亥猪 · 福气满仓",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "小福猪捧金元宝，绯粉和赤金为收获清单添喜气。",
+    "category": "十二生肖",
+    "palette": [
+      "#fff3f1",
+      "#553338",
+      "#a33642",
+      "#f3e6e4"
+    ]
+  },
+  "term-01-lichun": {
+    "name": "立春 · 燕剪新柳",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "一剪燕尾掠过新柳，浅碧笺纸上落几笔桃红，记下一年的开端。",
+    "category": "二十四节气",
+    "palette": [
+      "#f5f8e9",
+      "#283f2c",
+      "#467129",
+      "#e7ebdc"
+    ]
+  },
+  "term-02-yushui": {
+    "name": "雨水 · 檐下听雨",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "青伞倚在水边，细雨落在纸边，雾蓝与水绿适合慢读。",
+    "category": "二十四节气",
+    "palette": [
+      "#eef7f6",
+      "#1f4348",
+      "#116a77",
+      "#e0eaea"
+    ]
+  },
+  "term-03-jingzhe": {
+    "name": "惊蛰 · 一声春雷",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "第一声春雷叫醒叶上的青蛙，紫电与苔绿照亮深青的夜。",
+    "category": "二十四节气",
+    "palette": [
+      "#142d30",
+      "#e3f4d9",
+      "#9bdd75",
+      "#243c3d"
+    ]
+  },
+  "term-04-chunfen": {
+    "name": "春分 · 花间双翅",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "桃花开到一半，凤蝶停在枝头。杏粉纸上分出昼与夜。",
+    "category": "二十四节气",
+    "palette": [
+      "#fff3ef",
+      "#4b3034",
+      "#a44155",
+      "#f2e5e2"
+    ]
+  },
+  "term-05-qingming": {
+    "name": "清明 · 江南小桥",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "柳丝拂过白墙黑瓦，风筝在桥那头。青灰色的江南游记。",
+    "category": "二十四节气",
+    "palette": [
+      "#f2f6f0",
+      "#2a3f3e",
+      "#306963",
+      "#e4e9e4"
+    ]
+  },
+  "term-06-guyu": {
+    "name": "谷雨 · 一篓新茶",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "牡丹初开，竹篓里是刚采的茶芽。纸页留一点暖白。",
+    "category": "二十四节气",
+    "palette": [
+      "#f5f6e6",
+      "#303f28",
+      "#536f22",
+      "#e7e9d9"
+    ]
+  },
+  "term-07-lixia": {
+    "name": "立夏 · 绿满窗前",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "蓝窗半掩，瓜藤顺着窗棂爬上来，翠绿与湖蓝交相映照。",
+    "category": "二十四节气",
+    "palette": [
+      "#f0f9eb",
+      "#234132",
+      "#287549",
+      "#e2ecde"
+    ]
+  },
+  "term-08-xiaoman": {
+    "name": "小满 · 青麦微盈",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "麦粒渐满，瓢虫伏在青穗上。嫩黄纸页留出充足空白。",
+    "category": "二十四节气",
+    "palette": [
+      "#fcf8df",
+      "#394121",
+      "#657018",
+      "#eeebd2"
+    ]
+  },
+  "term-09-mangzhong": {
+    "name": "芒种 · 麦浪",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "草帽、麦束与日晒后的金黄，在收获的季节整理工作清单。",
+    "category": "二十四节气",
+    "palette": [
+      "#fff5da",
+      "#4b361f",
+      "#8d551b",
+      "#f2e8cd"
+    ]
+  },
+  "term-10-xiazhi": {
+    "name": "夏至 · 翠鸟荷塘",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "最长的白昼里，翠鸟守着一朵粉荷。碧水荷花配胭脂红。",
+    "category": "二十四节气",
+    "palette": [
+      "#edfbf8",
+      "#173d39",
+      "#006d69",
+      "#deeeeb"
+    ]
+  },
+  "term-11-xiaoshu": {
+    "name": "小暑 · 西瓜蒲扇",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "一片冰西瓜，一把圆蒲扇。瓜瓤红和藤叶绿带来暑气里的清凉。",
+    "category": "二十四节气",
+    "palette": [
+      "#fff4ec",
+      "#463731",
+      "#aa3c38",
+      "#f2e7df"
+    ]
+  },
+  "term-12-dashu": {
+    "name": "大暑 · 荷风",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "晚风吹过莲蓬，蜻蜓歇在水面。深绿池塘与白莲照亮夜读。",
+    "category": "二十四节气",
+    "palette": [
+      "#102e30",
+      "#e2f8ec",
+      "#70d2b7",
+      "#203d3e"
+    ]
+  },
+  "term-13-liqiu": {
+    "name": "立秋 · 梧叶知秋",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "一叶梧桐、一丛菊花。纸色从夏日浅绿慢慢转向秋黄。",
+    "category": "二十四节气",
+    "palette": [
+      "#fcf5e9",
+      "#473827",
+      "#91551b",
+      "#efe8db"
+    ]
+  },
+  "term-14-chushu": {
+    "name": "处暑 · 莲房晚照",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "莲房低垂，盛夏余热渐散。浅褐与烟粉留下一点傍晚的温度。",
+    "category": "二十四节气",
+    "palette": [
+      "#fbf0e5",
+      "#4f372a",
+      "#924f39",
+      "#efe3d8"
+    ]
+  },
+  "term-15-bailu": {
+    "name": "白露 · 芦花雁影",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "雁过芦苇，夜露凝成银白。青蓝页边适合清晨写信。",
+    "category": "二十四节气",
+    "palette": [
+      "#edf4f6",
+      "#283c51",
+      "#396388",
+      "#dfe7ea"
+    ]
+  },
+  "term-16-qiufen": {
+    "name": "秋分 · 柿子红了",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "橙柿装满竹篮，金色太阳把秋分切成相等的昼夜。",
+    "category": "二十四节气",
+    "palette": [
+      "#fff1d7",
+      "#4c311e",
+      "#994221",
+      "#f2e4ca"
+    ]
+  },
+  "term-17-hanlu": {
+    "name": "寒露 · 菊影",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "深紫色的秋夜里，金菊凝着露珠，枫叶透出一抹红。",
+    "category": "二十四节气",
+    "palette": [
+      "#332737",
+      "#fff2df",
+      "#ecb76c",
+      "#423644"
+    ]
+  },
+  "term-18-shuangjiang": {
+    "name": "霜降 · 枝头红柿",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "灰白薄霜落上柿子，暖橙题签与清冷纸色互相衬托。",
+    "category": "二十四节气",
+    "palette": [
+      "#f6f4ef",
+      "#453731",
+      "#ad4223",
+      "#eae7e2"
+    ]
+  },
+  "term-19-lidong": {
+    "name": "立冬 · 饺子出锅",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "热饺子端上桌，白汽绕过青瓷碗。暖灯色里开始冬日记录。",
+    "category": "二十四节气",
+    "palette": [
+      "#fff5e7",
+      "#42312c",
+      "#a24435",
+      "#f2e7da"
+    ]
+  },
+  "term-20-xiaoxue": {
+    "name": "小雪 · 雪落红果",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "麻雀落在红果旁，飞雪刚好盖住树梢。纸面清亮，题签殷红。",
+    "category": "二十四节气",
+    "palette": [
+      "#f4f7fb",
+      "#263b55",
+      "#9d3850",
+      "#e6eaef"
+    ]
+  },
+  "term-21-daxue": {
+    "name": "大雪 · 山亭听雪",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "雪压松枝，山亭隐在夜蓝色的山间，留一盏雪灯读书。",
+    "category": "二十四节气",
+    "palette": [
+      "#122337",
+      "#ecf4ff",
+      "#91caff",
+      "#223346"
+    ]
+  },
+  "term-22-dongzhi": {
+    "name": "冬至 · 一碗团圆",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "汤圆浮起，窗外灯笼亮了。长夜里留一点温热的红。",
+    "category": "二十四节气",
+    "palette": [
+      "#321e26",
+      "#ffe9d7",
+      "#ffbb68",
+      "#412d33"
+    ]
+  },
+  "term-23-xiaohan": {
+    "name": "小寒 · 蜡梅初绽",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "一只蓝羽小鸟停在蜡梅上，鹅黄花瓣衬着冬日的天青。",
+    "category": "二十四节气",
+    "palette": [
+      "#f9f6e8",
+      "#3b4146",
+      "#836214",
+      "#ece9dd"
+    ]
+  },
+  "term-24-dahan": {
+    "name": "大寒 · 鹤踏寒梅",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "雪中白鹤与梅花遥相呼应，以一抹绛红收住二十四节气。",
+    "category": "二十四节气",
+    "palette": [
+      "#eaf2f7",
+      "#253647",
+      "#994046",
+      "#dce5eb"
+    ]
+  },
+  "festival-01-laba": {
+    "name": "腊八 · 粥香暖岁",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "腊八粥里有红枣、花生和莲子。青花碗边点一点枣红，写下过年前的牵挂。",
+    "category": "节日庆典",
+    "palette": [
+      "#f9eddb",
+      "#4b2d26",
+      "#983c33",
+      "#ede0ce"
+    ]
+  },
+  "festival-02-little-new-year": {
+    "name": "小年 · 糖瓜粘",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "麦芽糖、红灯笼和一枝梅。把扫尘、采买和回家的日子逐项打勾。",
+    "category": "节日庆典",
+    "palette": [
+      "#fff4da",
+      "#50291d",
+      "#a83721",
+      "#f3e6cd"
+    ]
+  },
+  "festival-03-reunion": {
+    "name": "除夕 · 围炉守岁",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "铜锅咕嘟冒泡，年夜饭端上圆桌。深红窗格外，家人等着听新年钟声。",
+    "category": "节日庆典",
+    "palette": [
+      "#3f111c",
+      "#fff0c6",
+      "#ffcb76",
+      "#4d2229"
+    ]
+  },
+  "festival-04-lantern": {
+    "name": "元宵 · 鱼灯游街",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "一尾金鱼灯游过靛蓝的夜街，灯穗与金箔把正月十五照亮。",
+    "category": "节日庆典",
+    "palette": [
+      "#1a1b39",
+      "#fff3ce",
+      "#ffaf6e",
+      "#2b2b44"
+    ]
+  },
+  "festival-05-dragon": {
+    "name": "二月二 · 龙抬头",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "青龙衔珠，穿过杏黄色祥云。抬头见春，也见新计划。",
+    "category": "节日庆典",
+    "palette": [
+      "#eff9eb",
+      "#1f3b32",
+      "#176c61",
+      "#e0ecde"
+    ]
+  },
+  "festival-06-duanwu": {
+    "name": "端午 · 龙舟竞渡",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "粽叶青、鼓槌红，龙舟划开水纹。适合整理端午行程和家乡食谱。",
+    "category": "节日庆典",
+    "palette": [
+      "#eff8eb",
+      "#183e32",
+      "#0a6956",
+      "#e0ebde"
+    ]
+  },
+  "festival-07-qixi": {
+    "name": "七夕 · 鹊桥星河",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "紫蓝银河横过夜空，喜鹊衔来一封信。粉色星光点缀标题。",
+    "category": "节日庆典",
+    "palette": [
+      "#271e40",
+      "#f6e8ff",
+      "#f6acd2",
+      "#372d4e"
+    ]
+  },
+  "festival-08-midautumn": {
+    "name": "中秋 · 桂月团圆",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "月亮升起，玉兔守着桂花月饼。月白正文配金色标题。",
+    "category": "节日庆典",
+    "palette": [
+      "#101f3d",
+      "#fff3d7",
+      "#ffcc69",
+      "#222f49"
+    ]
+  },
+  "festival-09-chongyang": {
+    "name": "重阳 · 登高赏菊",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "黄菊、茱萸和白瓷酒壶，秋阳映在页边，记一次登高。",
+    "category": "节日庆典",
+    "palette": [
+      "#fcf4dd",
+      "#433622",
+      "#856116",
+      "#efe7d0"
+    ]
+  },
+  "festival-10-national": {
+    "name": "国庆 · 山河锦绣",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "金瓦红墙、红旗和烟花，国庆假期的旅行札记。",
+    "category": "节日庆典",
+    "palette": [
+      "#fff2d5",
+      "#51241b",
+      "#ac1423",
+      "#f3e4c8"
+    ]
+  },
+  "festival-11-harvest": {
+    "name": "丰收节 · 满仓",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "稻穗垂下，竹筐里有南瓜、柿子和玉米。用金黄与橄榄绿回顾丰收。",
+    "category": "节日庆典",
+    "palette": [
+      "#fff5d8",
+      "#473323",
+      "#94521e",
+      "#f2e7cb"
+    ]
+  },
+  "festival-12-lights": {
+    "name": "新春灯会 · 玉兔巡游",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "小兔灯滚过石板路，油纸伞下人声热闹。暖杏纸面写一篇逛灯会的游记。",
+    "category": "节日庆典",
+    "palette": [
+      "#ffefe8",
+      "#542b35",
+      "#a43b47",
+      "#f3e1db"
+    ]
+  },
+  "festival-13-new-year": {
+    "name": "元旦 · 零点钟声",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "午夜蓝背景上的金钟和焰火，给新年的第一张计划表。",
+    "category": "节日庆典",
+    "palette": [
+      "#101d3b",
+      "#e3f3ff",
+      "#ffd26c",
+      "#202d4a"
+    ]
+  },
+  "festival-14-valentine": {
+    "name": "情人节 · 玫瑰来信",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "玫瑰红、粉色信封与火漆印，适合手写小诗和情书。",
+    "category": "节日庆典",
+    "palette": [
+      "#fff1f4",
+      "#593043",
+      "#ab3558",
+      "#f3e3e8"
+    ]
+  },
+  "festival-15-children": {
+    "name": "儿童节 · 彩虹飞机",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "木头飞机被一串彩色气球托起，儿童节的天空蓝与橘子汽水。",
+    "category": "节日庆典",
+    "palette": [
+      "#f1fafb",
+      "#244452",
+      "#17657d",
+      "#e3edef"
+    ]
+  },
+  "festival-16-teacher": {
+    "name": "教师节 · 桃李书香",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "向日葵、钢笔和课本，松绿行线留给批注和课堂笔记。",
+    "category": "节日庆典",
+    "palette": [
+      "#fcf6e7",
+      "#323d33",
+      "#286645",
+      "#eee9da"
+    ]
+  },
+  "festival-17-halloween": {
+    "name": "万圣节 · 南瓜小夜灯",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "万圣夜里紫帽南瓜和蝙蝠飞过橘色标题，适合写一篇小怪谈。",
+    "category": "节日庆典",
+    "palette": [
+      "#231834",
+      "#fcecd8",
+      "#ffa94c",
+      "#332840"
+    ]
+  },
+  "festival-18-christmas": {
+    "name": "圣诞节 · 雪松礼物",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "松针绿、浆果红和金色小灯，雪地里堆满圣诞礼物。",
+    "category": "节日庆典",
+    "palette": [
+      "#10312d",
+      "#fff6df",
+      "#f6cf7a",
+      "#22403a"
+    ]
+  },
+  "donghua-01-monkey-king": {
+    "name": "大闹天宫 · 齐天大圣",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "戏曲脸谱、翎羽与金箍棒，朱砂金线勾出孙悟空的筋斗云。",
+    "category": "国漫经典",
+    "palette": [
+      "#ffefd1",
+      "#482318",
+      "#ac261b",
+      "#f2e1c4"
+    ]
+  },
+  "donghua-02-nezha": {
+    "name": "哪吒 · 风火少年",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "混天绫划过莲焰，红黑撞色配明亮的风火轮。",
+    "category": "国漫经典",
+    "palette": [
+      "#321721",
+      "#ffe8cf",
+      "#ff9b62",
+      "#41272e"
+    ]
+  },
+  "donghua-03-gourd": {
+    "name": "葫芦兄弟 · 葫芦山",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "山崖下的葫芦藤，红色大娃守着一页青草绿的童年笔记。",
+    "category": "国漫经典",
+    "palette": [
+      "#f2f7de",
+      "#283d1c",
+      "#476f1e",
+      "#e4ead0"
+    ]
+  },
+  "donghua-04-black-cat": {
+    "name": "黑猫警长 · 森林档案",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "藏蓝制服、警帽和金色眼睛，像翻开一卷森林巡逻记录。",
+    "category": "国漫经典",
+    "palette": [
+      "#102337",
+      "#e8f3ff",
+      "#71c8fb",
+      "#203346"
+    ]
+  },
+  "donghua-05-shuke": {
+    "name": "舒克和贝塔 · 起飞",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "红黄直升机掠过蓝天，航线与仪表刻度陪你搭一座小小机场。",
+    "category": "国漫经典",
+    "palette": [
+      "#eff8ff",
+      "#213d58",
+      "#116198",
+      "#e1ebf3"
+    ]
+  },
+  "donghua-06-bears": {
+    "name": "熊出没 · 松林木屋",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "熊大躲在松树边，暖木色和苔绿记录森林里的日常。",
+    "category": "国漫经典",
+    "palette": [
+      "#f8f0de",
+      "#40351e",
+      "#34653a",
+      "#ebe3d1"
+    ]
+  },
+  "donghua-07-luoxiaohei": {
+    "name": "罗小黑战记 · 林间初遇",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "黑猫、嫩芽与薄荷绿色的光，安静的林间速写簿。",
+    "category": "国漫经典",
+    "palette": [
+      "#e6f6ef",
+      "#1e3834",
+      "#146150",
+      "#d8e9e2"
+    ]
+  },
+  "donghua-08-white-snake": {
+    "name": "白蛇 · 青城烟雨",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "玉簪、白莲与灵蛇，湖青水纹渐渐隐进纸里。",
+    "category": "国漫经典",
+    "palette": [
+      "#edf7f1",
+      "#193b3b",
+      "#176962",
+      "#deeae4"
+    ]
+  },
+  "donghua-09-lotus": {
+    "name": "宝莲灯 · 沉香寻路",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "一盏青玉莲灯在夜里点亮金边，照出沉香的归途。",
+    "category": "国漫经典",
+    "palette": [
+      "#162739",
+      "#f3f3db",
+      "#73e3c1",
+      "#273645"
+    ]
+  },
+  "donghua-10-nine-deer": {
+    "name": "九色鹿 · 敦煌飞彩",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "鹿角描金、披帛飞扬，赭石和石绿来自敦煌壁画。",
+    "category": "国漫经典",
+    "palette": [
+      "#fff0d7",
+      "#4c3324",
+      "#9f4326",
+      "#f2e3ca"
+    ]
+  },
+  "donghua-11-astro-cat": {
+    "name": "蓝猫淘气三千问 · 太空漫游",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "戴上太空头盔，和蓝猫一起记下今天想弄明白的科学问题。",
+    "category": "国漫经典",
+    "palette": [
+      "#142147",
+      "#e6f6ff",
+      "#67d0f6",
+      "#243155"
+    ]
+  },
+  "donghua-12-swordsmen": {
+    "name": "虹猫蓝兔七侠传 · 长虹剑",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "虹猫的蓝围巾和橙红剑穗，在温润米纸上写一段江湖。",
+    "category": "国漫经典",
+    "palette": [
+      "#f6f3e4",
+      "#3d3228",
+      "#99521f",
+      "#e9e5d7"
+    ]
+  },
+  "anime-01-totoro": {
+    "name": "龙猫 · 雨后森林",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "大叶子挡住林间雨，灰色龙猫把苔藓绿带进写作间。",
+    "category": "日漫物语",
+    "palette": [
+      "#eff5e4",
+      "#283c2c",
+      "#3f6829",
+      "#e1e8d7"
+    ]
+  },
+  "anime-02-spirited": {
+    "name": "千与千寻 · 汤屋灯火",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "无脸男与煤球精灵，紫蓝河面映出油屋的灯光。",
+    "category": "日漫物语",
+    "palette": [
+      "#201c34",
+      "#f2ebff",
+      "#f7c28a",
+      "#302c43"
+    ]
+  },
+  "anime-03-laputa": {
+    "name": "天空之城 · 浮岛",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "古树托起空中城堡，云白与飞行石蓝在卡片边缘交叠。",
+    "category": "日漫物语",
+    "palette": [
+      "#e8f5fb",
+      "#224253",
+      "#1f6480",
+      "#dae8ef"
+    ]
+  },
+  "anime-04-kiki": {
+    "name": "魔女宅急便 · 海风邮局",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "红蝴蝶结、黑猫吉吉和飞行扫帚，带上琪琪的面包店日记。",
+    "category": "日漫物语",
+    "palette": [
+      "#fff0ea",
+      "#452c41",
+      "#9d3143",
+      "#f2e2de"
+    ]
+  },
+  "anime-05-doraemon": {
+    "name": "哆啦A梦 · 任意门",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "竹蜻蜓和铃铛，蓝白口袋里藏一扇粉色的任意门。",
+    "category": "日漫物语",
+    "palette": [
+      "#edf9ff",
+      "#183f59",
+      "#08639e",
+      "#deecf3"
+    ]
+  },
+  "anime-06-conan": {
+    "name": "名侦探柯南 · 线索簿",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "镜片、红领结与海军蓝笔记本，把散落的线索逐条勾起。",
+    "category": "日漫物语",
+    "palette": [
+      "#132541",
+      "#e9f3ff",
+      "#8ac6ff",
+      "#23344f"
+    ]
+  },
+  "anime-07-naruto": {
+    "name": "火影忍者 · 木叶风起",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "鸣人护额、忍者卷轴与落叶，橙色外套撞上靛蓝夜色。",
+    "category": "日漫物语",
+    "palette": [
+      "#fff0d5",
+      "#442d22",
+      "#9a4114",
+      "#f2e2c8"
+    ]
+  },
+  "anime-08-one-piece": {
+    "name": "海贼王 · 草帽航线",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "草帽路飞踏上航线，海图褐与远洋蓝陪你写航海日志。",
+    "category": "日漫物语",
+    "palette": [
+      "#f9f2da",
+      "#323c47",
+      "#145987",
+      "#ebe5d0"
+    ]
+  },
+  "anime-09-slam-dunk": {
+    "name": "灌篮高手 · 湘北球场",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "樱木花道与橙色篮球，球衣红线落在浅色木地板上。",
+    "category": "日漫物语",
+    "palette": [
+      "#fff3e7",
+      "#342b2c",
+      "#b0202b",
+      "#f1e5da"
+    ]
+  },
+  "anime-10-sailor": {
+    "name": "美少女战士 · 月光缎带",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "水冰月额上的金色月牙，映在深紫星空和粉色缎带之间。",
+    "category": "日漫物语",
+    "palette": [
+      "#2a204c",
+      "#f7e9fa",
+      "#ffb7df",
+      "#392f59"
+    ]
+  },
+  "anime-11-maruko": {
+    "name": "樱桃小丸子 · 放学路上",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "小黄帽、红书包和铅笔线，回到小丸子的放学时光。",
+    "category": "日漫物语",
+    "palette": [
+      "#fff5d9",
+      "#4f3524",
+      "#a2382e",
+      "#f3e8cc"
+    ]
+  },
+  "anime-12-shinchan": {
+    "name": "蜡笔小新 · 春日部",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "小新和小白站在红黄蜡笔线旁，家庭日记多一点顽皮。",
+    "category": "日漫物语",
+    "palette": [
+      "#fafaeb",
+      "#3f402a",
+      "#b1231f",
+      "#ededdd"
+    ]
+  },
+  "toon-01-tom-jerry": {
+    "name": "猫和老鼠 · 追逐日记",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "灰蓝毛线团和奶酪摆上木夹，写下汤姆与杰瑞的下一次追逐。",
+    "category": "环球动画",
+    "palette": [
+      "#fff6de",
+      "#40352d",
+      "#355778",
+      "#f2e8d2"
+    ]
+  },
+  "toon-02-bikini-bottom": {
+    "name": "海绵宝宝 · 比奇堡",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "菠萝屋、蓝色气泡与粉色珊瑚，黄色与海水蓝填满比奇堡。",
+    "category": "环球动画",
+    "palette": [
+      "#e2faf8",
+      "#133e52",
+      "#006681",
+      "#d4edec"
+    ]
+  },
+  "toon-03-snoopy": {
+    "name": "史努比 · 红屋顶",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "史努比的红屋顶上摆着打字机，白纸与墨线留给想象。",
+    "category": "环球动画",
+    "palette": [
+      "#fff9ef",
+      "#282b2f",
+      "#a82b30",
+      "#f0ebe2"
+    ]
+  },
+  "toon-04-pooh": {
+    "name": "小熊维尼 · 百亩森林",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "维尼的蜂蜜罐与小白花，金黄铺成一页野餐记录。",
+    "category": "环球动画",
+    "palette": [
+      "#fff4d4",
+      "#47371d",
+      "#85501b",
+      "#f2e7c7"
+    ]
+  },
+  "toon-05-toy-story": {
+    "name": "玩具总动员 · 牛仔星章",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "胡迪的牛仔帽、格子巾和警星，带你回到玩具房。",
+    "category": "环球动画",
+    "palette": [
+      "#f2f3df",
+      "#393323",
+      "#355d91",
+      "#e5e6d2"
+    ]
+  },
+  "toon-06-wall-e": {
+    "name": "机器人总动员 · 绿芽",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "瓦力发现的绿色幼苗，旧靴子和遥远的星球。",
+    "category": "环球动画",
+    "palette": [
+      "#1b272e",
+      "#f8ecd8",
+      "#f6bc65",
+      "#2c363b"
+    ]
+  },
+  "toon-07-nemo": {
+    "name": "海底总动员 · 珊瑚礁",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "红珊瑚、海葵与海螺，像尼莫游过的浅海。",
+    "category": "环球动画",
+    "palette": [
+      "#e6f9ff",
+      "#123d56",
+      "#006882",
+      "#d7ecf3"
+    ]
+  },
+  "toon-08-simba": {
+    "name": "狮子王 · 荣耀日出",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "草原落日与荣耀石上的金合欢树，赤陶色的太阳落到地平线。",
+    "category": "环球动画",
+    "palette": [
+      "#fff0cf",
+      "#50301c",
+      "#a03d17",
+      "#f3e3c2"
+    ]
+  },
+  "toon-09-zootopia": {
+    "name": "疯狂动物城 · 城市巡逻",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "蓝色警徽、金色城市天际线，整理朱迪的巡逻笔记。",
+    "category": "环球动画",
+    "palette": [
+      "#f1f3ff",
+      "#293758",
+      "#3457a5",
+      "#e3e6f3"
+    ]
+  },
+  "toon-10-frozen": {
+    "name": "冰雪奇缘 · 雪宝",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "一座透明的冰晶宫殿，六角雪花落在湖蓝色信纸上。",
+    "category": "环球动画",
+    "palette": [
+      "#eefaff",
+      "#153753",
+      "#216397",
+      "#dfecf3"
+    ]
+  },
+  "toon-11-dumbo": {
+    "name": "小飞象 · 云朵马戏团",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "金色翅膀与条纹帐篷，云朵马戏团要开场了。",
+    "category": "环球动画",
+    "palette": [
+      "#fff1ed",
+      "#4b3340",
+      "#8f3c59",
+      "#f2e4e1"
+    ]
+  },
+  "toon-12-panda": {
+    "name": "功夫熊猫 · 竹影拳谱",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "一笼包子、一卷竹林拳谱，记下阿宝的功夫心得。",
+    "category": "环球动画",
+    "palette": [
+      "#edf3e3",
+      "#22312b",
+      "#346237",
+      "#dfe5d6"
+    ]
+  },
+  "game-01-mushroom": {
+    "name": "超级马力欧 · 蘑菇王国",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "红蘑菇、金币和绿水管，蓝天边缘露出一行砖块。也可以搜超级玛丽。",
+    "category": "经典游戏",
+    "palette": [
+      "#e8f6ff",
+      "#163452",
+      "#b52326",
+      "#d9e8f3"
+    ]
+  },
+  "game-02-hyrule": {
+    "name": "塞尔达传说 · 海拉鲁旷野",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "石台上的长剑与草木，松绿和古金铺开一卷冒险地图。",
+    "category": "经典游戏",
+    "palette": [
+      "#f8f3df",
+      "#263c39",
+      "#146251",
+      "#e9e6d3"
+    ]
+  },
+  "game-03-ball": {
+    "name": "宝可梦 · 出发吧",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "红白精灵球旁一道金色闪电，带上图鉴去找皮卡丘。",
+    "category": "经典游戏",
+    "palette": [
+      "#fff7d7",
+      "#2b3552",
+      "#b11c32",
+      "#f0e9ce"
+    ]
+  },
+  "game-04-cube": {
+    "name": "我的世界 · 方块森林",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "Minecraft 草方块、像素橡树和瀑布，记录今天的建造灵感。",
+    "category": "经典游戏",
+    "palette": [
+      "#edf5dc",
+      "#273d23",
+      "#426427",
+      "#dfe8cf"
+    ]
+  },
+  "game-05-blocks": {
+    "name": "俄罗斯方块 · 彩色堆叠",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "Tetris 霓虹积木、深蓝网格和几何题签，适合拆分复杂任务。",
+    "category": "经典游戏",
+    "palette": [
+      "#131832",
+      "#f0f4ff",
+      "#6be8f0",
+      "#242941"
+    ]
+  },
+  "game-06-maze": {
+    "name": "吃豆人 · 迷宫街机",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "Pac-Man 街机里的蓝色迷宫和一串小豆子，回到放学后的游戏厅。",
+    "category": "经典游戏",
+    "palette": [
+      "#0a1020",
+      "#f3efff",
+      "#fce44e",
+      "#1b2131"
+    ]
+  },
+  "game-07-paladin": {
+    "name": "仙剑奇侠传 · 仙灵岛",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "桃花、玉佩、流苏和青锋长剑，把仙侠往事写进一页云笺。",
+    "category": "经典游戏",
+    "palette": [
+      "#f0f5f9",
+      "#2b3a52",
+      "#395687",
+      "#e2e8ed"
+    ]
+  },
+  "game-08-warcraft": {
+    "name": "魔兽世界 · 艾泽拉斯",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "冰蓝与赤红双盾相映，旧地图的金色边框围住公会日志。",
+    "category": "经典游戏",
+    "palette": [
+      "#211b18",
+      "#f4e7cf",
+      "#e9bc67",
+      "#312a26"
+    ]
+  },
+  "game-09-valley": {
+    "name": "星露谷物语 · 牧场清晨",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "红谷仓、胡萝卜和小水壶，像素农场的四季种植日记。",
+    "category": "经典游戏",
+    "palette": [
+      "#fff2cd",
+      "#513515",
+      "#765019",
+      "#f3e5c0"
+    ]
+  },
+  "game-10-monument": {
+    "name": "纪念碑谷 · 悖论阶梯",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "粉色塔楼与薄荷绿阶梯，等距几何把一页纸折成小世界。",
+    "category": "经典游戏",
+    "palette": [
+      "#fdf0f4",
+      "#453449",
+      "#8a3f65",
+      "#f0e3e8"
+    ]
+  },
+  "game-11-teyvat": {
+    "name": "原神 · 提瓦特旅途",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "星形晶石、风车与云上城，金色星轨指向下一段旅程。",
+    "category": "经典游戏",
+    "palette": [
+      "#192945",
+      "#eaf2ff",
+      "#8fd9ff",
+      "#293853"
+    ]
+  },
+  "game-12-wukong": {
+    "name": "黑神话：悟空 · 花果山",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "铁棒、金箍与苍松，水墨山色配一笔赤金。",
+    "category": "经典游戏",
+    "palette": [
+      "#201f1a",
+      "#f0e5cc",
+      "#e6bf77",
+      "#302e27"
+    ]
+  },
+  "island-journal": {
+    "name": "动森 · 岛屿手帐",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "白天是奶油色的岛屿营地，夜晚点亮松树灯串。一级标题下的首个引用块会变成欢迎卡片。",
+    "category": "经典游戏",
+    "palette": [
+      "#fdf6e5",
+      "#362e20",
+      "#507134",
+      "#f6e9cb"
+    ]
+  },
+  "film-01-interstellar": {
+    "name": "星际穿越 · 卡冈图雅",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "黑洞弯折一道金色的光，星轨把每章故事送进深空。",
+    "category": "电影光影",
+    "palette": [
+      "#10141f",
+      "#e5ecf8",
+      "#ffca86",
+      "#20242f"
+    ]
+  },
+  "film-02-hogwarts": {
+    "name": "哈利波特 · 霍格沃茨来信",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "魔法城堡、红色蒸汽列车与羊皮纸，请收好这封入学来信。",
+    "category": "电影光影",
+    "palette": [
+      "#301b29",
+      "#f9ebcb",
+      "#f6c469",
+      "#3f2b35"
+    ]
+  },
+  "film-03-star-wars": {
+    "name": "星球大战 · 双日落",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "飞船掠过双太阳，星图蓝和明亮的字幕黄映出银河旅程。",
+    "category": "电影光影",
+    "palette": [
+      "#121623",
+      "#e7edf7",
+      "#ffe16a",
+      "#222633"
+    ]
+  },
+  "film-04-avatar": {
+    "name": "阿凡达 · 潘多拉夜光",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "悬浮山、蓝色瀑布与会发光的藤蔓，藏在雨林的夜里。",
+    "category": "电影光影",
+    "palette": [
+      "#082735",
+      "#dcfff9",
+      "#57efe6",
+      "#183744"
+    ]
+  },
+  "film-05-titanic": {
+    "name": "泰坦尼克号 · 远洋信笺",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "深蓝海面上一艘白色邮轮，舷窗和黄铜线条衬着象牙色船票。",
+    "category": "电影光影",
+    "palette": [
+      "#f4f2e9",
+      "#233249",
+      "#204f74",
+      "#e5e5de"
+    ]
+  },
+  "film-06-jurassic": {
+    "name": "侏罗纪公园 · 琥珀档案",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "棕榈叶、恐龙化石与琥珀，像翻开一份远古野外档案。",
+    "category": "电影光影",
+    "palette": [
+      "#202b1c",
+      "#f1edcc",
+      "#f6bd4d",
+      "#303a29"
+    ]
+  },
+  "film-07-lotr": {
+    "name": "指环王 · 夏尔归途",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "草坡上的圆门小屋和一枚金戒指，抄下一段中土旅行故事。",
+    "category": "电影光影",
+    "palette": [
+      "#f7f1db",
+      "#34422b",
+      "#4c6925",
+      "#e9e5cf"
+    ]
+  },
+  "film-08-inception": {
+    "name": "盗梦空间 · 折叠城市",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "城市街道在空中折起，陀螺仍在旋转。冷灰细线为梦境分层。",
+    "category": "电影光影",
+    "palette": [
+      "#e7eef0",
+      "#243744",
+      "#244962",
+      "#d9e1e4"
+    ]
+  },
+  "film-09-earth": {
+    "name": "流浪地球 · 行星发动机",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "冰原上的蓝色光柱和红色救援车，用冷暖对比写一份航行日志。",
+    "category": "电影光影",
+    "palette": [
+      "#101b2d",
+      "#e2efff",
+      "#71cbff",
+      "#202b3d"
+    ]
+  },
+  "film-10-blade": {
+    "name": "银翼杀手 · 雨夜霓虹",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "玫红和湖蓝色灯牌浸在雨雾里，赛博都市远处只剩一点橙光。",
+    "category": "电影光影",
+    "palette": [
+      "#1a1229",
+      "#f4e8ff",
+      "#ff99cd",
+      "#2a2239"
+    ]
+  },
+  "film-11-mood": {
+    "name": "花样年华 · 旧时光",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "暗红旗袍、保温壶与巷口路灯，金色格纹里有老香港的夜。",
+    "category": "电影光影",
+    "palette": [
+      "#351921",
+      "#fbe8c7",
+      "#f7b875",
+      "#44292d"
+    ]
+  },
+  "film-12-bamboo": {
+    "name": "卧虎藏龙 · 竹海听风",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "竹林、山雾与剑穗，青灰水墨勾出一页武侠手记。",
+    "category": "电影光影",
+    "palette": [
+      "#e9efe5",
+      "#2f4236",
+      "#326149",
+      "#dce3d9"
+    ]
+  },
+  "art-01-ink": {
+    "name": "水墨 · 远山淡影",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "浅灰群山、枯笔和一方朱印，给长文留足空白。",
+    "category": "绘画风格",
+    "palette": [
+      "#faf9f1",
+      "#272c2a",
+      "#375e58",
+      "#ebebe3"
+    ]
+  },
+  "art-02-bluegreen": {
+    "name": "青绿山水 · 千里江山",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "青金山峰叠在石绿水面，借宋画长卷的颜色安排标题与批注。",
+    "category": "绘画风格",
+    "palette": [
+      "#f3efdc",
+      "#183a3e",
+      "#17666a",
+      "#e4e2d1"
+    ]
+  },
+  "art-03-ukiyo": {
+    "name": "浮世绘 · 海上青岚",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "靛蓝浪花、朱红落日和远处的雪峰，像一张木版画。",
+    "category": "绘画风格",
+    "palette": [
+      "#f7eed9",
+      "#1a3347",
+      "#185081",
+      "#e8e1cf"
+    ]
+  },
+  "art-04-art-nouveau": {
+    "name": "新艺术 · 鸢尾花窗",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "黄铜弧线、鸢尾与弯曲藤蔓，来自新艺术海报的装帧。",
+    "category": "绘画风格",
+    "palette": [
+      "#f7f0de",
+      "#303825",
+      "#2d674e",
+      "#e9e3d1"
+    ]
+  },
+  "art-05-deco": {
+    "name": "装饰艺术 · 午夜剧院",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "扇形金线一层层展开，墨蓝色装饰艺术剧院即将开场。",
+    "category": "绘画风格",
+    "palette": [
+      "#171f2c",
+      "#f5e8cf",
+      "#e9c581",
+      "#282e38"
+    ]
+  },
+  "art-06-bauhaus": {
+    "name": "包豪斯 · 几何工坊",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "红圆、黄方与蓝三角，功能明确的几何构成。",
+    "category": "绘画风格",
+    "palette": [
+      "#f9f5e9",
+      "#21242a",
+      "#a6251e",
+      "#eae6dc"
+    ]
+  },
+  "art-07-memphis": {
+    "name": "孟菲斯 · 撞色派对",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "黑色波浪和跳动的彩点，写在粉蓝与鹅黄的拼贴纸上。",
+    "category": "绘画风格",
+    "palette": [
+      "#fff4e8",
+      "#352d4b",
+      "#6241ac",
+      "#f1e6dd"
+    ]
+  },
+  "art-08-pop": {
+    "name": "波普 · 漫画放映厅",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "高饱和红蓝、粗描边与半调网点，像翻开印刷漫画。",
+    "category": "绘画风格",
+    "palette": [
+      "#fff7d3",
+      "#2f2432",
+      "#ae1640",
+      "#f0e8c8"
+    ]
+  },
+  "art-09-pointillism": {
+    "name": "点彩 · 斑斓花圃",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "细小彩点组成花园与树影，调色板里有松绿和鲜橙。",
+    "category": "绘画风格",
+    "palette": [
+      "#f5f6e6",
+      "#213d42",
+      "#31665a",
+      "#e6e9db"
+    ]
+  },
+  "art-10-night": {
+    "name": "后印象派 · 旋转星空",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "从星月夜取钴蓝与铬黄，螺旋星轨沿页边流动。",
+    "category": "绘画风格",
+    "palette": [
+      "#132961",
+      "#fef0ba",
+      "#ffd778",
+      "#253868"
+    ]
+  },
+  "art-11-blueprint": {
+    "name": "蓝晒 · 建筑手稿",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "白色细网、工程标尺与蓝图线稿，用于绘图笔记。",
+    "category": "绘画风格",
+    "palette": [
+      "#0c3960",
+      "#e0efff",
+      "#74dfed",
+      "#1c476c"
+    ]
+  },
+  "art-12-synth": {
+    "name": "合成器浪潮 · 霓虹落日",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "粉橙太阳压在紫色地平线上，复古合成器和透视网格。",
+    "category": "绘画风格",
+    "palette": [
+      "#24173d",
+      "#fceeff",
+      "#ff95c8",
+      "#34274c"
+    ]
+  },
+  "art-13-cyber": {
+    "name": "赛博朋克 · 雨巷",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "青蓝电路、品红切角和雨夜灯牌，让代码段落一眼可辨。",
+    "category": "绘画风格",
+    "palette": [
+      "#0c1425",
+      "#d7eff3",
+      "#3deada",
+      "#1b2434"
+    ]
+  },
+  "art-14-pixel": {
+    "name": "像素画 · 小镇黄昏",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "方块云层、像素树与紫色山脊，像走进一张老掌机地图。",
+    "category": "绘画风格",
+    "palette": [
+      "#222139",
+      "#fce9db",
+      "#ffbe76",
+      "#323045"
+    ]
+  },
+  "art-15-woodcut": {
+    "name": "木刻 · 山林拓印",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "深浅两色的刻痕、山林与横向木纹，像一本手工装订的版画册。",
+    "category": "绘画风格",
+    "palette": [
+      "#ece7d6",
+      "#272924",
+      "#46492d",
+      "#dedaca"
+    ]
+  },
+  "art-16-collage": {
+    "name": "拼贴 · 旧信件",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "牛皮纸、邮戳和撕边胶带，像翻开塞满明信片的旧箱子。",
+    "category": "绘画风格",
+    "palette": [
+      "#f5ead4",
+      "#4c3d34",
+      "#935931",
+      "#e9dec9"
+    ]
+  },
+  "art-17-watercolor": {
+    "name": "水彩 · 紫藤小径",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "淡紫花瓣与薄荷色水渍层叠，半透明颜料晕开一页手帐。",
+    "category": "绘画风格",
+    "palette": [
+      "#f9f5fc",
+      "#3a3049",
+      "#704393",
+      "#ece7ef"
+    ]
+  },
+  "art-18-mondrian": {
+    "name": "风格派 · 原色方格",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "不等宽黑线、原色矩形与留白，借蒙德里安的画面整理信息。",
+    "category": "绘画风格",
+    "palette": [
+      "#f8f6ed",
+      "#17191f",
+      "#173f93",
+      "#e8e7df"
+    ]
+  },
+  "material-01-porcelain": {
+    "name": "青花瓷 · 缠枝莲",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "青花釉下的缠枝莲纹，清润白瓷与深钴蓝。",
+    "category": "材质质感",
+    "palette": [
+      "#f6fbff",
+      "#1b365a",
+      "#144f91",
+      "#e7edf3"
+    ]
+  },
+  "material-02-celadon": {
+    "name": "汝窑 · 雨过天青",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "青瓷开片与温润的釉光，适合阅读和整理摘录。",
+    "category": "材质质感",
+    "palette": [
+      "#e4f0eb",
+      "#243f3e",
+      "#296765",
+      "#d7e4df"
+    ]
+  },
+  "material-03-cloisonne": {
+    "name": "景泰蓝 · 铜丝掐花",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "孔雀蓝的珐琅釉里，铜丝勾勒出一层层花瓣。",
+    "category": "材质质感",
+    "palette": [
+      "#072f49",
+      "#dbf4f2",
+      "#f4cc73",
+      "#173e56"
+    ]
+  },
+  "material-04-lacquer": {
+    "name": "大漆 · 螺钿夜色",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "黑漆上有珠贝的虹彩和散金碎片，页边泛出柔和光泽。",
+    "category": "材质质感",
+    "palette": [
+      "#18191e",
+      "#f6ecdd",
+      "#9fdecf",
+      "#29292c"
+    ]
+  },
+  "material-05-gold": {
+    "name": "烫金 · 墨黑请柬",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "黑卡纸、双重金框和局部烫印，像展开一张音乐会请柬。",
+    "category": "材质质感",
+    "palette": [
+      "#191814",
+      "#f8efdd",
+      "#f6cb73",
+      "#2a2823"
+    ]
+  },
+  "material-06-jade": {
+    "name": "翡翠 · 一池碧水",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "透光浅绿和游丝状石纹，像一枚在水中转动的玉佩。",
+    "category": "材质质感",
+    "palette": [
+      "#e1f5e8",
+      "#183e31",
+      "#086444",
+      "#d3e8db"
+    ]
+  },
+  "material-07-xuan": {
+    "name": "宣纸 · 松烟墨",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "散纤维、淡墨点与朱砂印记，近看有手工纸浆的细纹。",
+    "category": "材质质感",
+    "palette": [
+      "#faf5e9",
+      "#282825",
+      "#69452c",
+      "#ebe7db"
+    ]
+  },
+  "material-08-kraft": {
+    "name": "牛皮纸 · 邮政档案",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "旧信袋颜色的牛皮纸，压边和邮政斜纹标记重要段落。",
+    "category": "材质质感",
+    "palette": [
+      "#eed6ad",
+      "#47311d",
+      "#7d3515",
+      "#e2caa3"
+    ]
+  },
+  "material-09-graph": {
+    "name": "方格纸 · 理科笔记",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "均匀的浅蓝细格配红色页边线，适合公式与项目草稿。",
+    "category": "材质质感",
+    "palette": [
+      "#f9fcfc",
+      "#283a49",
+      "#1a587f",
+      "#eaeeef"
+    ]
+  },
+  "material-10-linen": {
+    "name": "亚麻 · 晒过的布",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "经纬交织的浅亚麻，鼠尾草绿和原棉白伴着暖阳。",
+    "category": "材质质感",
+    "palette": [
+      "#f7efe1",
+      "#463c30",
+      "#70602d",
+      "#ebe2d5"
+    ]
+  },
+  "material-11-tartan": {
+    "name": "格呢 · 苏格兰围巾",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "深绿织物上交织酒红格纹，像冬天的一条羊毛围巾。",
+    "category": "材质质感",
+    "palette": [
+      "#152b25",
+      "#f7eadd",
+      "#f3cf7d",
+      "#263933"
+    ]
+  },
+  "material-12-velvet": {
+    "name": "丝绒 · 勃艮第",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "酒红丝绒的斜向柔光，金色缝线绕过书页的边缘。",
+    "category": "材质质感",
+    "palette": [
+      "#311425",
+      "#fce6e3",
+      "#eebd8c",
+      "#402433"
+    ]
+  },
+  "material-13-leather": {
+    "name": "皮革 · 旅行札记",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "焦糖皮革的颗粒和马鞍针脚，为旅行手帐扣上一条皮带。",
+    "category": "材质质感",
+    "palette": [
+      "#2b1e18",
+      "#f4e3ca",
+      "#f8bd73",
+      "#3a2d25"
+    ]
+  },
+  "material-14-walnut": {
+    "name": "胡桃木 · 书房",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "深胡桃的年轮和长木纹，像暖灯下的旧书桌。",
+    "category": "材质质感",
+    "palette": [
+      "#30231d",
+      "#f2e2c6",
+      "#f9bd79",
+      "#3f312a"
+    ]
+  },
+  "material-15-marble": {
+    "name": "大理石 · 雪纹",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "天然灰色脉络与细金线，石材纹理留在页边。",
+    "category": "材质质感",
+    "palette": [
+      "#f3f4f6",
+      "#333944",
+      "#425b72",
+      "#e6e7ea"
+    ]
+  },
+  "material-16-terrazzo": {
+    "name": "水磨石 · 午后咖啡",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "赭色、鼠尾草绿和粉色碎石嵌在奶油色地面。",
+    "category": "材质质感",
+    "palette": [
+      "#fff4e9",
+      "#4e3632",
+      "#8c4333",
+      "#f3e7dc"
+    ]
+  },
+  "material-17-brushed": {
+    "name": "拉丝钛 · 精密工坊",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "层叠的金属细丝、冷蓝刻度与橙色指示灯，整理工具和技术手册。",
+    "category": "材质质感",
+    "palette": [
+      "#22282e",
+      "#e6eef2",
+      "#82daf4",
+      "#31373d"
+    ]
+  },
+  "material-18-carbon": {
+    "name": "碳纤维 · 夜间赛道",
+    "author": "sunwei",
+    "version": "1.0.0",
+    "description": "碳纤维斜纹和橘红赛车条带，沿着深色页边向前延伸。",
+    "category": "材质质感",
+    "palette": [
+      "#15181e",
+      "#f1f3f7",
+      "#ff8e62",
+      "#26282e"
+    ]
+  },
   "academic": {
     "name": "Academic",
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Academic 主题 - 学术论文 LaTeX 风",
+    "category": "经典配色",
     "palette": [
       "#ffffff",
       "#1a1a1a",
@@ -16,6 +2032,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.0.0",
     "description": "暖黑纸面配琥珀标题，适合夜间阅读、小说和读书笔记。",
+    "category": "经典配色",
     "palette": [
       "#231f1c",
       "#f0e1ce",
@@ -28,6 +2045,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Obsidian AnuPpuccin 主题（@AnubisNekhet）移植 - Catppuccin 衍生彩色",
+    "category": "经典配色",
     "palette": [
       "#1e1e2e",
       "#cdd6f4",
@@ -40,6 +2058,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Atom/VSCode One Dark Pro 配色",
+    "category": "经典配色",
     "palette": [
       "#282c34",
       "#abb2bf",
@@ -52,6 +2071,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Ayu Dark 配色 - 深色暖橙强调",
+    "category": "经典配色",
     "palette": [
       "#0b0e14",
       "#bfbdb6",
@@ -64,6 +2084,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Ayu Light 配色 - 暖橙浅色",
+    "category": "经典配色",
     "palette": [
       "#fafafa",
       "#5c6166",
@@ -76,6 +2097,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Ayu Mirage 配色 - 介于明暗之间",
+    "category": "经典配色",
     "palette": [
       "#1f2430",
       "#cbccc6",
@@ -86,8 +2108,9 @@
   "blue-topaz": {
     "name": "Blue Topaz",
     "author": "flymd-theme-plugin",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "Obsidian Blue Topaz 主题（@PKM-er）移植 - 蓝水晶配色",
+    "category": "经典配色",
     "palette": [
       "#f5f6f8",
       "#202124",
@@ -100,6 +2123,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Obsidian Border 主题（@Akifyss）移植 - 高对比度边框风",
+    "category": "经典配色",
     "palette": [
       "#0d0d0d",
       "#e8e8e8",
@@ -112,6 +2136,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Obsidian California Coast 移植 - 加州海岸暖蓝浅色",
+    "category": "经典配色",
     "palette": [
       "#f7f3ec",
       "#3d4451",
@@ -124,6 +2149,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Catppuccin Mocha 配色 - 柔和暗紫调",
+    "category": "经典配色",
     "palette": [
       "#1e1e2e",
       "#cdd6f4",
@@ -136,6 +2162,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Cupertino 主题 - macOS Big Sur 风格",
+    "category": "经典配色",
     "palette": [
       "#f5f5f7",
       "#1d1d1f",
@@ -148,6 +2175,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Obsidian Cybertron Flow 移植 - 赛博霓虹暗色",
+    "category": "经典配色",
     "palette": [
       "#0a0e27",
       "#e0e7ff",
@@ -160,6 +2188,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Dracula 官方配色 - 经典紫黑暗色",
+    "category": "经典配色",
     "palette": [
       "#282a36",
       "#f8f8f2",
@@ -172,6 +2201,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Typora Drake 主题移植 - 深绿暗色阅读风",
+    "category": "经典配色",
     "palette": [
       "#1e2127",
       "#abb2bf",
@@ -184,6 +2214,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Everforest Dark 配色 - 森林绿护眼暗色",
+    "category": "经典配色",
     "palette": [
       "#2d353b",
       "#d3c6aa",
@@ -196,6 +2227,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "GitHub 官方文档暗色风格",
+    "category": "经典配色",
     "palette": [
       "#0d1117",
       "#c9d1d9",
@@ -208,6 +2240,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "GitHub 官方文档浅色风格",
+    "category": "经典配色",
     "palette": [
       "#ffffff",
       "#1f2328",
@@ -220,6 +2253,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Gruvbox Dark Hard - 复古暖色调暗色主题",
+    "category": "经典配色",
     "palette": [
       "#1d2021",
       "#ebdbb2",
@@ -232,6 +2266,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Typora Han 主题移植 - 中式古典书法风",
+    "category": "经典配色",
     "palette": [
       "#fdfaf2",
       "#2b1d0e",
@@ -244,6 +2279,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.0.0",
     "description": "墨蓝底、海盐白正文与浅青高亮，适合代码和技术笔记。",
+    "category": "经典配色",
     "palette": [
       "#101e2b",
       "#d6e8f0",
@@ -256,6 +2292,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Obsidian ITS Theme（@SlRvb）移植 - 多色调可切换",
+    "category": "经典配色",
     "palette": [
       "#fafbfc",
       "#24292e",
@@ -268,6 +2305,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Kanagawa 配色 - 日式浮世绘暗色",
+    "category": "经典配色",
     "palette": [
       "#1f1f28",
       "#dcd7ba",
@@ -278,8 +2316,9 @@
   "lapis": {
     "name": "Lapis",
     "author": "flymd-theme-plugin",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "Typora Lapis 主题移植 - 蓝灰简约学术风",
+    "category": "经典配色",
     "palette": [
       "#ffffff",
       "#34495e",
@@ -292,6 +2331,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Obsidian LYT Mode（@nickmilo）移植 - Linking Your Thinking 笔记法专用",
+    "category": "经典配色",
     "palette": [
       "#f8f6f1",
       "#3a3a3a",
@@ -304,6 +2344,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Obsidian Minimal 主题（@kepano）移植 - 极简黑白灰",
+    "category": "经典配色",
     "palette": [
       "#ffffff",
       "#202020",
@@ -316,6 +2357,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.0.0",
     "description": "薄雾白纸与青绿色批注，适合晨间长文和随笔。",
+    "category": "经典配色",
     "palette": [
       "#f4f8f4",
       "#243e38",
@@ -328,6 +2370,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Monokai Pro 配色 - 经典暗色编辑器配色",
+    "category": "经典配色",
     "palette": [
       "#2d2a2e",
       "#fcfcfa",
@@ -340,6 +2383,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Typora Newsprint 主题 - 报纸版式衬线风",
+    "category": "经典配色",
     "palette": [
       "#fdfbf7",
       "#1a1a1a",
@@ -352,6 +2396,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Arctic Ice Studio Nord 配色 - 北欧极地暗色",
+    "category": "经典配色",
     "palette": [
       "#2e3440",
       "#d8dee9",
@@ -364,6 +2409,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "暖色调浅色主题，适合长时间阅读",
+    "category": "经典配色",
     "palette": [
       "#fff7f0",
       "#4a2c2a",
@@ -376,6 +2422,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Typora Pixyll 主题 - 轻盈白衬线极简",
+    "category": "经典配色",
     "palette": [
       "#ffffff",
       "#3a4145",
@@ -388,6 +2435,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Obsidian Primary 主题（@CeciliaMay）移植 - 纯净亮色",
+    "category": "经典配色",
     "palette": [
       "#fff8f0",
       "#404040",
@@ -400,6 +2448,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Rosé Pine 配色 - 柔和粉紫调暗色",
+    "category": "经典配色",
     "palette": [
       "#191724",
       "#e0def4",
@@ -412,6 +2461,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Obsidian Royal Velvet 移植 - 紫色丝绒奢华暗色",
+    "category": "经典配色",
     "palette": [
       "#1a0d2e",
       "#e9d5ff",
@@ -424,6 +2474,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Obsidian Sanctum 主题（@jdanielmourao）移植 - 优雅羊皮纸风",
+    "category": "经典配色",
     "palette": [
       "#f5efe6",
       "#3e2f1c",
@@ -436,6 +2487,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Obsidian Shimmering Focus 主题（@chrisgrieser）移植 - 极简专注白",
+    "category": "经典配色",
     "palette": [
       "#fafafa",
       "#1c1c1c",
@@ -446,11 +2498,12 @@
   "solarized-dark": {
     "name": "Solarized Dark",
     "author": "flymd-theme-plugin",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "Solarized Dark - Ethan Schoonover 经典暗色",
+    "category": "经典配色",
     "palette": [
       "#002b36",
-      "#839496",
+      "#93a1a1",
       "#268bd2",
       "#073642"
     ]
@@ -458,11 +2511,12 @@
   "solarized-light": {
     "name": "Solarized Light",
     "author": "flymd-theme-plugin",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "经典 Ethan Schoonover Solarized 浅色配色 - 米黄护眼",
+    "category": "经典配色",
     "palette": [
       "#fdf6e3",
-      "#586e75",
+      "#50656c",
       "#268bd2",
       "#eee8d5"
     ]
@@ -472,6 +2526,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Obsidian Things 主题（@colineckert）移植 - 温暖橙色调",
+    "category": "经典配色",
     "palette": [
       "#fbfbf9",
       "#3d3d3d",
@@ -484,6 +2539,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Tokyo Night 配色 - 深紫蓝东京夜景",
+    "category": "经典配色",
     "palette": [
       "#1a1b26",
       "#a9b1d6",
@@ -496,6 +2552,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Typora 自带 GitHub 主题 - 经典文档风",
+    "category": "经典配色",
     "palette": [
       "#ffffff",
       "#24292e",
@@ -508,6 +2565,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Typora Vue 主题移植 - Vue.js 官方文档风格",
+    "category": "经典配色",
     "palette": [
       "#ffffff",
       "#2c3e50",
@@ -520,6 +2578,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.1.0",
     "description": "Typora Whitey 主题移植 - 纯白极简书写风",
+    "category": "经典配色",
     "palette": [
       "#ffffff",
       "#333333",
@@ -532,6 +2591,7 @@
     "author": "flymd-theme-plugin",
     "version": "1.0.0",
     "description": "淡藤紫底色、莓果色小标题和柔和圆角，适合手帐与灵感摘录。",
+    "category": "经典配色",
     "palette": [
       "#fbf8ff",
       "#392f49",

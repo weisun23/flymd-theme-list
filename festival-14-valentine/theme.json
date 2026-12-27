@@ -1,0 +1,9 @@
+{
+  "id": "festival-14-valentine",
+  "name": "情人节 · 玫瑰来信",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "玫瑰红、粉色信封与火漆印，适合手写小诗和情书。",
+  "main": "style.css"
+}

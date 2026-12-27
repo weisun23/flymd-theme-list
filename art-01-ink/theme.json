@@ -1,0 +1,9 @@
+{
+  "id": "art-01-ink",
+  "name": "水墨 · 远山淡影",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "浅灰群山、枯笔和一方朱印，给长文留足空白。",
+  "main": "style.css"
+}

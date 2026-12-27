@@ -1,0 +1,9 @@
+{
+  "id": "term-09-mangzhong",
+  "name": "芒种 · 麦浪",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "草帽、麦束与日晒后的金黄，在收获的季节整理工作清单。",
+  "main": "style.css"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "art-04-art-nouveau",
+  "name": "新艺术 · 鸢尾花窗",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "黄铜弧线、鸢尾与弯曲藤蔓，来自新艺术海报的装帧。",
+  "main": "style.css"
+}

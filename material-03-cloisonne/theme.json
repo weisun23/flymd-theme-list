@@ -1,0 +1,9 @@
+{
+  "id": "material-03-cloisonne",
+  "name": "景泰蓝 · 铜丝掐花",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "孔雀蓝的珐琅釉里，铜丝勾勒出一层层花瓣。",
+  "main": "style.css"
+}

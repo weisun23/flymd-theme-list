@@ -1,0 +1,9 @@
+{
+  "id": "term-19-lidong",
+  "name": "立冬 · 饺子出锅",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "热饺子端上桌，白汽绕过青瓷碗。暖灯色里开始冬日记录。",
+  "main": "style.css"
+}

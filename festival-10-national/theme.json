@@ -1,0 +1,9 @@
+{
+  "id": "festival-10-national",
+  "name": "国庆 · 山河锦绣",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "金瓦红墙、红旗和烟花，国庆假期的旅行札记。",
+  "main": "style.css"
+}

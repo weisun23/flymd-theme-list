@@ -1,0 +1,9 @@
+{
+  "id": "material-12-velvet",
+  "name": "丝绒 · 勃艮第",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "酒红丝绒的斜向柔光，金色缝线绕过书页的边缘。",
+  "main": "style.css"
+}

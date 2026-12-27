@@ -1,0 +1,297 @@
+/* @id zodiac-04-rabbit */
+/* @name 卯兔 · 月白桂花 */
+/* @author sunwei */
+/* @version 1.0.0 */
+/* @category 十二生肖 */
+/* @description 玉兔守着月饼，樱粉釉面和桂花金点亮页边。 */
+
+/* 屏幕主题，打印与文件内容沿用编辑器。 */
+@media screen {
+  #app {
+    --bg: #fff5f4;
+    --fg: #512f40;
+    --muted: #78626c;
+    --accent: #9d4169;
+    --accent-hover: #88682e;
+    --accent-light: #efd8de;
+    --preview-bg: #fff5f4;
+    --wysiwyg-bg: #fff5f4;
+    --code-bg: #f3e7e7;
+    --code-fg: #512f40;
+    --code-border: #dacbce;
+    --c-key: #9d4169;
+    --c-num: #7c5f2b;
+    --c-str: #25725c;
+    --c-fn: #355a94;
+    --c-com: #76606a;
+    --border: #dacbce;
+    --border-strong: #bdaab0;
+    --table-border: #dacbce;
+    --table-header-bg: #f5e3e6;
+    --table-header-fg: #512f40;
+    --chrome-panel-bg: #faebec;
+    --chrome-bg: #f5e3e6;
+    --panel-bg: #faebec;
+    --hover-bg: #efd7dc;
+    --active-bg: #efd8de;
+    --table-row-hover: #faebec;
+    --scene-main: #9d4169;
+    --scene-detail: #d8a342;
+    --scene-rule: #dfbac6;
+    --scene-title: #7f3a59;
+    --scene-card: #faeadd;
+    --scene-note: #512f40;
+    --scene-rim: #d09fb1;
+    --scene-wash: #fceee6;
+    --scene-light: #ffffff60;
+    color-scheme: light;
+    --scene-round: 18px;
+    --scene-font: Georgia,"Source Han Serif SC","Songti SC",SimSun,serif;
+    --scene-fringe: linear-gradient(120deg, var(--scene-light), transparent 65%);
+    --scene-paper: linear-gradient(130deg, var(--scene-wash), transparent 52%);
+    --scene-band: linear-gradient(97deg, var(--scene-card), var(--chrome-panel-bg));
+    background-color: var(--bg);
+    color: var(--fg);
+  }
+  body.dark-mode #app {
+    --bg: #281926;
+    --fg: #fffaf8;
+    --muted: #b6aeb1;
+    --accent: #dab1bf;
+    --accent-hover: #e8c88e;
+    --accent-light: #4d3946;
+    --preview-bg: #281926;
+    --wysiwyg-bg: #281926;
+    --code-bg: #382a36;
+    --code-fg: #fffaf8;
+    --code-border: #594d56;
+    --c-key: #dab1bf;
+    --c-num: #e8c88e;
+    --c-str: #90d59c;
+    --c-fn: #9cc6ff;
+    --c-com: #b6aeb1;
+    --border: #594d56;
+    --border-strong: #7a6f76;
+    --table-border: #594d56;
+    --table-header-bg: #412e3b;
+    --table-header-fg: #fffaf8;
+    --chrome-panel-bg: #342330;
+    --chrome-bg: #412e3b;
+    --panel-bg: #342330;
+    --hover-bg: #483441;
+    --active-bg: #4d3946;
+    --table-row-hover: #342330;
+    --scene-main: #dab1bf;
+    --scene-detail: #e8c88e;
+    --scene-rule: #634b58;
+    --scene-title: #e9ced6;
+    --scene-card: #3b2b30;
+    --scene-note: #fffaf8;
+    --scene-rim: #7d626f;
+    --scene-wash: #37272e;
+    --scene-light: #ffffff0c;
+    color-scheme: dark;
+  }
+  #app .container {
+    --bg: inherit !important;
+    --fg: inherit !important;
+    --muted: inherit !important;
+    --accent: inherit !important;
+    --border: inherit !important;
+    --preview-bg: inherit !important;
+    --wysiwyg-bg: inherit !important;
+    --code-bg: inherit !important;
+    --code-fg: inherit !important;
+    --code-border: inherit !important;
+    --table-border: inherit !important;
+    --table-header-bg: inherit !important;
+    --table-header-fg: inherit !important;
+    color: var(--fg) !important;
+    background-color: var(--bg) !important;
+  }
+  #app .ribbon, #app .tabbar-row, #app .menubar {
+    color: var(--fg) !important;
+    background: var(--scene-fringe),var(--chrome-bg) !important;
+    border-color: var(--scene-rule) !important;
+  }
+  #app :is(.ribbon-btn,.tabbar-tab,.tabbar-new-btn,.window-btn,.filename) {
+    color: var(--fg) !important;
+    background-color: transparent !important;
+  }
+  #app .tabbar-tab.active, #app .ribbon-btn.active {
+    background: var(--active-bg) !important;
+    color: var(--fg) !important;
+    border-radius: min(var(--scene-round),8px);
+    box-shadow: inset 0 -2px var(--scene-main);
+  }
+  #app .ribbon-btn:hover, #app .tabbar-tab:hover { background-color: var(--hover-bg) !important; }
+  #app .window-btn.window-close:hover { background:#b72f33 !important; color:white !important; }
+  #app .library, #app .lib-outline.outline-floating {
+    color: var(--fg) !important;
+    background: var(--scene-fringe),var(--chrome-panel-bg) !important;
+    border-color: var(--scene-rule) !important;
+    scrollbar-width: thin;
+  }
+  #app .library .lib-header { background: var(--chrome-bg) !important; color: var(--fg) !important; }
+  #app .library :is(.lib-node,.lib-name,.lib-ico,.lib-tg,.lib-tree,.lib-header *,.lib-outline,.ol-item) {
+    color: var(--fg) !important;
+    background-color: transparent !important;
+    border-color: var(--border) !important;
+  }
+  #app .lib-node .lib-tg path { fill: currentColor; }
+  #app .library .lib-node.selected, #app .lib-outline .ol-item.active {
+    color: var(--fg) !important;
+    background: var(--accent-light) !important;
+    box-shadow: inset 3px 0 var(--scene-main);
+    border-radius: min(var(--scene-round),8px);
+  }
+  #app .library .lib-node:not(.selected):hover, #app .library .lib-icon-btn:hover { background:var(--hover-bg) !important; }
+  #app :is(.statusbar,.status-zoom,.wysiwyg-status) {
+    color: var(--fg) !important;
+    background: var(--chrome-panel-bg) !important;
+    border-color: var(--border) !important;
+  }
+  #app .container :is(.preview,#md-wysiwyg-root) { container: note / inline-size; }
+  #app .container :is(.preview,#md-wysiwyg-root,.editor) {
+    color: var(--fg) !important;
+    background-image: var(--scene-paper) !important;
+    background-color: var(--bg) !important;
+    scrollbar-color: var(--scene-rim) transparent;
+    caret-color: var(--accent);
+  }
+  #app .container .preview { background-color: var(--preview-bg) !important; }
+  #app .container.wysiwyg-v2 #md-wysiwyg-root { background-color: var(--wysiwyg-bg) !important; }
+  #app .container .editor-gutter {background:var(--chrome-panel-bg) !important; color:var(--muted) !important;}
+  #app .container .editor-line-number.active { color:var(--accent) !important; font-weight:bold; }
+  #app .container :is(.preview-body,.ProseMirror) {
+    background: transparent !important;
+    color: var(--fg) !important;
+    line-height: var(--layout-line-height,1.78);
+    padding-top: clamp(12px,2.6cqi,28px);
+  }
+  #app .container :is(.preview-body,.ProseMirror) :is(p,li,span):not([class]) {color: inherit !important;}
+  #app .container :is(.preview-body,.ProseMirror) :is(h1,h2,h3,h4,h5,h6) {
+    font-family: var(--scene-font);
+    line-height:1.45;
+    color:var(--scene-title) !important;
+    font-weight:700;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1 {
+    font-size: 1.92em;
+    margin:1.2em 0 .6em;
+    border-bottom:0;
+    padding:0;
+    letter-spacing:.02em;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1:first-child { margin-top:0; }
+  #app .container :is(.preview-body,.ProseMirror) h2 {
+    font-size:1.35em;
+    margin:1.15em 0 .55em;
+    padding:0 0 .25em;
+    border-bottom:1px solid var(--scene-rule);
+  }
+  #app .container :is(.preview-body,.ProseMirror) h3 { font-size:1.13em; color:var(--accent) !important; }
+  #app .container :is(.preview-body,.ProseMirror) a { color: var(--accent) !important; text-underline-offset:.22em; text-decoration: underline; }
+  #app .container :is(.preview-body,.ProseMirror) strong { color:inherit !important; }
+  #app .container :is(.preview-body,.ProseMirror) blockquote {
+    margin:1em 0;
+    padding:.85em 1.15em;
+    color:var(--scene-note) !important;
+    background:var(--scene-band) !important;
+    border:1px solid var(--scene-rule);
+    border-left:3px solid var(--scene-main) !important;
+    border-radius:var(--scene-round);
+    font-style:normal;
+    box-shadow:none;
+  }
+  #app .container :is(.preview-body,.ProseMirror) blockquote > p { margin:.2em 0; text-indent:0; line-height:1.78; text-align:start; }
+  #app .container :is(.preview-body,.ProseMirror) :is(.codebox,pre) {
+    color:var(--code-fg) !important;
+    background-color:var(--code-bg) !important;
+    border-color:var(--code-border) !important;
+    border-radius:min(12px,var(--scene-round));
+  }
+  #app .container :is(.preview-body,.ProseMirror) pre code { color:var(--code-fg) !important; background-color:transparent !important; }
+  #app .container :is(.preview-body,.ProseMirror) :not(pre) > code {
+    color:var(--c-key) !important;
+    background:var(--code-bg) !important;
+    border:1px solid var(--code-border);
+    border-radius:5px;
+    padding:.08em .33em;
+  }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-keyword { color: var(--c-key) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-string { color: var(--c-str) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-comment { color: var(--c-com) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-number { color: var(--c-num) !important; }
+  #app .container :is(.preview-body,.ProseMirror) :is(table,th,td) { border-color:var(--table-border) !important; color:var(--fg) !important; }
+  #app .container :is(.preview-body,.ProseMirror) :is(tr,td) { background-color:transparent !important; }
+  #app .container :is(.preview-body,.ProseMirror) th { background:var(--table-header-bg) !important; color:var(--table-header-fg) !important; }
+  #app .container :is(.preview-body,.ProseMirror) li::marker { color: var(--accent); }
+  #app .container :is(.preview-body,.ProseMirror) li.task-list-item { margin:.42em 0; list-style:none; }
+  #app .container :is(.preview-body,.ProseMirror) input[type="checkbox"] { accent-color:var(--accent); margin-right:.6em; cursor:pointer; }
+  #app .container :is(.preview-body,.ProseMirror) li[data-item-type="task"]:not(:has(input))::marker { content:"☐  "; color: var(--accent); }
+  #app .container :is(.preview-body,.ProseMirror) li[data-checked="true"]:not(:has(input))::marker { content:"☑  "; }
+  #app .container :is(.preview-body,.ProseMirror) hr { height:0; border:none; border-top:1px solid var(--scene-rule); }
+  #app .container :is(.preview-body,.ProseMirror) ::selection { color:var(--fg); background:var(--active-bg); }
+
+  /* 插画只占据欢迎引用、独立文首标题或文件树的留白。 */
+  #app .library:not(.hidden) { display:flex; flex-direction:column; }
+  #app .library .lib-header { flex:none; }
+  #app .library :is(.lib-tree,.lib-outline):not(.outline-floating) { min-height:0; flex:1 1 auto; overflow:auto; }
+  #app .library::after, #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"]))::after, #app .container :is(.preview-body,.ProseMirror) > h1:first-child:not(:has(+ blockquote)):not([data-area])::after {
+    content:"";
+    display:block;
+    pointer-events:none;
+    user-select:none;
+    aspect-ratio:1;
+    background-image:url("./zodiac.png");
+    background-repeat:no-repeat;
+    background-size: 410% 307.5%;
+    background-position: 99.5968% 0.6024%;
+  }
+  #app .library::after {
+    flex:none;
+    width:min(56%,128px);
+    margin:12px auto 16px;
+    filter:drop-shadow(0 4px 3px #21180616);
+  }
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"])), #app .container :is(.preview-body,.ProseMirror) > h1:first-child:not(:has(+ blockquote)):not([data-area]) { position:relative; box-sizing:border-box; overflow-wrap:anywhere; }
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"])) {
+    min-height:clamp(114px,20cqi,168px);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:1em clamp(126px,23cqi,194px) 1em 1.35em;
+  }
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"]))::after {
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    right:3.2%;
+    width:clamp(87px,17cqi,142px);
+  }
+  #app .container :is(.preview-body,.ProseMirror) > h1:first-child:not(:has(+ blockquote)):not([data-area]) { padding-right:2.85em; min-height:2em; padding-top:.22em; }
+  #app .container :is(.preview-body,.ProseMirror) > h1:first-child:not(:has(+ blockquote)):not([data-area])::after { position:absolute; right:.15em; top:0; width:2.05em; }
+  @container note (max-width:370px) {
+    #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"])) { min-height:0; padding:1em; }
+    #app .container :is(.preview-body,.ProseMirror) > h1:first-child:not(:has(+ blockquote)):not([data-area]) { padding-right:0; font-size:1.54em; min-height:auto; }
+    #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"]))::after, #app .container :is(.preview-body,.ProseMirror) > h1:first-child:not(:has(+ blockquote)):not([data-area])::after { display:none; }
+  }
+  @media (max-height:500px) { #app .library:not([data-area])::after { display:none; } }
+  @media (max-height:340px) { #app .library::after { display:none; } }
+  @media (max-height:500px) { #app .library[data-area]::after { width:45%; margin:3px auto 8px; } }
+
+  #app { --scene-fringe:radial-gradient(circle at 3px 3px,#9d41691f 1px,transparent 1.4px) 0 0 / 14px 14px;
+    --scene-paper:radial-gradient(ellipse at 14% -20%,#d8a34220,transparent 55%),linear-gradient(124deg,#9d41690a,transparent 60%);
+  }
+  #app .container :is(.preview-body,.ProseMirror) h2::before {content:""; display:inline-block; width:.52em;height:.52em;margin:0 .56em .1em .12em;
+    background:var(--scene-detail);transform:rotate(45deg);border-radius:50%;}
+
+  #app .ribbon {border-right:3px double #c38f47 !important;}
+  #app .tabbar-row {box-shadow:0 -2px #c89a54 inset;}
+  #app .container :is(.preview-body,.ProseMirror) h1::before {content:"卯";font-size:.64em;font-weight:700;
+    background:#ab2721;color:#fff2c5;display:inline-grid;place-content:center;width:1.6em;height:1.6em;
+    margin:0 .55em 0 .15em;vertical-align:.12em;border-radius:50%;box-shadow:0 0 0 2px #d9af67;}
+  #app .container :is(.preview-body,.ProseMirror) h2 {border-bottom:3px double var(--scene-rule);}
+  #app .container :is(.preview-body,.ProseMirror) > :is(h1 + blockquote,blockquote:first-child,blockquote:where([data-area="quote"])) {border-radius:6px 32px 6px 32px;outline:1px solid #cfa45b85;outline-offset:-5px;}
+}

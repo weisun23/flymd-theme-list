@@ -1,0 +1,9 @@
+{
+  "id": "festival-09-chongyang",
+  "name": "重阳 · 登高赏菊",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "黄菊、茱萸和白瓷酒壶，秋阳映在页边，记一次登高。",
+  "main": "style.css"
+}

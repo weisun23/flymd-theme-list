@@ -1,0 +1,9 @@
+{
+  "id": "festival-04-lantern",
+  "name": "元宵 · 鱼灯游街",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "一尾金鱼灯游过靛蓝的夜街，灯穗与金箔把正月十五照亮。",
+  "main": "style.css"
+}

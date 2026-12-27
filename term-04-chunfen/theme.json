@@ -1,0 +1,9 @@
+{
+  "id": "term-04-chunfen",
+  "name": "春分 · 花间双翅",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "桃花开到一半，凤蝶停在枝头。杏粉纸上分出昼与夜。",
+  "main": "style.css"
+}

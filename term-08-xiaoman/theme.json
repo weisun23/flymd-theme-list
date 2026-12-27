@@ -1,0 +1,9 @@
+{
+  "id": "term-08-xiaoman",
+  "name": "小满 · 青麦微盈",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "麦粒渐满，瓢虫伏在青穗上。嫩黄纸页留出充足空白。",
+  "main": "style.css"
+}

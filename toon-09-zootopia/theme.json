@@ -1,0 +1,9 @@
+{
+  "id": "toon-09-zootopia",
+  "name": "疯狂动物城 · 城市巡逻",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "环球动画",
+  "description": "蓝色警徽、金色城市天际线，整理朱迪的巡逻笔记。",
+  "main": "style.css"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "term-12-dashu",
+  "name": "大暑 · 荷风",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "晚风吹过莲蓬，蜻蜓歇在水面。深绿池塘与白莲照亮夜读。",
+  "main": "style.css"
+}

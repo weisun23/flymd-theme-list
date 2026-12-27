@@ -1,0 +1,9 @@
+{
+  "id": "game-07-paladin",
+  "name": "仙剑奇侠传 · 仙灵岛",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "经典游戏",
+  "description": "桃花、玉佩、流苏和青锋长剑，把仙侠往事写进一页云笺。",
+  "main": "style.css"
+}

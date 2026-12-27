@@ -1,0 +1,9 @@
+{
+  "id": "film-07-lotr",
+  "name": "指环王 · 夏尔归途",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "电影光影",
+  "description": "草坡上的圆门小屋和一枚金戒指，抄下一段中土旅行故事。",
+  "main": "style.css"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "material-10-linen",
+  "name": "亚麻 · 晒过的布",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "经纬交织的浅亚麻，鼠尾草绿和原棉白伴着暖阳。",
+  "main": "style.css"
+}

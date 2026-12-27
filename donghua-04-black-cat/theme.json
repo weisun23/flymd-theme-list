@@ -1,0 +1,9 @@
+{
+  "id": "donghua-04-black-cat",
+  "name": "黑猫警长 · 森林档案",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "国漫经典",
+  "description": "藏蓝制服、警帽和金色眼睛，像翻开一卷森林巡逻记录。",
+  "main": "style.css"
+}

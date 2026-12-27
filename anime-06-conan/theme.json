@@ -1,0 +1,9 @@
+{
+  "id": "anime-06-conan",
+  "name": "名侦探柯南 · 线索簿",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "日漫物语",
+  "description": "镜片、红领结与海军蓝笔记本，把散落的线索逐条勾起。",
+  "main": "style.css"
+}

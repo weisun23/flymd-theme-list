@@ -1,0 +1,9 @@
+{
+  "id": "film-08-inception",
+  "name": "盗梦空间 · 折叠城市",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "电影光影",
+  "description": "城市街道在空中折起，陀螺仍在旋转。冷灰细线为梦境分层。",
+  "main": "style.css"
+}

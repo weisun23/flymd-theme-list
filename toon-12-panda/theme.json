@@ -1,0 +1,9 @@
+{
+  "id": "toon-12-panda",
+  "name": "功夫熊猫 · 竹影拳谱",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "环球动画",
+  "description": "一笼包子、一卷竹林拳谱，记下阿宝的功夫心得。",
+  "main": "style.css"
+}

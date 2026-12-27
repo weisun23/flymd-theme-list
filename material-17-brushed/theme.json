@@ -1,0 +1,9 @@
+{
+  "id": "material-17-brushed",
+  "name": "拉丝钛 · 精密工坊",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "层叠的金属细丝、冷蓝刻度与橙色指示灯，整理工具和技术手册。",
+  "main": "style.css"
+}

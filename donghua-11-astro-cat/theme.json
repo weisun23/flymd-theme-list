@@ -1,0 +1,9 @@
+{
+  "id": "donghua-11-astro-cat",
+  "name": "蓝猫淘气三千问 · 太空漫游",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "国漫经典",
+  "description": "戴上太空头盔，和蓝猫一起记下今天想弄明白的科学问题。",
+  "main": "style.css"
+}

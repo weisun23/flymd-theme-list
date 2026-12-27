@@ -1,0 +1,9 @@
+{
+  "id": "material-11-tartan",
+  "name": "格呢 · 苏格兰围巾",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "深绿织物上交织酒红格纹，像冬天的一条羊毛围巾。",
+  "main": "style.css"
+}

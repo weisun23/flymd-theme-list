@@ -1,0 +1,9 @@
+{
+  "id": "term-24-dahan",
+  "name": "大寒 · 鹤踏寒梅",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "雪中白鹤与梅花遥相呼应，以一抹绛红收住二十四节气。",
+  "main": "style.css"
+}

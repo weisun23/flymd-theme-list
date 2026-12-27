@@ -1,0 +1,9 @@
+{
+  "id": "film-05-titanic",
+  "name": "泰坦尼克号 · 远洋信笺",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "电影光影",
+  "description": "深蓝海面上一艘白色邮轮，舷窗和黄铜线条衬着象牙色船票。",
+  "main": "style.css"
+}

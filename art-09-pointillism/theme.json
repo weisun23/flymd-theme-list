@@ -1,0 +1,9 @@
+{
+  "id": "art-09-pointillism",
+  "name": "点彩 · 斑斓花圃",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "细小彩点组成花园与树影，调色板里有松绿和鲜橙。",
+  "main": "style.css"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "term-01-lichun",
+  "name": "立春 · 燕剪新柳",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "一剪燕尾掠过新柳，浅碧笺纸上落几笔桃红，记下一年的开端。",
+  "main": "style.css"
+}

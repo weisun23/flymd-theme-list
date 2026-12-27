@@ -1,0 +1,9 @@
+{
+  "id": "material-04-lacquer",
+  "name": "大漆 · 螺钿夜色",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "黑漆上有珠贝的虹彩和散金碎片，页边泛出柔和光泽。",
+  "main": "style.css"
+}

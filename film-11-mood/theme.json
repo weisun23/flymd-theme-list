@@ -1,0 +1,9 @@
+{
+  "id": "film-11-mood",
+  "name": "花样年华 · 旧时光",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "电影光影",
+  "description": "暗红旗袍、保温壶与巷口路灯，金色格纹里有老香港的夜。",
+  "main": "style.css"
+}

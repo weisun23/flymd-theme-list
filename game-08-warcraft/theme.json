@@ -1,0 +1,9 @@
+{
+  "id": "game-08-warcraft",
+  "name": "魔兽世界 · 艾泽拉斯",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "经典游戏",
+  "description": "冰蓝与赤红双盾相映，旧地图的金色边框围住公会日志。",
+  "main": "style.css"
+}

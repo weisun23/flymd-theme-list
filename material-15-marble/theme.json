@@ -1,0 +1,9 @@
+{
+  "id": "material-15-marble",
+  "name": "大理石 · 雪纹",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "天然灰色脉络与细金线，石材纹理留在页边。",
+  "main": "style.css"
+}

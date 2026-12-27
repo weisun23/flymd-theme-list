@@ -1,0 +1,9 @@
+{
+  "id": "material-16-terrazzo",
+  "name": "水磨石 · 午后咖啡",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "赭色、鼠尾草绿和粉色碎石嵌在奶油色地面。",
+  "main": "style.css"
+}

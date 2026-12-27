@@ -1,0 +1,9 @@
+{
+  "id": "toon-11-dumbo",
+  "name": "小飞象 · 云朵马戏团",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "环球动画",
+  "description": "金色翅膀与条纹帐篷，云朵马戏团要开场了。",
+  "main": "style.css"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "art-18-mondrian",
+  "name": "风格派 · 原色方格",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "不等宽黑线、原色矩形与留白，借蒙德里安的画面整理信息。",
+  "main": "style.css"
+}

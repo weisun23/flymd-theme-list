@@ -1,0 +1,9 @@
+{
+  "id": "zodiac-10-rooster",
+  "name": "酉鸡 · 晨光报晓",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "十二生肖",
+  "description": "翠羽金尾雄鸡立在孔雀蓝的晨曦里，朱红点出每日要事。",
+  "main": "style.css"
+}

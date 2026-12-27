@@ -1,0 +1,9 @@
+{
+  "id": "art-14-pixel",
+  "name": "像素画 · 小镇黄昏",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "方块云层、像素树与紫色山脊，像走进一张老掌机地图。",
+  "main": "style.css"
+}

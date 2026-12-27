@@ -1,0 +1,9 @@
+{
+  "id": "term-02-yushui",
+  "name": "雨水 · 檐下听雨",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "青伞倚在水边，细雨落在纸边，雾蓝与水绿适合慢读。",
+  "main": "style.css"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "festival-13-new-year",
+  "name": "元旦 · 零点钟声",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "午夜蓝背景上的金钟和焰火，给新年的第一张计划表。",
+  "main": "style.css"
+}

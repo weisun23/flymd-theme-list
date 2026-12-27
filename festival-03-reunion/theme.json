@@ -1,0 +1,9 @@
+{
+  "id": "festival-03-reunion",
+  "name": "除夕 · 围炉守岁",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "铜锅咕嘟冒泡，年夜饭端上圆桌。深红窗格外，家人等着听新年钟声。",
+  "main": "style.css"
+}

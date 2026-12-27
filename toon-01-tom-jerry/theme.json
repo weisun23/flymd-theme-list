@@ -1,0 +1,9 @@
+{
+  "id": "toon-01-tom-jerry",
+  "name": "猫和老鼠 · 追逐日记",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "环球动画",
+  "description": "灰蓝毛线团和奶酪摆上木夹，写下汤姆与杰瑞的下一次追逐。",
+  "main": "style.css"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "art-06-bauhaus",
+  "name": "包豪斯 · 几何工坊",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "红圆、黄方与蓝三角，功能明确的几何构成。",
+  "main": "style.css"
+}

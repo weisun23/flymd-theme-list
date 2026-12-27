@@ -1,0 +1,9 @@
+{
+  "id": "festival-15-children",
+  "name": "儿童节 · 彩虹飞机",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "木头飞机被一串彩色气球托起，儿童节的天空蓝与橘子汽水。",
+  "main": "style.css"
+}

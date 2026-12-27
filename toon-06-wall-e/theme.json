@@ -1,0 +1,9 @@
+{
+  "id": "toon-06-wall-e",
+  "name": "机器人总动员 · 绿芽",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "环球动画",
+  "description": "瓦力发现的绿色幼苗，旧靴子和遥远的星球。",
+  "main": "style.css"
+}

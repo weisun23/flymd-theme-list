@@ -1,0 +1,9 @@
+{
+  "id": "term-14-chushu",
+  "name": "处暑 · 莲房晚照",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "莲房低垂，盛夏余热渐散。浅褐与烟粉留下一点傍晚的温度。",
+  "main": "style.css"
+}

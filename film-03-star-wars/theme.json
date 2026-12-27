@@ -1,0 +1,9 @@
+{
+  "id": "film-03-star-wars",
+  "name": "星球大战 · 双日落",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "电影光影",
+  "description": "飞船掠过双太阳，星图蓝和明亮的字幕黄映出银河旅程。",
+  "main": "style.css"
+}

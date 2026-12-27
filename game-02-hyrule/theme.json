@@ -1,0 +1,9 @@
+{
+  "id": "game-02-hyrule",
+  "name": "塞尔达传说 · 海拉鲁旷野",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "经典游戏",
+  "description": "石台上的长剑与草木，松绿和古金铺开一卷冒险地图。",
+  "main": "style.css"
+}

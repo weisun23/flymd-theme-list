@@ -1,0 +1,9 @@
+{
+  "id": "material-18-carbon",
+  "name": "碳纤维 · 夜间赛道",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "碳纤维斜纹和橘红赛车条带，沿着深色页边向前延伸。",
+  "main": "style.css"
+}

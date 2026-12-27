@@ -1,0 +1,263 @@
+/* @id art-08-pop */
+/* @name 波普 · 漫画放映厅 */
+/* @author sunwei */
+/* @version 1.0.0 */
+/* @category 绘画风格 */
+/* @description 高饱和红蓝、粗描边与半调网点，像翻开印刷漫画。 */
+
+/* 屏幕主题，打印与文件内容沿用编辑器。 */
+@media screen {
+  #app {
+    --bg: #fff7d3;
+    --fg: #2f2432;
+    --muted: #706664;
+    --accent: #ae1640;
+    --accent-hover: #0876a5;
+    --accent-light: #f2d3bb;
+    --preview-bg: #fff7d3;
+    --wysiwyg-bg: #fff7d3;
+    --code-bg: #f0e8c8;
+    --code-fg: #2f2432;
+    --code-border: #d3cbb1;
+    --c-key: #ae1640;
+    --c-num: #096b95;
+    --c-str: #24705b;
+    --c-fn: #355a94;
+    --c-com: #6c6361;
+    --border: #d3cbb1;
+    --border-strong: #b0a796;
+    --table-border: #d3cbb1;
+    --table-header-bg: #f7e1c4;
+    --table-header-fg: #2f2432;
+    --chrome-panel-bg: #fbebcb;
+    --chrome-bg: #f7e1c4;
+    --panel-bg: #fbebcb;
+    --hover-bg: #f2d1ba;
+    --active-bg: #f2d3bb;
+    --table-row-hover: #fbebcb;
+    --scene-main: #ae1640;
+    --scene-detail: #087aab;
+    --scene-rule: #e4ada2;
+    --scene-title: #7b1c3a;
+    --scene-card: #dfe7ce;
+    --scene-note: #2f2432;
+    --scene-rim: #d88b8c;
+    --scene-wash: #ebedd0;
+    --scene-light: #ffffff60;
+    color-scheme: light;
+    --scene-round: 5px;
+    --scene-font: "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;
+    --scene-fringe: linear-gradient(120deg, var(--scene-light), transparent 65%);
+    --scene-paper: linear-gradient(130deg, var(--scene-wash), transparent 52%);
+    --scene-band: linear-gradient(97deg, var(--scene-card), var(--chrome-panel-bg));
+    background-color: var(--bg);
+    color: var(--fg);
+  }
+  body.dark-mode #app {
+    --bg: #2b111e;
+    --fg: #fffbea;
+    --muted: #b7aba5;
+    --accent: #e0a29b;
+    --accent-hover: #6bafcd;
+    --accent-light: #512f38;
+    --preview-bg: #2b111e;
+    --wysiwyg-bg: #2b111e;
+    --code-bg: #3b232d;
+    --code-fg: #fffbea;
+    --code-border: #5c474d;
+    --c-key: #e0a29b;
+    --c-num: #6bafcd;
+    --c-str: #90d59c;
+    --c-fn: #9cc6ff;
+    --c-com: #b7aba5;
+    --border: #5c474d;
+    --border-strong: #7c6a6c;
+    --table-border: #5c474d;
+    --table-header-bg: #442530;
+    --table-header-fg: #fffbea;
+    --chrome-panel-bg: #371b26;
+    --chrome-bg: #442530;
+    --panel-bg: #371b26;
+    --hover-bg: #4b2b34;
+    --active-bg: #512f38;
+    --table-row-hover: #371b26;
+    --scene-main: #e0a29b;
+    --scene-detail: #6bafcd;
+    --scene-rule: #674147;
+    --scene-title: #ecc6bb;
+    --scene-card: #312130;
+    --scene-note: #fffbea;
+    --scene-rim: #82575a;
+    --scene-wash: #301e2c;
+    --scene-light: #ffffff0c;
+    color-scheme: dark;
+  }
+  #app .container {
+    --bg: inherit !important;
+    --fg: inherit !important;
+    --muted: inherit !important;
+    --accent: inherit !important;
+    --border: inherit !important;
+    --preview-bg: inherit !important;
+    --wysiwyg-bg: inherit !important;
+    --code-bg: inherit !important;
+    --code-fg: inherit !important;
+    --code-border: inherit !important;
+    --table-border: inherit !important;
+    --table-header-bg: inherit !important;
+    --table-header-fg: inherit !important;
+    color: var(--fg) !important;
+    background-color: var(--bg) !important;
+  }
+  #app .ribbon, #app .tabbar-row, #app .menubar {
+    color: var(--fg) !important;
+    background: var(--scene-fringe),var(--chrome-bg) !important;
+    border-color: var(--scene-rule) !important;
+  }
+  #app :is(.ribbon-btn,.tabbar-tab,.tabbar-new-btn,.window-btn,.filename) {
+    color: var(--fg) !important;
+    background-color: transparent !important;
+  }
+  #app .tabbar-tab.active, #app .ribbon-btn.active {
+    background: var(--active-bg) !important;
+    color: var(--fg) !important;
+    border-radius: min(var(--scene-round),8px);
+    box-shadow: inset 0 -2px var(--scene-main);
+  }
+  #app .ribbon-btn:hover, #app .tabbar-tab:hover { background-color: var(--hover-bg) !important; }
+  #app .window-btn.window-close:hover { background:#b72f33 !important; color:white !important; }
+  #app .library, #app .lib-outline.outline-floating {
+    color: var(--fg) !important;
+    background: var(--scene-fringe),var(--chrome-panel-bg) !important;
+    border-color: var(--scene-rule) !important;
+    scrollbar-width: thin;
+  }
+  #app .library .lib-header { background: var(--chrome-bg) !important; color: var(--fg) !important; }
+  #app .library :is(.lib-node,.lib-name,.lib-ico,.lib-tg,.lib-tree,.lib-header *,.lib-outline,.ol-item) {
+    color: var(--fg) !important;
+    background-color: transparent !important;
+    border-color: var(--border) !important;
+  }
+  #app .lib-node .lib-tg path { fill: currentColor; }
+  #app .library .lib-node.selected, #app .lib-outline .ol-item.active {
+    color: var(--fg) !important;
+    background: var(--accent-light) !important;
+    box-shadow: inset 3px 0 var(--scene-main);
+    border-radius: min(var(--scene-round),8px);
+  }
+  #app .library .lib-node:not(.selected):hover, #app .library .lib-icon-btn:hover { background:var(--hover-bg) !important; }
+  #app :is(.statusbar,.status-zoom,.wysiwyg-status) {
+    color: var(--fg) !important;
+    background: var(--chrome-panel-bg) !important;
+    border-color: var(--border) !important;
+  }
+  #app .container :is(.preview,#md-wysiwyg-root) { container: note / inline-size; }
+  #app .container :is(.preview,#md-wysiwyg-root,.editor) {
+    color: var(--fg) !important;
+    background-image: var(--scene-paper) !important;
+    background-color: var(--bg) !important;
+    scrollbar-color: var(--scene-rim) transparent;
+    caret-color: var(--accent);
+  }
+  #app .container .preview { background-color: var(--preview-bg) !important; }
+  #app .container.wysiwyg-v2 #md-wysiwyg-root { background-color: var(--wysiwyg-bg) !important; }
+  #app .container .editor-gutter {background:var(--chrome-panel-bg) !important; color:var(--muted) !important;}
+  #app .container .editor-line-number.active { color:var(--accent) !important; font-weight:bold; }
+  #app .container :is(.preview-body,.ProseMirror) {
+    background: transparent !important;
+    color: var(--fg) !important;
+    line-height: var(--layout-line-height,1.78);
+    padding-top: clamp(12px,2.6cqi,28px);
+  }
+  #app .container :is(.preview-body,.ProseMirror) :is(p,li,span):not([class]) {color: inherit !important;}
+  #app .container :is(.preview-body,.ProseMirror) :is(h1,h2,h3,h4,h5,h6) {
+    font-family: var(--scene-font);
+    line-height:1.45;
+    color:var(--scene-title) !important;
+    font-weight:700;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1 {
+    font-size: 1.92em;
+    margin:1.2em 0 .6em;
+    border-bottom:0;
+    padding:0;
+    letter-spacing:.02em;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1:first-child { margin-top:0; }
+  #app .container :is(.preview-body,.ProseMirror) h2 {
+    font-size:1.35em;
+    margin:1.15em 0 .55em;
+    padding:0 0 .25em;
+    border-bottom:1px solid var(--scene-rule);
+  }
+  #app .container :is(.preview-body,.ProseMirror) h3 { font-size:1.13em; color:var(--accent) !important; }
+  #app .container :is(.preview-body,.ProseMirror) a { color: var(--accent) !important; text-underline-offset:.22em; text-decoration: underline; }
+  #app .container :is(.preview-body,.ProseMirror) strong { color:inherit !important; }
+  #app .container :is(.preview-body,.ProseMirror) blockquote {
+    margin:1em 0;
+    padding:.85em 1.15em;
+    color:var(--scene-note) !important;
+    background:var(--scene-band) !important;
+    border:1px solid var(--scene-rule);
+    border-left:3px solid var(--scene-main) !important;
+    border-radius:var(--scene-round);
+    font-style:normal;
+    box-shadow:none;
+  }
+  #app .container :is(.preview-body,.ProseMirror) blockquote > p { margin:.2em 0; text-indent:0; line-height:1.78; text-align:start; }
+  #app .container :is(.preview-body,.ProseMirror) :is(.codebox,pre) {
+    color:var(--code-fg) !important;
+    background-color:var(--code-bg) !important;
+    border-color:var(--code-border) !important;
+    border-radius:min(12px,var(--scene-round));
+  }
+  #app .container :is(.preview-body,.ProseMirror) pre code { color:var(--code-fg) !important; background-color:transparent !important; }
+  #app .container :is(.preview-body,.ProseMirror) :not(pre) > code {
+    color:var(--c-key) !important;
+    background:var(--code-bg) !important;
+    border:1px solid var(--code-border);
+    border-radius:5px;
+    padding:.08em .33em;
+  }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-keyword { color: var(--c-key) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-string { color: var(--c-str) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-comment { color: var(--c-com) !important; }
+  #app .container :is(.preview-body,.ProseMirror) .hljs-number { color: var(--c-num) !important; }
+  #app .container :is(.preview-body,.ProseMirror) :is(table,th,td) { border-color:var(--table-border) !important; color:var(--fg) !important; }
+  #app .container :is(.preview-body,.ProseMirror) :is(tr,td) { background-color:transparent !important; }
+  #app .container :is(.preview-body,.ProseMirror) th { background:var(--table-header-bg) !important; color:var(--table-header-fg) !important; }
+  #app .container :is(.preview-body,.ProseMirror) li::marker { color: var(--accent); }
+  #app .container :is(.preview-body,.ProseMirror) li.task-list-item { margin:.42em 0; list-style:none; }
+  #app .container :is(.preview-body,.ProseMirror) input[type="checkbox"] { accent-color:var(--accent); margin-right:.6em; cursor:pointer; }
+  #app .container :is(.preview-body,.ProseMirror) li[data-item-type="task"]:not(:has(input))::marker { content:"☐  "; color: var(--accent); }
+  #app .container :is(.preview-body,.ProseMirror) li[data-checked="true"]:not(:has(input))::marker { content:"☑  "; }
+  #app .container :is(.preview-body,.ProseMirror) hr { height:0; border:none; border-top:1px solid var(--scene-rule); }
+  #app .container :is(.preview-body,.ProseMirror) ::selection { color:var(--fg); background:var(--active-bg); }
+
+  #app {--scene-round:2px;
+    --art-print:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22240%22%20height%3D%22130%22%20viewBox%3D%220%200%20240%20130%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2227%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2257%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2287%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22102%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22117%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22147%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22162%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22177%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22192%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22207%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22222%22%20cy%3D%2212%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2227%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2257%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2287%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22102%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22117%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22147%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22162%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22177%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22192%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22207%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22222%22%20cy%3D%2227%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2227%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2257%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2287%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22102%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22117%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22147%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22162%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22177%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22192%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22207%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22222%22%20cy%3D%2242%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2227%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2257%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2287%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22102%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22117%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22147%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22162%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22177%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22192%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22207%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22222%22%20cy%3D%2257%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2227%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2257%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2287%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22102%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22117%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22147%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22162%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22177%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22192%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22207%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22222%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2227%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2257%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2287%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22102%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22117%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22147%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22162%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22177%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22192%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22207%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22222%22%20cy%3D%2287%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2227%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2257%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2287%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22102%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22117%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22147%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22162%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22177%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22192%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22207%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22222%22%20cy%3D%22102%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2227%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2257%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%2287%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22102%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22117%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22147%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22162%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22177%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22192%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22207%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Ccircle%20cx%3D%22222%22%20cy%3D%22117%22%20r%3D%224%22%20fill%3D%22%23087aab%22%20%2F%3E%3Cpath%20d%3D%22M25%2091L54%2068%207%2029%2077%2040%2069%206%20110%2031%20153%203%20158%2035%20223%2015%20202%2057%20233%2071%20181%2088%20200%20122%20142%20104%20103%20126%2095%2098Z%22%20fill%3D%22%23ae1640%22%20stroke%3D%22%232f2432%22%20stroke-width%3D%225%22%2F%3E%3Cpath%20d%3D%22M123%2027h24l-13%2048h-14Z%22%20fill%3D%22%23fff7d3%22%20%2F%3E%3Ccircle%20cx%3D%22124%22%20cy%3D%2289%22%20r%3D%228%22%20fill%3D%22%23fff7d3%22%20%2F%3E%3C%2Fsvg%3E");
+    --scene-paper:radial-gradient(ellipse at 85% 6%,#087aab18,transparent 56%),linear-gradient(154deg,#ae164008,transparent 42%);
+  }
+  #app .ribbon { border-right:3px solid var(--scene-main) !important; }
+  #app .library:not(.hidden) {display:flex;flex-direction:column;}
+  #app .library .lib-header {flex:none;}
+  #app .library :is(.lib-tree,.lib-outline):not(.outline-floating) {min-height:0;flex:auto;overflow:auto;}
+  #app .library::after {
+    content:"";display:block;flex:none;margin:14px auto;width:88%;aspect-ratio:24/13;
+    background:var(--art-print) center/contain no-repeat;pointer-events:none;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1 {
+    position:relative;font-family:var(--scene-font);
+    border-bottom:4px solid var(--scene-main);
+    min-height:2.35em;padding: .4em 4.2em .4em 0;
+  }
+  #app .container :is(.preview-body,.ProseMirror) h1::after {content:"";position:absolute;inset:0 0 0 auto;width:3.6em;background:var(--art-print) center/contain no-repeat;pointer-events:none;}
+  #app .container :is(.preview-body,.ProseMirror) h2::before {
+    content:"";display:inline-block;width:.6em;height:.6em;margin-right:.58em;
+    background:var(--scene-detail);border-radius:0;
+    transform:rotate(15deg);box-shadow:3px 2px var(--scene-main);
+  }
+  #app .container :is(.preview-body,.ProseMirror) blockquote { border:2px solid var(--fg); box-shadow:4px 4px 0 var(--scene-detail); }
+  @container note (max-width:420px){#app .container :is(.preview-body,.ProseMirror) h1{padding-right:0;min-height:0;font-size:1.5em;} #app .container :is(.preview-body,.ProseMirror) h1::after{display:none;}}
+  @media(max-height:510px){#app .library::after{display:none;}}
+}

@@ -1,0 +1,9 @@
+{
+  "id": "game-04-cube",
+  "name": "我的世界 · 方块森林",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "经典游戏",
+  "description": "Minecraft 草方块、像素橡树和瀑布，记录今天的建造灵感。",
+  "main": "style.css"
+}

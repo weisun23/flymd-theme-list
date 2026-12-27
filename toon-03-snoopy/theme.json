@@ -1,0 +1,9 @@
+{
+  "id": "toon-03-snoopy",
+  "name": "史努比 · 红屋顶",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "环球动画",
+  "description": "史努比的红屋顶上摆着打字机，白纸与墨线留给想象。",
+  "main": "style.css"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "material-07-xuan",
+  "name": "宣纸 · 松烟墨",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "材质质感",
+  "description": "散纤维、淡墨点与朱砂印记，近看有手工纸浆的细纹。",
+  "main": "style.css"
+}

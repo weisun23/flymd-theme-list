@@ -1,0 +1,9 @@
+{
+  "id": "anime-03-laputa",
+  "name": "天空之城 · 浮岛",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "日漫物语",
+  "description": "古树托起空中城堡，云白与飞行石蓝在卡片边缘交叠。",
+  "main": "style.css"
+}

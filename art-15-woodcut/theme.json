@@ -1,0 +1,9 @@
+{
+  "id": "art-15-woodcut",
+  "name": "木刻 · 山林拓印",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "深浅两色的刻痕、山林与横向木纹，像一本手工装订的版画册。",
+  "main": "style.css"
+}

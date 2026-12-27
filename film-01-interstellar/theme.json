@@ -1,0 +1,9 @@
+{
+  "id": "film-01-interstellar",
+  "name": "星际穿越 · 卡冈图雅",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "电影光影",
+  "description": "黑洞弯折一道金色的光，星轨把每章故事送进深空。",
+  "main": "style.css"
+}

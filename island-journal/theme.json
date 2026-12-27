@@ -1,0 +1,9 @@
+{
+  "id": "island-journal",
+  "name": "动森 · 岛屿手帐",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "description": "白天是奶油色的岛屿营地，夜晚点亮松树灯串。一级标题下的首个引用块会变成欢迎卡片。",
+  "main": "style.css",
+  "category": "经典游戏"
+}

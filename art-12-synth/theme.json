@@ -1,0 +1,9 @@
+{
+  "id": "art-12-synth",
+  "name": "合成器浪潮 · 霓虹落日",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "粉橙太阳压在紫色地平线上，复古合成器和透视网格。",
+  "main": "style.css"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "term-17-hanlu",
+  "name": "寒露 · 菊影",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "深紫色的秋夜里，金菊凝着露珠，枫叶透出一抹红。",
+  "main": "style.css"
+}

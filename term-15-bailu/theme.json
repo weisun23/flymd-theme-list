@@ -1,0 +1,9 @@
+{
+  "id": "term-15-bailu",
+  "name": "白露 · 芦花雁影",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "二十四节气",
+  "description": "雁过芦苇，夜露凝成银白。青蓝页边适合清晨写信。",
+  "main": "style.css"
+}

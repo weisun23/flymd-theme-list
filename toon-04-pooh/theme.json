@@ -1,0 +1,9 @@
+{
+  "id": "toon-04-pooh",
+  "name": "小熊维尼 · 百亩森林",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "环球动画",
+  "description": "维尼的蜂蜜罐与小白花，金黄铺成一页野餐记录。",
+  "main": "style.css"
+}

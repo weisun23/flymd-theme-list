@@ -1,0 +1,9 @@
+{
+  "id": "festival-01-laba",
+  "name": "腊八 · 粥香暖岁",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "腊八粥里有红枣、花生和莲子。青花碗边点一点枣红，写下过年前的牵挂。",
+  "main": "style.css"
+}

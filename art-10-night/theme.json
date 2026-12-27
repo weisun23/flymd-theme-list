@@ -1,0 +1,9 @@
+{
+  "id": "art-10-night",
+  "name": "后印象派 · 旋转星空",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "绘画风格",
+  "description": "从星月夜取钴蓝与铬黄，螺旋星轨沿页边流动。",
+  "main": "style.css"
+}

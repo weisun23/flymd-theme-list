@@ -1,0 +1,9 @@
+{
+  "id": "festival-02-little-new-year",
+  "name": "小年 · 糖瓜粘",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "麦芽糖、红灯笼和一枝梅。把扫尘、采买和回家的日子逐项打勾。",
+  "main": "style.css"
+}

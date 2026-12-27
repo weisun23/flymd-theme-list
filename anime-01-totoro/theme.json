@@ -1,0 +1,9 @@
+{
+  "id": "anime-01-totoro",
+  "name": "龙猫 · 雨后森林",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "日漫物语",
+  "description": "大叶子挡住林间雨，灰色龙猫把苔藓绿带进写作间。",
+  "main": "style.css"
+}

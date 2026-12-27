@@ -1,0 +1,9 @@
+{
+  "id": "festival-06-duanwu",
+  "name": "端午 · 龙舟竞渡",
+  "version": "1.0.0",
+  "author": "sunwei",
+  "category": "节日庆典",
+  "description": "粽叶青、鼓槌红，龙舟划开水纹。适合整理端午行程和家乡食谱。",
+  "main": "style.css"
+}
